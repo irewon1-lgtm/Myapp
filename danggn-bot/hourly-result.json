@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T18:02:25.413Z",
+  "generatedAt": "2026-11-28T18:42:24.105Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,24 +55,46 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-8gb-ram-128gb-ssd-%EC%8B%A4%EB%B2%84-bjrzi4e5kvf6/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-8gb-ram-128gb-ssd-%EC%8B%A4%EB%B2%84-bjrzi4e5kvf6/",
-            "title": "삼성 노트북 i7 8GB RAM 128GB SSD 실버",
-            "content": "인텔 i7 프로세서와 8GB 램을 탑재한 삼성 노트북이에요. 128GB SSD가 장착되어 있어 빠른 사용이 가능해요. 깔끔한 실버 색상으로 어디서든 사용하기 좋아요. 가벼운 사무용이나 학습용으로 활용하기 적합해요.",
-            "price": "100000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/8aa0d9ec-2835-4fab-9617-8d1473c5b8d0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg%EA%B7%B8%EB%9E%A8-14%EC%9D%B8%EC%B9%98-i5-11%EC%84%B8%EB%8C%80-eq7vj7ypnijk/",
+            "href": "/kr/buy-sell/lg%EA%B7%B8%EB%9E%A8-14%EC%9D%B8%EC%B9%98-i5-11%EC%84%B8%EB%8C%80-eq7vj7ypnijk/",
+            "title": "LG그램 14인치 i5 11세대",
+            "content": "21년 모델이고 실사용은 거의 안해서 기능상, 외관상 하자 아예 없습니다\n수리, 교체 이력도 없는 완전 순정 상태입니당\n\nCPU: 인텔코어 i5 11세대\nRAM: 8GB\nSSD: 256GB\n운영체제: Windows 11 Home 정품 인증 및 초기화 완료\n기타: 지문 인식 가능",
+            "price": "410000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/b6473f64-9d56-43de-a229-fa815d6e2e64.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-28T17:08:22.232Z",
-            "boostedAt": "2026-11-28T17:08:22.229Z",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-11-28T18:32:27.582Z",
+            "boostedAt": "2026-11-28T18:32:27.580Z",
             "region": {
-              "name": "생연2동"
+              "name": "잠원동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.8985259,
-                "longitude": 127.0527808
+                "latitude": 37.5125338,
+                "longitude": 127.0111496
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4-11%EC%84%B8%EB%8C%80-%EB%85%B8%ED%8A%B8%EB%B6%81-m8veto8sc2od/",
+            "href": "/kr/buy-sell/%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4-11%EC%84%B8%EB%8C%80-%EB%85%B8%ED%8A%B8%EB%B6%81-m8veto8sc2od/",
+            "title": "게이트웨이 11세대 노트북",
+            "content": "사무용, 인강용, 웹서핑용으로 쓰기 좋은 게이트웨이(Gateway) 15.6인치 노트북 판매합니다. 전체적인 외관은 사진 참고해 주시길 바랍니다. 사용감 있으나 전체적으로 깔끔하고 깨짐이나 파손 없습니다. 배터리 수명 좋습니다.\n​모델명: Gateway GWTN156-7BK\n​CPU: 인텔 11세대 코어 i3-1115G4\n​RAM: 8GB\n​저장장치: 256GB SSD\n​운영체제: Windows 11 Home 정품 탑재\n​포트 구성: USB-C, USB-A 2개, HDMI, MicroSD 슬롯, 이어폰 단자\n​구성품: 노트북 본체, 전용 어댑터(사용 시 돼지코 필요합니다.), 키보드는 영문 자판.",
+            "price": "170000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/5f1e0b04-7725-424a-aa1d-d6bdf0d9ba5b.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-11-28T18:05:41.113Z",
+            "boostedAt": "2026-11-28T18:05:41.111Z",
+            "region": {
+              "name": "중앙탑면"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.0150033,
+                "longitude": 127.8253075
               }
             ]
           },
@@ -97,39 +119,17 @@
                 "longitude": 129.4308419
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-13%EC%9D%B8%EC%B9%98-2020-i5-512gb-16gb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-8e1dd8mvnoxq/",
-            "href": "/kr/buy-sell/%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-13%EC%9D%B8%EC%B9%98-2020-i5-512gb-16gb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-8e1dd8mvnoxq/",
-            "title": "맥북 프로 13인치 2020 i5 512GB 16GB 스페이스 그레이",
-            "content": "맥북 프로13인치 2020년도 intel core i5 모델 단품입니다.\n\n* 저장공간 512GB\n* 메모리 16GB\n* 배터리 효율 85% 사이클 수 443\n* 포트 c타입 4개\n* 모든 기능 정상작동\n* 전체적으로 사용감이 조금 있지만 테두리 찍힘 말고는 크게 신경 쓰이는건 없습니다 (자세한건 사진 참고)\n\n노트북 단품이고 직접 와서 테스트 해보셔도 됩니다\n\n전체적으로 소독 엄청 깨끗하게 완료했고 추가로 알콜스왑 챙겨드려요\n\n※ 현재 충전상태와 배터리 최대 용량(배터리 효율)은 서로 다른 항목입니다.\n\n직거래 강남역 or 신논현 인근 환영",
-            "price": "480000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/1795885926759e26bdd8bbe99357c91d9cab3a5af9d1e2a1ab1a7aeeb9d43f2a05c44b2a825420.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-11-28T17:35:10.672Z",
-            "boostedAt": "2026-11-28T17:35:10.668Z",
-            "region": {
-              "name": "서초4동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4989558,
-                "longitude": 127.0233326
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-11-28T17:08:22.232Z\",\"boostedAt\":\"2026-11-28T17:08:22.229Z\",\"region\":{\"name\":\"생연2동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-11-28T18:32:27.582Z\",\"boostedAt\":\"2026-11-28T18:32:27.580Z\",\"region\":{\"name\":\"잠원동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-11-28T18:05:41.113Z\",\"boostedAt\":\"2026-11-28T18:05:41.111Z\",\"region\":{\"name\":\"중앙탑면\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-11-28T13:04:00.085Z\",\"boostedAt\":\"2026-11-28T13:04:00.079Z\",\"region\":{\"name\":\"전하동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-28T17:35:10.672Z\",\"boostedAt\":\"2026-11-28T17:35:10.668Z\",\"region\":{\"name\":\"서초4동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-11-28T17:30:44.346Z\",\"boostedAt\":\"2026-11-28T17:30:44.346Z\",\"region\":{\"name\":\"역삼1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-11-28T17:52:20.087Z\",\"boostedAt\":\"2026-11-28T17:52:20.085Z\",\"region\":{\"name\":\"서천읍\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-11-27T04:01:12.788Z\",\"boostedAt\":\"2026-11-28T13:58:06.901Z\",\"region\":{\"name\":\"양재1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-11-04T16:21:08.568Z\",\"boostedAt\":\"2026-11-28T18:09:57.940Z\",\"region\":{\"name\":\"역삼1동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":268,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 i7 8GB RAM 128GB SSD 실버",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":269,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG그램 14인치 i5 11세대\",\"descriptio",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":false,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":false,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_op",
@@ -137,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1122,
-    "globalUniqueListings": 283,
-    "duplicateListingsRemoved": 839,
-    "detailQueueStart": 3,
-    "freshDetailTasks": 3,
+    "searchUniqueListings": 1116,
+    "globalUniqueListings": 280,
+    "duplicateListingsRemoved": 836,
+    "detailQueueStart": 5,
+    "freshDetailTasks": 5,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 3,
-    "detailSucceeded": 3,
+    "detailRequestsExecuted": 5,
+    "detailSucceeded": 5,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 283,
+    "postedAtResolvedFromSearch": 280,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 82156,
+    "scanDurationMs": 85520,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 280,
-        "durationMs": 12194
+        "uniqueListings": 279,
+        "durationMs": 12289
       },
       {
         "city": "의왕시",
@@ -182,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 282,
-        "durationMs": 25639
+        "uniqueListings": 279,
+        "durationMs": 25673
       },
       {
         "city": "안양시",
@@ -200,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 282,
-        "durationMs": 35142
+        "uniqueListings": 280,
+        "durationMs": 35282
       },
       {
         "city": "과천시",
@@ -213,7 +213,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 278,
-        "durationMs": 6227
+        "durationMs": 6330
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 82163
+    "durationMs": 85524
   },
   "candidates": []
 }
