@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:02:41.180Z",
+  "generatedAt": "2026-11-29T15:42:36.723Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,89 +55,85 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/lg-xnote-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-o7qzfe6296ao/",
-            "href": "/kr/buy-sell/lg-xnote-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-o7qzfe6296ao/",
-            "title": "LG XNOTE 노트북 블랙",
-            "content": "Intel Core 2 Duo P8700 프로세서와 2GB RAM을 탑재한 LG XNOTE 노트북이에요. NVIDIA GeForce G 105M 그래픽 카드가 포함되어 있어요. 깔끔한 블랙 색상으로 가볍게 사용하기 좋아요.\n\nF2번 키보드가 빠져있는데 잘 눌러집니다.\n원하시면 노트북 넣을수있는 크로스백 가방 같이드립니다.\n사진이 10장만 업로드되네요. 구매의사 있으시면 외관사진도 전부 보내드립니다.\n\n웹서핑용으로 좋아요.\n부산 문현동 지게골역 다이소 맞은편 조마루 감자탕앞 직거래 가능.",
-            "price": "50000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/17959639532434084f370dbea0304ce5f5bdebbb286f7511a3fd2bb010d37daa9a39d0eb8f3af0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-29T14:55:06.730Z",
-            "boostedAt": "2026-11-29T14:55:06.726Z",
-            "region": {
-              "name": "대연동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.1388353,
-                "longitude": 129.1015236
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%B9%85%ED%84%B0%EC%8A%A4-16-%EA%B0%80%EA%B2%A9%EC%A0%9C%EC%8B%9C-vzwaor46gxp8/",
-            "href": "/kr/buy-sell/%EB%B9%85%ED%84%B0%EC%8A%A4-16-%EA%B0%80%EA%B2%A9%EC%A0%9C%EC%8B%9C-vzwaor46gxp8/",
-            "title": "빅터스 16 가격제시",
-            "content": "빅터스 16 급처해요\n자세한 내용은 4번 사진 참고해주세요\n구매하시구 채팅주셔도됩니다\n가격제시주세요",
-            "price": "10000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/1795963684186b08f1c20b41dafc273050836e92fd7a2e6fe32bbdc6753f6b625eefc1ed725490.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-29T14:48:49.276Z",
-            "boostedAt": "2026-11-29T14:48:49.276Z",
-            "region": {
-              "name": "상무2동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.1435327,
-                "longitude": 126.7994511
-              },
-              {
-                "latitude": 35.1552148,
-                "longitude": 126.8597533
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-2020-m1-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-256gb-1bsnxxtmzt5a/",
-            "href": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-2020-m1-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-256gb-1bsnxxtmzt5a/",
-            "title": "애플 맥북 에어 2020 M1 스페이스 그레이 256gb",
-            "content": "애플 맥북 에어 스페이스 그레이 색상이에요. \n배터리 사이클 203회에 성능 최대치 89%입니다. \n스크린에 스크래치 거의 없고 전반적으로 모서리 찍힘들은 있지만 상태 좋은 편입니다. 본품만 있습니다.",
-            "price": "400000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/1795963023720384149ad2f745945b6bb7e5cb8780451f12e8cbed008b694faf628b3afe17ac50.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EB%8D%B8-%EB%9E%98%ED%8B%B0%ED%8A%9C%EB%93%9C-e5570-15-6%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-ram-8gb-ssd-256gb-%EC%B6%A9%EC%A0%84%EA%B8%B0%ED%8F%AC%ED%95%A8-2caxdkwchktf/",
+            "href": "/kr/buy-sell/%EB%8D%B8-%EB%9E%98%ED%8B%B0%ED%8A%9C%EB%93%9C-e5570-15-6%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-ram-8gb-ssd-256gb-%EC%B6%A9%EC%A0%84%EA%B8%B0%ED%8F%AC%ED%95%A8-2caxdkwchktf/",
+            "title": "델 래티튜드 E5570 15.6인치 노트북 | i7 · RAM 8GB · SSD 256GB(충전기포함)",
+            "content": "델 래티튜드 E5570 15.6인치 노트북 판매합니다.\n문서 작업, 웹서핑, 인강용으로 쓰기 좋은 모델입니다.\n\n• CPU  인텔 코어 i7-6600U (6세대)\n• 메모리  DDR4 8GB\n• 저장장치  SSD 256GB\n• 그래픽  AMD 라데온 R7 M360 2GB\n\n부팅 확인했고 윈도우 초기화했습니다.\n별도로 양도 가능한 윈도우 라이선스는 확인되지 않았습니다.\n배터리 용량은 62Wh이며, 현재 완충입니다\n\ngs25남현번영점 직거래",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/fc3ed0f7-208f-4f77-8087-abc1251bf242.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": false,
-            "createdAt": "2026-11-29T14:38:25.431Z",
-            "boostedAt": "2026-11-29T14:38:25.428Z",
+            "createdAt": "2026-11-29T15:36:24.118Z",
+            "boostedAt": "2026-11-29T15:36:24.112Z",
             "region": {
-              "name": "압구정동"
+              "name": "사당동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.5309913,
-                "longitude": 127.039941
+                "latitude": 37.474896,
+                "longitude": 126.9804351
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-i5-10%EC%84%B8%EB%8C%80-%EB%85%B8%ED%8A%B8%EB%B6%81-3q7vz3riesg7/",
+            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-i5-10%EC%84%B8%EB%8C%80-%EB%85%B8%ED%8A%B8%EB%B6%81-3q7vz3riesg7/",
+            "title": "레노버 i5 10세대 노트북",
+            "content": "* 레노버 i5 10세대 노트북 (아이디어패드 S145) \n\n- CPU: Intel i5-1035G7 (4core 8threds)\n- 보드: LENOVO LNVNB161216\n- RAM: DDR4 12GB (업그레이드)\n- GPU:  Intel Iris Plus Graphics\n- SSD: Nvme 128GB\n- OS : 윈도우10, MS오피스 (엑셀, 워드, 파워포인트 등)\n          한글\n          어도비 (아크로뱃, 일러스트 등)\n\n\n판매를 위해 포멧 후 윈도우10 등 프로그램 새로 깔아 테스트 하였습니다.\n\n집에서만 사용했고,\n주로 데스크탑을 사용하여 노트북을 처분하는게 좋겠다고 판단하여 좋은분께 판매하려 합니다.\n(사용량 적음)\n\n\n\n파손 우려가 있어 가급적 직거래 희망합니다.\n거래장소는 협의하거나, 가져다드릴 수 있습니다.\n\n\n.\n",
+            "price": "400000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/7a434c80-111c-4b86-834b-d6159207115e.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-11-06T08:43:53.674Z",
+            "boostedAt": "2026-11-29T15:18:05.512Z",
+            "region": {
+              "name": "서초동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.4323288,
+                "longitude": 126.8837046
               },
               {
-                "latitude": 37.4885524,
-                "longitude": 126.8681706
+                "latitude": 37.5028515,
+                "longitude": 127.0184882
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-%ED%94%84%EB%A1%9C360-i5-nt950qdb-qtj977o93e5a/",
+            "href": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-%ED%94%84%EB%A1%9C360-i5-nt950qdb-qtj977o93e5a/",
+            "title": "노트북 갤럭시북 프로360 i5 NT950QDB",
+            "content": "인텔 11세대 i5 프로세서와 8GB RAM을 탑재한 노트북이에요. 펜과 10개 터치 포인트를 지원하여 활용도가 높아요. 가벼운 작업이나 학습용으로 사용하기 좋아요.\n\n구성품은 본체와 펜, 케이스입니다.\n가격 제안도 받습니다.",
+            "price": "600000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/61d8c84e-b859-4216-80e4-9bb419cc07cf.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-11-27T01:01:44.900Z",
+            "boostedAt": "2026-11-29T15:06:18.244Z",
+            "region": {
+              "name": "방배2동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.4840309,
+                "longitude": 126.9830303
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-11-29T14:55:06.730Z\",\"boostedAt\":\"2026-11-29T14:55:06.726Z\",\"region\":{\"name\":\"대연동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-29T14:48:49.276Z\",\"boostedAt\":\"2026-11-29T14:48:49.276Z\",\"region\":{\"name\":\"상무2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-11-29T14:38:25.431Z\",\"boostedAt\":\"2026-11-29T14:38:25.428Z\",\"region\":{\"name\":\"압구정동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-11-03T05:02:03.153Z\",\"boostedAt\":\"2026-11-29T14:06:23.901Z\",\"region\":{\"name\":\"서초3동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-11-29T14:48:39.890Z\",\"boostedAt\":\"2026-11-29T14:48:39.890Z\",\"region\":{\"name\":\"인화동2가\"},\"category\":null,\"contentCo"
+          "createdAt\":\"2026-11-29T15:36:24.118Z\",\"boostedAt\":\"2026-11-29T15:36:24.112Z\",\"region\":{\"name\":\"사당동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-11-06T08:43:53.674Z\",\"boostedAt\":\"2026-11-29T15:18:05.512Z\",\"region\":{\"name\":\"서초동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-11-27T01:01:44.900Z\",\"boostedAt\":\"2026-11-29T15:06:18.244Z\",\"region\":{\"name\":\"방배2동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-10-31T00:17:26.072Z\",\"boostedAt\":\"2026-11-29T15:08:52.434Z\",\"region\":{\"name\":\"논현1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-07-05T14:46:26.630Z\",\"boostedAt\":\"2026-11-29T14:40:11.312Z\",\"region\":{\"name\":\"잠원동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":268,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG XNOTE 노트북 블랙\",\"description\"",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":269,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"델 래티튜드 E5570 15.6인치 노트북 | i7 ·",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":false,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":false,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_op",
@@ -145,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1122,
-    "globalUniqueListings": 285,
-    "duplicateListingsRemoved": 837,
-    "detailQueueStart": 14,
-    "freshDetailTasks": 14,
+    "searchUniqueListings": 1117,
+    "globalUniqueListings": 282,
+    "duplicateListingsRemoved": 835,
+    "detailQueueStart": 10,
+    "freshDetailTasks": 10,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 14,
-    "detailSucceeded": 14,
+    "detailRequestsExecuted": 10,
+    "detailSucceeded": 10,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 285,
+    "postedAtResolvedFromSearch": 282,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 96531,
+    "scanDurationMs": 91413,
     "cities": [
       {
         "city": "군포시",
@@ -174,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 278,
-        "durationMs": 12898
+        "uniqueListings": 279,
+        "durationMs": 12717
       },
       {
         "city": "의왕시",
@@ -190,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 281,
-        "durationMs": 25600
+        "uniqueListings": 280,
+        "durationMs": 25690
       },
       {
         "city": "안양시",
@@ -208,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 285,
-        "durationMs": 35512
+        "uniqueListings": 281,
+        "durationMs": 35029
       },
       {
         "city": "과천시",
@@ -220,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 278,
-        "durationMs": 6254
+        "uniqueListings": 277,
+        "durationMs": 6324
       }
     ],
     "finalCandidateCount": 0,
@@ -230,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 96536
+    "durationMs": 91417
   },
   "candidates": []
 }
