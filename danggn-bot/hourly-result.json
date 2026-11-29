@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T07:22:52.414Z",
+  "generatedAt": "2026-11-29T08:02:52.103Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,9 +16,7 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": [
-      "군포시: detail failed twhx98hsyd5t: Error: HTTP 404 Not Found"
-    ]
+    "warnings": []
   },
   "rules": {
     "newnessField": "postedAt",
@@ -57,89 +55,89 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%812-750xee-i5-1240p-16gb-ram-%EC%9D%B8%ED%85%94arc%EC%99%B8%EC%9E%A5%EA%B7%B8%EB%9E%98%ED%94%BD-4%EA%B8%B0%EA%B0%80-twhx98hsyd5t/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%812-750xee-i5-1240p-16gb-ram-%EC%9D%B8%ED%85%94arc%EC%99%B8%EC%9E%A5%EA%B7%B8%EB%9E%98%ED%94%BD-4%EA%B8%B0%EA%B0%80-twhx98hsyd5t/",
-            "title": "삼성갤럭시북2(750xee)i5-1240p 16GB RAM 인텔arc외장그래픽(4기가)",
-            "content": "인텔 12세대 i5-1240p, 16GB 램을 탑재한 삼성 노트북입니다, 노트북 파우치와 충전 어댑터 있으며, 외장그래픽이 있어 사무, 편집, 게임도 가능합니다.. 상태 좋으며 외관 이상없읍니다. 직거래 선호합니다.. 01028019316",
-            "price": "620000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/17959363069269a9a6800536b33c428df162bfa713e2680954b2b86ddc09b4a750e1a84bb14320.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-i7-8gb-ram-128gb-ssd-1tb-hdd-eb1891hyuc8i/",
+            "href": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-i7-8gb-ram-128gb-ssd-1tb-hdd-eb1891hyuc8i/",
+            "title": "LG 노트북 실버 i7 8GB RAM 128GB SSD 1TB HDD",
+            "content": "LG 노트북 실버 색상이에요. i7 프로세서와 8GB RAM, 128GB SSD 그리고 1TB HDD가 탑재되어 있어요. 노트북 본체와 어댑터, 마우스, 전용 가방이 함께 구성되어 있어요. 넉넉한 저장 공간으로 활용하기 좋아요.",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/a46fe72e-f622-4808-a857-d9efe291de8c.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": false,
-            "createdAt": "2026-11-29T07:19:20.645Z",
-            "boostedAt": "2026-11-29T07:19:20.643Z",
+            "createdAt": "2026-11-29T07:53:21.834Z",
+            "boostedAt": "2026-11-29T07:53:21.832Z",
             "region": {
-              "name": "잠원동"
+              "name": "방배4동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.5123202,
-                "longitude": 127.0143557
+                "latitude": 37.4867443,
+                "longitude": 126.9819595
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-i7-8gb-ssd-128-%EC%99%B8%EC%9E%A5%EA%B7%B8%EB%9E%98%ED%94%BD-%ED%83%91%EC%9E%AC-y6wfjp3oce3s/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-i7-8gb-ssd-128-%EC%99%B8%EC%9E%A5%EA%B7%B8%EB%9E%98%ED%94%BD-%ED%83%91%EC%9E%AC-y6wfjp3oce3s/",
-            "title": "삼성 노트북 화이트 i7 8GB ssd 128 외장그래픽 탑재",
-            "content": "삼성 노트북 화이트 색상이에요.한글 엑셀 등 설치완료  Intel Core i7 프로세서와 8GB 램을 탑재하고 있어요. 128GB 저장 공간을 갖춘 모델이에요. 지포스 520mx 외장그래픽도 있어 메이플 바람등 게임도 가능합니다",
-            "price": "170000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/0bfadd6e-ba49-471c-a1d9-5d18c076e62f.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EB%B9%85%ED%84%B0%EC%8A%A4-16-%EA%B8%89%EC%B2%98%ED%95%B4%EC%9A%94-4mvyso6k4rby/",
+            "href": "/kr/buy-sell/%EB%B9%85%ED%84%B0%EC%8A%A4-16-%EA%B8%89%EC%B2%98%ED%95%B4%EC%9A%94-4mvyso6k4rby/",
+            "title": "빅터스 16 급처해요",
+            "content": "빅터스 16 급처해요\n자세한 내용은 4번 사진 참고해주세요\n구매하시구 채팅주셔도됩니다",
+            "price": "700000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/17959385573228707584f580e88d53944b35c773b0c4e0534589d77e377c5166807d45382513c0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-29T07:16:40.664Z",
-            "boostedAt": "2026-11-29T07:16:40.664Z",
+            "createdAt": "2026-11-29T07:49:32.560Z",
+            "boostedAt": "2026-11-29T07:49:32.560Z",
             "region": {
-              "name": "화정동"
+              "name": "상무2동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.0994549,
-                "longitude": 126.8842117
+                "latitude": 35.1435327,
+                "longitude": 126.7994511
               },
               {
-                "latitude": 35.1476599,
-                "longitude": 126.8795011
+                "latitude": 35.1552148,
+                "longitude": 126.8597533
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%813-%ED%94%84%EB%A1%9C-nt940xft-%EA%B7%B8%EB%A0%88%EC%9D%B4-27avkjfrwghz/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%813-%ED%94%84%EB%A1%9C-nt940xft-%EA%B7%B8%EB%A0%88%EC%9D%B4-27avkjfrwghz/",
-            "title": "삼성 갤럭시북3 프로 NT940XFT 그레이",
-            "content": "인텔 13세대 i5 프로세서와 16GB 램을 탑재한 노트북이에요. 256GB 저장 공간을 갖추고 있으며 AKG 사운드를 지원해요. \n윈도우 11\nms 오피스, 한글 깔려있어요\n\n상판에 살짝 눌림자국이 있고 옆면에 힌지에 조금 떠있어요. 올린 사진 참고 하세요.",
-            "price": "730000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/1795936068641c98a962b3c99d9f692e2763f4bb56ed33074a6ffa221668d265a747bed96fa390.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B815%EC%9D%B8%EC%B9%98-hzrofk2r88fq/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B815%EC%9D%B8%EC%B9%98-hzrofk2r88fq/",
+            "title": "삼성 갤럭시북 노트북 화이트15인치",
+            "content": "깔끔한 화이트 컬러의 삼성 갤럭시북이에요.\n노트북 본체와 함께 구성되어 있어요.\n가벼운 작업이나 학습용으로 활용하기 좋아요.\n\n삼성 노트북 판매합니다\nCPU: 인텔 셀러론 6305\nRAM: 4GB\nSSD: 약 256GB\n윈도우 11 설치\n인터넷, 유튜브, 간단한 문서 작업용\n중고 제품이라 사용감은 있습니다. 기본적인 사무용이나 인터넷용으로 사용하실 분께 추천합니다.\n중고특성상 반품×교환× 물건은 세종에 있어요 서울에서 구매 희망 하시는 분은 바로구매나 택배 거래 가능합니다",
+            "price": "170000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/1271a217-01d9-47e6-9e5b-02e92ec5954a.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-11-29T07:15:04.947Z",
-            "boostedAt": "2026-11-29T07:15:04.947Z",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-11-29T07:52:34.461Z",
+            "boostedAt": "2026-11-29T07:52:34.460Z",
             "region": {
-              "name": "반포본동"
+              "name": "을지로동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.5078586,
-                "longitude": 127.0403941
+                "latitude": 36.511232,
+                "longitude": 127.2563121
               },
               {
-                "latitude": 37.4968465,
-                "longitude": 126.9998377
+                "latitude": 37.5685274,
+                "longitude": 127.0017334
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-11-29T07:19:20.645Z\",\"boostedAt\":\"2026-11-29T07:19:20.643Z\",\"region\":{\"name\":\"잠원동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-29T07:16:40.664Z\",\"boostedAt\":\"2026-11-29T07:16:40.664Z\",\"region\":{\"name\":\"화정동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-29T07:15:04.947Z\",\"boostedAt\":\"2026-11-29T07:15:04.947Z\",\"region\":{\"name\":\"반포본동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-11-29T07:19:59.178Z\",\"boostedAt\":\"2026-11-29T07:19:59.178Z\",\"region\":{\"name\":\"탕정면\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-29T07:18:08.156Z\",\"boostedAt\":\"2026-11-29T07:18:08.143Z\",\"region\":{\"name\":\"역삼동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-11-29T07:53:21.834Z\",\"boostedAt\":\"2026-11-29T07:53:21.832Z\",\"region\":{\"name\":\"방배4동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-11-29T07:49:32.560Z\",\"boostedAt\":\"2026-11-29T07:49:32.560Z\",\"region\":{\"name\":\"상무2동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-11-29T07:52:34.461Z\",\"boostedAt\":\"2026-11-29T07:52:34.460Z\",\"region\":{\"name\":\"을지로동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-11-29T07:54:29.035Z\",\"boostedAt\":\"2026-11-29T07:54:29.034Z\",\"region\":{\"name\":\"서초4동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-11-29T07:39:20.956Z\",\"boostedAt\":\"2026-11-29T07:39:20.954Z\",\"region\":{\"name\":\"반포동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":270,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성갤럭시북2(750xee)i5-1240p 16GB R",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":268,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 노트북 실버 i7 8GB RAM 128GB SSD",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":false,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":false,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_op",
@@ -147,24 +145,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1128,
-    "globalUniqueListings": 289,
+    "searchUniqueListings": 1126,
+    "globalUniqueListings": 287,
     "duplicateListingsRemoved": 839,
-    "detailQueueStart": 24,
-    "freshDetailTasks": 24,
+    "detailQueueStart": 26,
+    "freshDetailTasks": 26,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 24,
-    "detailSucceeded": 23,
-    "detailFailed": 1,
-    "detail404": 1,
+    "detailRequestsExecuted": 26,
+    "detailSucceeded": 26,
+    "detailFailed": 0,
+    "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 289,
+    "postedAtResolvedFromSearch": 287,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 1,
-    "scanDurationMs": 108729,
+    "candidateCount": 0,
+    "scanDurationMs": 111109,
     "cities": [
       {
         "city": "군포시",
@@ -177,7 +175,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 282,
-        "durationMs": 12505
+        "durationMs": 12536
       },
       {
         "city": "의왕시",
@@ -193,7 +191,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 284,
-        "durationMs": 25722
+        "durationMs": 25720
       },
       {
         "city": "안양시",
@@ -210,8 +208,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 286,
-        "durationMs": 35477
+        "uniqueListings": 284,
+        "durationMs": 35682
       },
       {
         "city": "과천시",
@@ -223,52 +221,16 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 276,
-        "durationMs": 6639
+        "durationMs": 6552
       }
     ],
-    "finalCandidateCount": 1,
+    "finalCandidateCount": 0,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 108742
+    "durationMs": 111116
   },
-  "candidates": [
-    {
-      "id": "8ozh26w4a8bg",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 1600000,
-      "priceDropPercent": null,
-      "city": "안양시",
-      "location": "호계동",
-      "regionPath": "경기도 안양시 동안구 호계동",
-      "title": "애플 맥북 m1 프로 16인치 32g 512기가 팝니다.(풀박스)",
-      "modelHint": "애플 맥북 m1 프로 16인치 32g 512기가 팝니다.(풀박스)",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": 32,
-      "ambiguousMemoryGB": 32,
-      "hardwareReviewStatus": "PASS_RAM",
-      "ramEvidence": "램 32기가",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "32g",
-      "storageGB": null,
-      "llmCapability": "WORK_DEV_RAM32",
-      "llmReason": "RAM 32GB 이상 확정 후보",
-      "specConfidence": "confirmed",
-      "postedAt": "2026-11-29T06:56:10.838Z",
-      "boostedAt": "2026-11-29T06:56:10.838Z",
-      "status": "Ongoing",
-      "description": "애플 맥북 m1 프로 16인치 램 32기가 디스크 512기가 입니다.\n\n장비 업그레이드로 판매합니다.\n\n21년도 제품 입니다.\n\n배터리 사이클 수 129 성능  87% 입니다.\n\n외관 찍힘 따로 없고 크게 눈에 보이는 스크래치는 안보입니다.\n\n키보드도 따로 기계식을 써서 거의 치지 않았습니다.(트랙패드도)\n\n충전케이블선만 오염 조금 있습니다.",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-m1-%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-32g-512%EA%B8%B0%EA%B0%80-%ED%8C%9D%EB%8B%88%EB%8B%A4-%ED%92%80%EB%B0%95%EC%8A%A4-8ozh26w4a8bg/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    }
-  ]
+  "candidates": []
 }
