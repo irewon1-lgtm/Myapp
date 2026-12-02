@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T01:32:31.590834Z",
+  "updatedAt": "2026-12-02T02:12:38.925845Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -18680,27 +18680,27 @@
     "i88p4zjkxgif": {
       "id": "i88p4zjkxgif",
       "title": "에이서 프레데터 트리톤 17X 게이밍노트북(rtx4090)",
-      "price": 3200000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 3150000,
+      "previousPrice": 3200000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "관양동",
       "cpuHint": "i9-13900HX",
       "gpuHint": "rtx4090",
       "vramGB": 16,
       "ramGB": 32,
-      "ambiguousMemoryGB": null,
+      "ambiguousMemoryGB": 32,
       "hardwareReviewStatus": "PASS_RAM_VRAM",
-      "ramEvidence": "램 32GB",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": null,
-      "storageGB": null,
+      "ramEvidence": "32GB 램",
+      "vramEvidence": "VRAM 16GB",
+      "ambiguousMemoryEvidence": "/32GB",
+      "storageGB": 1024,
       "llmCapability": "HYBRID_WORK_LOCAL_LLM",
       "llmReason": "RAM 32GB 이상 + VRAM 16GB 이상 확정 후보",
       "postedAt": "2026-11-29T09:03:06.988Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EC%97%90%EC%9D%B4%EC%84%9C-%ED%94%84%EB%A0%88%EB%8D%B0%ED%84%B0-%ED%8A%B8%EB%A6%AC%ED%86%A4-17x-%EA%B2%8C%EC%9D%B4%EB%B0%8D%EB%85%B8%ED%8A%B8%EB%B6%81-rtx4090-i88p4zjkxgif/",
       "firstAlertedAt": "2026-11-29T09:23:00.303160Z",
-      "lastCandidateAt": "2026-11-29T09:23:00.303160Z"
+      "lastCandidateAt": "2026-12-02T02:12:38.925845Z"
     },
     "wu7hmiog32rc": {
       "id": "wu7hmiog32rc",
