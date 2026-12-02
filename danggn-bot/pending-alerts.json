@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T16:22:04.500834Z",
+  "updatedAt": "2026-12-02T17:02:05.701228Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -18801,6 +18801,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt270e5j-i3-4%EC%84%B8%EB%8C%80-8gb-128gb-jifrxye2jhxa/",
       "firstAlertedAt": "2026-12-02T15:02:09.526447Z",
       "lastCandidateAt": "2026-12-02T15:02:09.526447Z"
+    },
+    "jw73c8o92h25": {
+      "id": "jw73c8o92h25",
+      "title": "애플 맥북프로 13인치 i7 16G 실버(Early 2015)",
+      "price": 200000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "과천시",
+      "location": "중앙동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16G",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-02T16:46:45.655Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-13%EC%9D%B8%EC%B9%98-i7-16g-%EC%8B%A4%EB%B2%84-early-2015-jw73c8o92h25/",
+      "firstAlertedAt": "2026-12-02T17:02:05.701228Z",
+      "lastCandidateAt": "2026-12-02T17:02:05.701228Z"
     }
   }
 }
