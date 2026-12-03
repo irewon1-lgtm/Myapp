@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T07:02:15.727791Z",
+  "updatedAt": "2026-12-03T07:42:22.347137Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -18951,6 +18951,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-%EC%8A%A4%EA%B7%B8-i9-ram-16gb-1tb-c7f6m3mprxan/",
       "firstAlertedAt": "2026-12-03T07:02:15.727791Z",
       "lastCandidateAt": "2026-12-03T07:02:15.727791Z"
+    },
+    "qp2bd6zqc89f": {
+      "id": "qp2bd6zqc89f",
+      "title": "삼성 갤럭시북3 프로 360 실버(네고 가능)",
+      "price": 220000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "비산동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM: 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-03T07:28:00.965Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%813-%ED%94%84%EB%A1%9C-360-%EC%8B%A4%EB%B2%84-%EB%84%A4%EA%B3%A0-%EA%B0%80%EB%8A%A5-qp2bd6zqc89f/",
+      "firstAlertedAt": "2026-12-03T07:42:22.347137Z",
+      "lastCandidateAt": "2026-12-03T07:42:22.347137Z"
+    },
+    "d6yt4ef8rvh5": {
+      "id": "d6yt4ef8rvh5",
+      "title": "맥북프로 m4 14인치 24gb 512gb",
+      "price": 2750000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 24,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "24gb",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-03T07:03:55.242Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-m4-14%EC%9D%B8%EC%B9%98-24gb-512gb-d6yt4ef8rvh5/",
+      "firstAlertedAt": "2026-12-03T07:42:22.347137Z",
+      "lastCandidateAt": "2026-12-03T07:42:22.347137Z"
     }
   }
 }
