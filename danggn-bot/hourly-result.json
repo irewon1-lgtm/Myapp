@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T05:42:48.235Z",
+  "generatedAt": "2026-12-03T06:22:34.152Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,9 +16,7 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": [
-      "의왕시: detail failed 246ja6tn3eha: Error: HTTP 404 Not Found"
-    ]
+    "warnings": []
   },
   "rules": {
     "newnessField": "postedAt",
@@ -57,89 +55,93 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-4gb-ram-ssd-119gb-aux6mt819vav/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-4gb-ram-ssd-119gb-aux6mt819vav/",
-            "title": "삼성 노트북 블랙 4GB RAM SSD 119GB",
-            "content": "삼성 노트북 블랙 색상이에요. 4GB RAM과 119GB SSD가 탑재되어 있어요. 간단한 웹 서핑이나 문서 작업용으로 적합해요. 가벼운 용도로 사용하기 좋아요. 밧데리가 약해서 충전기 선 달고 사용 해야합니다 \n충전기 없이 사용을안해봐서 시간을 모르겠습니다",
-            "price": "35000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17962759410627528137881465fe091adb1c706ee0303b4355febeb05af6dc1d62a72067e14360.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%84%BC%EC%8A%A4q45-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%95%9C%EA%B8%80-%EC%98%A4%ED%94%BC%EC%8A%A4-dyfjax5qabm8/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%84%BC%EC%8A%A4q45-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%95%9C%EA%B8%80-%EC%98%A4%ED%94%BC%EC%8A%A4-dyfjax5qabm8/",
+            "title": "삼성 센스Q45 노트북 (한글/오피스)",
+            "content": "삼성 센스Q45 모델입니다.\n\n윈도우 7 홈 프리미엄 OS가 설치되어 있습니다.\n\n노트북,전원 어댑터,배터리 구성입니다.\n\n디스플레이, 스피커, 터치패드, 연결포트, 무선인터넷 전부 정상이며, 특히 배터리도 오래 갑니다!\n\n한글 오피스가 설치되어 있고, 인터넷(유튜브)도 바로 접속이 가능합니다.",
+            "price": "50000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/dea0ba67-1f41-4f42-a0e3-27ed6be2a61e.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-03T05:34:00.332Z",
-            "boostedAt": "2026-12-03T05:34:00.329Z",
+            "createdAt": "2026-12-03T05:58:15.556Z",
+            "boostedAt": "2026-12-03T05:58:15.556Z",
             "region": {
-              "name": "언양읍"
+              "name": "성수동2가"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.5670283,
-                "longitude": 129.1094785
+                "latitude": 37.6134406,
+                "longitude": 126.9754558
+              },
+              {
+                "latitude": 37.5426816,
+                "longitude": 127.0553628
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/15-6%EC%9D%B8%EC%B9%98-i5-%EB%85%B8%ED%8A%B8%EB%B6%81-fugd9mg4rbxi/",
-            "href": "/kr/buy-sell/15-6%EC%9D%B8%EC%B9%98-i5-%EB%85%B8%ED%8A%B8%EB%B6%81-fugd9mg4rbxi/",
-            "title": "15.6인치 i5 노트북",
-            "content": "15.6인치 ASUS 노트북 팔아요\n\nIntel Core i5-8250U 프로세서\nDDR4  8GB×1 RAM (메모리 슬롯 2개, 추가 가능)\nSSD 256GB (추가.가능)\n노트북, 충전기 구성\n\n외관 양호하고, 배터리 효율 100%입니다.",
-            "price": "200000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/64ee4674-f0d8-4a29-9f0e-b61ee48dabad.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-15%EC%9D%B8%EC%B9%98-%ED%99%94%EC%9D%B4%ED%8A%B8-15z960-gr3hk-6wuccdc6vkg3/",
+            "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-15%EC%9D%B8%EC%B9%98-%ED%99%94%EC%9D%B4%ED%8A%B8-15z960-gr3hk-6wuccdc6vkg3/",
+            "title": "LG 그램 15인치 화이트 15Z960-GR3HK",
+            "content": "LG 그램 노트북 화이트 색상이에요. Intel i3 프로세서와 4GB RAM, 238GB SSD를 탑재하고 있어요. 가볍게 휴대하며 사용하기 좋은 모델이에요.\n\n버튼 3개 안눌러짐 이슈 있어요 그외 양호해요 사용감 있어요",
+            "price": "175000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/17955195694555a3e111ecb2af27d478c345f75d145c2ad23b4877991882123b09b6105705fd50.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-03T05:04:29.538Z",
-            "boostedAt": "2026-12-03T05:04:29.538Z",
+            "createdAt": "2026-11-24T11:27:54.093Z",
+            "boostedAt": "2026-12-03T06:05:57.481Z",
             "region": {
-              "name": "월성1동"
+              "name": "서강동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.823236,
-                "longitude": 128.534384
+                "latitude": 37.2863349,
+                "longitude": 126.8145435
               },
               {
-                "latitude": 35.6306675,
-                "longitude": 128.4229668
+                "latitude": 37.5474255,
+                "longitude": 126.9295438
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-15%EC%9D%B8%EC%B9%98-zfpgbbzmy2ac/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-15%EC%9D%B8%EC%B9%98-zfpgbbzmy2ac/",
-            "title": "삼성노트북 15인치",
-            "content": "삼성노트북 15인치 NT270E \n강의,서핑,유튜브,영화,주식 용도 \n바로사용 하도록 셋팅되어있슴 \n\n- 인텔 펜티엄 3825U CPU \n- 4기가 메모리 설치됨 \n- 삼성 SSD 128기가하드 설치됨 \n- HD 그랙픽\n - 배터리 3시간정도 표시됨 \n- 사용감있고 생활기스 있슴 \n- 노트북 및 충전기 드림 \n\n윈도우11프로 새로설치됨 \n워드,엑셀,한글,파워포인트설치 \n바로사용 하시면 됩니다\n\n",
-            "price": "110000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/2b45efac-75fd-41a4-8700-b3bede804d6b.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/15-6%EC%9D%B8%EC%B9%98-%EC%82%BC%EC%84%B1-%EC%84%BC%EC%8A%A4-rf510-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-33fajsrup4e2/",
+            "href": "/kr/buy-sell/15-6%EC%9D%B8%EC%B9%98-%EC%82%BC%EC%84%B1-%EC%84%BC%EC%8A%A4-rf510-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-33fajsrup4e2/",
+            "title": "15.6인치 삼성 센스 RF510 노트북 i5",
+            "content": "\n인텔 코어 i5 M460 프로세서와 2GB 램을 탑재한 삼성 노트북이에요. 일반 노트북하드 250GB\n\n윈도우 7 홈 프리미엄 버전이 설치되어 있어요. 가벼운 사무용이나 영상 시청용으로 활용하기 좋아요.\n\n인터넷 크롬으로 잘 됩니디. 유튜브감상 아주 잘됩니다. 끊김없이 잘 작동됩니다.\n\n영화감상 음악감상 문서작성 인강 등으로 적당합니다. \n\nCDRW 잘 작동합니다. 음악CD DVD 감상용으로 좋아요.\n\n윈도우10 업글 가능합니다. 구지 업글이 필요한지는 모르겠지만 필요하시면 SSD 넣어 업글하시면 됩니다.  램도 같이 업글해야됩니다.\n\n와이파이칩이 없어서 wifi 동글 같이 드립니다.\n\n배터리 성능이 아직 괜찮습니다.\n\n노트북과 삼성 정품 어댑터 드립니다.",
+            "price": "50000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/7d7d73ca-c9ef-4503-a27b-b5d474b544f6.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-03T04:57:33.944Z",
-            "boostedAt": "2026-12-03T04:57:33.944Z",
+            "createdAt": "2026-12-03T06:01:19.084Z",
+            "boostedAt": "2026-12-03T06:01:19.084Z",
             "region": {
-              "name": "배방읍"
+              "name": "신암3동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 36.7529752,
-                "longitude": 127.0301052
+                "latitude": 35.8793126,
+                "longitude": 128.6245363
               },
               {
-                "latitude": 36.7773616,
-                "longitude": 127.053439
+                "latitude": 35.8037329,
+                "longitude": 128.7388839
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-03T05:34:00.332Z\",\"boostedAt\":\"2026-12-03T05:34:00.329Z\",\"region\":{\"name\":\"언양읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-03T05:04:29.538Z\",\"boostedAt\":\"2026-12-03T05:04:29.538Z\",\"region\":{\"name\":\"월성1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-03T04:57:33.944Z\",\"boostedAt\":\"2026-12-03T04:57:33.944Z\",\"region\":{\"name\":\"배방읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-03T05:24:09.758Z\",\"boostedAt\":\"2026-12-03T05:24:09.757Z\",\"region\":{\"name\":\"반월동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-24T09:51:40.082Z\",\"boostedAt\":\"2026-12-03T04:16:07.947Z\",\"region\":{\"name\":\"풍천면\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-03T05:58:15.556Z\",\"boostedAt\":\"2026-12-03T05:58:15.556Z\",\"region\":{\"name\":\"성수동2가\"},\"category\":null,\"contentCo",
+          "createdAt\":\"2026-11-24T11:27:54.093Z\",\"boostedAt\":\"2026-12-03T06:05:57.481Z\",\"region\":{\"name\":\"서강동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-03T06:01:19.084Z\",\"boostedAt\":\"2026-12-03T06:01:19.084Z\",\"region\":{\"name\":\"신암3동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-03T06:05:50.475Z\",\"boostedAt\":\"2026-12-03T06:05:50.472Z\",\"region\":{\"name\":\"한강로3가\"},\"category\":null,\"contentCo",
+          "createdAt\":\"2026-12-03T06:14:53.588Z\",\"boostedAt\":\"2026-12-03T06:14:53.587Z\",\"region\":{\"name\":\"상계8동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":57,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 블랙 4GB RAM SSD 119GB\",\"d",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":56,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 센스Q45 노트북 (한글/오피스)\",\"descrip",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":false,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":false,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_op",
@@ -147,24 +149,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1350,
-    "globalUniqueListings": 618,
-    "duplicateListingsRemoved": 732,
-    "detailQueueStart": 35,
-    "freshDetailTasks": 35,
+    "searchUniqueListings": 1220,
+    "globalUniqueListings": 457,
+    "duplicateListingsRemoved": 763,
+    "detailQueueStart": 32,
+    "freshDetailTasks": 32,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 35,
-    "detailSucceeded": 34,
-    "detailFailed": 1,
-    "detail404": 1,
+    "detailRequestsExecuted": 32,
+    "detailSucceeded": 32,
+    "detailFailed": 0,
+    "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 618,
+    "postedAtResolvedFromSearch": 457,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 3,
-    "scanDurationMs": 132268,
+    "candidateCount": 1,
+    "scanDurationMs": 118643,
     "cities": [
       {
         "city": "군포시",
@@ -176,8 +178,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 218,
-        "durationMs": 12834
+        "uniqueListings": 253,
+        "durationMs": 12876
       },
       {
         "city": "의왕시",
@@ -192,8 +194,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 495,
-        "durationMs": 36086
+        "uniqueListings": 372,
+        "durationMs": 25814
       },
       {
         "city": "안양시",
@@ -210,8 +212,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 372,
-        "durationMs": 35077
+        "uniqueListings": 351,
+        "durationMs": 35260
       },
       {
         "city": "과천시",
@@ -222,119 +224,49 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 265,
-        "durationMs": 6734
+        "uniqueListings": 244,
+        "durationMs": 6530
       }
     ],
-    "finalCandidateCount": 3,
+    "finalCandidateCount": 1,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 132274
+    "durationMs": 118649
   },
   "candidates": [
     {
-      "id": "nkgqeorenb1n",
+      "id": "zedq1298k1gp",
       "changeType": "new",
       "previousPrice": null,
-      "price": 2000000,
+      "price": 580000,
       "priceDropPercent": null,
       "city": "안양시",
-      "location": "안양2동",
-      "regionPath": "경기도 안양시 만안구 안양2동",
-      "title": "삼성 갤럭시북4 울트라 16인치 그라파이트 NT960XGL-XC72G",
-      "modelHint": "삼성 갤럭시북4 울트라 16인치 그라파이트 NT960XGL-XC72G",
+      "location": "비산1동",
+      "regionPath": "경기도 안양시 동안구 비산1동",
+      "title": "삼성 갤럭시북 플렉스2 노트북 512 16램",
+      "modelHint": "삼성 갤럭시북 플렉스2 노트북 512 16램",
       "cpuHint": null,
       "cpuBaselinePass": null,
-      "gpuHint": "RTX 4050",
+      "gpuHint": null,
       "vramGB": null,
-      "ramGB": 32,
-      "ambiguousMemoryGB": null,
-      "hardwareReviewStatus": "PASS_RAM",
-      "ramEvidence": "RAM: 32GB",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": null,
-      "storageGB": 1024,
-      "llmCapability": "WORK_DEV_RAM32",
-      "llmReason": "RAM 32GB 이상 확정 후보",
-      "specConfidence": "confirmed",
-      "postedAt": "2026-12-03T05:24:13.054Z",
-      "boostedAt": "2026-12-03T05:24:13.054Z",
-      "status": "Ongoing",
-      "description": "안녕하세요! 삼성 갤럭시북4 울트라 16인치 모델 판매합니다.\n약 2년전쯤 영상 편집 입문용으로 구매했으나, 초반 3개월 정도 사용 후 작업할 일이 없어져 보관 위주로 간간이 사용했습니다. 사용감이 적어 외관 및 기능 모두 A급 컨디션 유지 중입니다.\n​판매 전 삼성 공식 서비스센터에서 전체 점검 완료했으며, 모든 기능 이상 없음 판정받았습니다. 배터리 효율도 100% 그대로라 새 제품급 성능으로 쾌적하게 사용하실 수 있습니다.\n박스 보관중이라 같이 드릴 수 있습니다.\n\n​💻 주요 스펙\n​모델명: 삼성 갤럭시북4 울트라 (NT960XGL-XC72G)\n​색상 / 화면: 그라파이트 / 16인치\n​CPU: 인텔 코어 Ultra 7\n​RAM: 32GB\n​저장장치: SSD 1TB\n​그래픽: NVIDIA GeForce RTX 4050\n​배터리 효율: 100%\n\n​🎁 기본 구성품 및 추가 증정품\n​기본 구성: 정품 충전기, 로지텍 M240 무선 마우스\n​추가 증정: 사용하던 노트북 거치대 (별도 구매 없이 바로 사용 가능!)\n파우치 필요하시면 같이 드릴게요.\n\n​📍 거래 안내\n​고가 전자제품인 만큼 직접 상태 확인 후 거래하시는 직거래 선호합니다. (거래 희망 장소: 안양역,관악역 / 박달동 인근)\n​초기화 완료해 두었으며, 편하게 채팅 주세요!",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%814-%EC%9A%B8%ED%8A%B8%EB%9D%BC-16%EC%9D%B8%EC%B9%98-%EA%B7%B8%EB%9D%BC%ED%8C%8C%EC%9D%B4%ED%8A%B8-nt960xgl-xc72g-nkgqeorenb1n/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    },
-    {
-      "id": "2ah19gpvgdt3",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 2000000,
-      "priceDropPercent": null,
-      "city": "안양시",
-      "location": "관양동",
-      "regionPath": "경기도 안양시 동안구 관양동",
-      "title": "레노버 씽크패드 X1 익스트림 Gen 4 블랙",
-      "modelHint": "레노버 씽크패드 X1 익스트림 Gen 4 블랙",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": "RTX 3080",
-      "vramGB": null,
-      "ramGB": 64,
-      "ambiguousMemoryGB": null,
-      "hardwareReviewStatus": "PASS_RAM",
-      "ramEvidence": "64GB RAM",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": null,
-      "storageGB": null,
-      "llmCapability": "WORK_DEV_RAM32",
-      "llmReason": "RAM 32GB 이상 확정 후보",
-      "specConfidence": "confirmed",
-      "postedAt": "2026-12-03T05:15:30.501Z",
-      "boostedAt": "2026-12-03T05:15:30.499Z",
-      "status": "Ongoing",
-      "description": "인텔 11세대 i9 프로세서와 64GB RAM을 탑재한 고사양 노트북이에요. NVIDIA GeForce RTX 3080 그래픽 카드가 포함되어 있어요. 1.86TB의 넉넉한 저장 공간을 갖추고 있어요. 전문적인 작업에 적합한 모델이에요.",
-      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-x1-%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%A6%BC-gen-4-%EB%B8%94%EB%9E%99-2ah19gpvgdt3/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    },
-    {
-      "id": "yuwkga3cdd4t",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 1700000,
-      "priceDropPercent": null,
-      "city": "안양시",
-      "location": "평촌동",
-      "regionPath": "경기도 안양시 동안구 평촌동",
-      "title": "레노버 리전 5i 15.6 스톰그레이 싸이클 1회",
-      "modelHint": "레노버 리전 5i 15.6 스톰그레이 싸이클 1회",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": "RTX 4060",
-      "vramGB": null,
-      "ramGB": 24,
+      "ramGB": 16,
       "ambiguousMemoryGB": null,
       "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "24GB 램",
+      "ramEvidence": "RAM 16GB",
       "vramEvidence": null,
       "ambiguousMemoryEvidence": null,
-      "storageGB": null,
+      "storageGB": 512,
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "specConfidence": "needs_review",
-      "postedAt": "2026-12-03T01:47:26.467Z",
-      "boostedAt": "2026-12-03T01:47:26.465Z",
+      "postedAt": "2026-12-03T06:03:15.703Z",
+      "boostedAt": "2026-12-03T06:03:15.699Z",
       "status": "Ongoing",
-      "description": "인텔 13세대 코어 i7과 RTX 4060을 탑재한 고성능 노트북이에요. 1TB 저장공간과 24GB 램을 갖춘 넉넉한 사양이에요. 게임이나 작업용으로 활용하기 좋아요.\n윈도우 정품 설치 되어있습니다. \n전원선 있고 박스는 없으나 상태는 최상입니다.",
-      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%A6%AC%EC%A0%84-5i-15-6-%EC%8A%A4%ED%86%B0%EA%B7%B8%EB%A0%88%EC%9D%B4-%EC%8B%B8%EC%9D%B4%ED%81%B4-1%ED%9A%8C-yuwkga3cdd4t/",
+      "description": "🔴 평촌 엘프라우드 앞 직거래  (다른곳불가능)\n\n모델명 : NT930QDA-K71AZ\n색상 : 핑크\n\n■ 제품 사양\n* 인텔 11세대 i7-1160G7\n* RAM 16GB / SSD 512GB\n* 13.3인치 FHD QLED 터치스크린\n* 360도 회전 및 태블릿 모드 지원\n* 내장형 S펜 지원\n* 지문 인식 및 키보드 백라이트\n* 썬더볼트4 및 USB-C 고속 충전\n* 1.16kg 초경량 노트북\n\n\n갤럭시북 플렉스2 박스풀셋 판매합니다\n고장수리 없이 사용했고\n모서리 쪽 찍힘 있습니다\n사진 참고해주세요\n\n그외 박스 풀셋으로\n아답터 usb hdmi 선 판매당시 받은거\n그대로 다 있습니다!\n\n포맷해논 상태라\n마이크로 계정 설정 후 바로 사용가능합니다\n\n기계라 직거래만 합니다\n(네고문의X)\n\n원하심 6-7만원상당 로지택 버티컬 마우스\n+2만원에 함께 드려요\n사용감은 있지만 깨끗합니다",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-%ED%94%8C%EB%A0%89%EC%8A%A42-%EB%85%B8%ED%8A%B8%EB%B6%81-512-16%EB%9E%A8-zedq1298k1gp/",
       "favoriteCount": 0,
       "chatCount": 0,
       "sellerName": null,
