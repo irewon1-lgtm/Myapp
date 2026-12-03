@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T05:02:18.181Z",
+  "generatedAt": "2026-12-03T05:42:48.235Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,7 +16,9 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": []
+    "warnings": [
+      "의왕시: detail failed 246ja6tn3eha: Error: HTTP 404 Not Found"
+    ]
   },
   "rules": {
     "newnessField": "postedAt",
@@ -55,6 +57,54 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-4gb-ram-ssd-119gb-aux6mt819vav/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-4gb-ram-ssd-119gb-aux6mt819vav/",
+            "title": "삼성 노트북 블랙 4GB RAM SSD 119GB",
+            "content": "삼성 노트북 블랙 색상이에요. 4GB RAM과 119GB SSD가 탑재되어 있어요. 간단한 웹 서핑이나 문서 작업용으로 적합해요. 가벼운 용도로 사용하기 좋아요. 밧데리가 약해서 충전기 선 달고 사용 해야합니다 \n충전기 없이 사용을안해봐서 시간을 모르겠습니다",
+            "price": "35000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17962759410627528137881465fe091adb1c706ee0303b4355febeb05af6dc1d62a72067e14360.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-03T05:34:00.332Z",
+            "boostedAt": "2026-12-03T05:34:00.329Z",
+            "region": {
+              "name": "언양읍"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.5670283,
+                "longitude": 129.1094785
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/15-6%EC%9D%B8%EC%B9%98-i5-%EB%85%B8%ED%8A%B8%EB%B6%81-fugd9mg4rbxi/",
+            "href": "/kr/buy-sell/15-6%EC%9D%B8%EC%B9%98-i5-%EB%85%B8%ED%8A%B8%EB%B6%81-fugd9mg4rbxi/",
+            "title": "15.6인치 i5 노트북",
+            "content": "15.6인치 ASUS 노트북 팔아요\n\nIntel Core i5-8250U 프로세서\nDDR4  8GB×1 RAM (메모리 슬롯 2개, 추가 가능)\nSSD 256GB (추가.가능)\n노트북, 충전기 구성\n\n외관 양호하고, 배터리 효율 100%입니다.",
+            "price": "200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/64ee4674-f0d8-4a29-9f0e-b61ee48dabad.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-03T05:04:29.538Z",
+            "boostedAt": "2026-12-03T05:04:29.538Z",
+            "region": {
+              "name": "월성1동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.823236,
+                "longitude": 128.534384
+              },
+              {
+                "latitude": 35.6306675,
+                "longitude": 128.4229668
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-15%EC%9D%B8%EC%B9%98-zfpgbbzmy2ac/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-15%EC%9D%B8%EC%B9%98-zfpgbbzmy2ac/",
             "title": "삼성노트북 15인치",
@@ -79,90 +129,42 @@
                 "longitude": 127.053439
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EA%B8%B0%EA%B0%80%EB%B0%94%EC%9D%B4%ED%8A%B8-%EA%B2%8C%EC%9D%B4%EB%B0%8D-a16-rtx-5060-%EB%B8%94%EB%9E%99-ufpcqcjxz18m/",
-            "href": "/kr/buy-sell/%EA%B8%B0%EA%B0%80%EB%B0%94%EC%9D%B4%ED%8A%B8-%EA%B2%8C%EC%9D%B4%EB%B0%8D-a16-rtx-5060-%EB%B8%94%EB%9E%99-ufpcqcjxz18m/",
-            "title": "기가바이트 게이밍 A16 RTX 5060 블랙",
-            "content": "유튜버 해보고 싶어서 샀는데 작심삼일이라 내놓습니다  사진처럼 9월 27일 구매 후 총 사용 시간 2시간도 안 됐습니다\n추가로 노트북을 사면서 따로 구매했던 5만 원 넘는 로지텍 무선 마우스와 2만 원짜리 파우치, 7만원짜리 DJi 무선 핀마이크 및 수신기 그리고 새 상품인 사은품 책가방 전부 드리겠습니다(노트북 구매 시 받은 박스도 보관하고 있습니다) 모든게 사용 횟수가 없다보니 다 새상품이라고 해도 될 정도입니다\n모두 가져가시는 조건으로 170만원입니다\n빠른 방문 가능하신 분과 거래하겠습니다\n\nhttps://naver.me/xaTq1d9g\n\n저 구매링크와 달리 딱 하나 제껀 5060이라 현재는 230만원 이상 주고 구매하셔야 합니다 \n저는 추가로 마우스 가방 등 부속품 드리기에 이득입니다\n스펙\nintel i7-13620H / DDR5 5200MHz 16GB*1 / RTX5060 GDDR7 8G / SSD Gen 512G / 16\" / WQXGA 165Hz(100% sRGB) / 400nit / TGP 85W / Free Dos \n원도우11 설치(정품x)",
-            "price": "1700000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/144c3acc-3379-4dae-92ba-c9dcb4ac88c9.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-11-18T14:02:13.572Z",
-            "boostedAt": "2026-12-03T04:53:02.042Z",
-            "region": {
-              "name": "개포4동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4849393,
-                "longitude": 127.0347143
-              },
-              {
-                "latitude": 37.1924228,
-                "longitude": 127.0694691
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/lg%EB%85%B8%ED%8A%B8%EB%B6%8115u470-gx38k-i3-7100u-ram-ddr4-8g-ssd-128g-vs8b6ygfquys/",
-            "href": "/kr/buy-sell/lg%EB%85%B8%ED%8A%B8%EB%B6%8115u470-gx38k-i3-7100u-ram-ddr4-8g-ssd-128g-vs8b6ygfquys/",
-            "title": "LG노트북15U470-GX38K i3-7100U RAM(ddr4)8G, SSD 128G",
-            "content": "2017년 10 월 제조 제품입니다\n윈도우11 오피스 한글등 프로그램 새로 깔아 놓아 비로 사용가능합니다. \n\n본체+충전기+마우스\n\n디스플레이: 15.6인치(약 39.6cm) FHD(1920x1080) IPS LED\nCPU: 인텔 코어 i3-7100U (7세대, 2.4GHz)\n그래픽: 인텔 HD 그래픽스 128 (내장)\n메모리  DDR4 8GB\n저장장치: SSD 128G\n무게: 약 1.89kg",
-            "price": "190000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/65b5ea0d-f889-42bc-998a-41fdf5a7241f.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-03T04:58:36.067Z",
-            "boostedAt": "2026-12-03T04:58:36.065Z",
-            "region": {
-              "name": "교동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.7614505,
-                "longitude": 128.8835269
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-03T05:34:00.332Z\",\"boostedAt\":\"2026-12-03T05:34:00.329Z\",\"region\":{\"name\":\"언양읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-03T05:04:29.538Z\",\"boostedAt\":\"2026-12-03T05:04:29.538Z\",\"region\":{\"name\":\"월성1동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-03T04:57:33.944Z\",\"boostedAt\":\"2026-12-03T04:57:33.944Z\",\"region\":{\"name\":\"배방읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-18T14:02:13.572Z\",\"boostedAt\":\"2026-12-03T04:53:02.042Z\",\"region\":{\"name\":\"개포4동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-03T04:58:36.067Z\",\"boostedAt\":\"2026-12-03T04:58:36.065Z\",\"region\":{\"name\":\"교동\"},\"category\":null,\"contentCoord",
-          "createdAt\":\"2026-12-03T04:47:56.323Z\",\"boostedAt\":\"2026-12-03T04:47:56.321Z\",\"region\":{\"name\":\"재송동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-03T05:24:09.758Z\",\"boostedAt\":\"2026-12-03T05:24:09.757Z\",\"region\":{\"name\":\"반월동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-11-24T09:51:40.082Z\",\"boostedAt\":\"2026-12-03T04:16:07.947Z\",\"region\":{\"name\":\"풍천면\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":278,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성노트북 15인치\",\"description\":\"삼성노",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":57,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 블랙 4GB RAM SSD 119GB\",\"d",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":false,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":false,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_op",
-          "import \"/_remix/manifest-619ccdf7.js\";\nimport * as route0 from \"/_remix/root-yEBMzO0G.js\";\nimport * as route1 from \"/_remix/_buy-sell-shell-7GquPHwO.js\";\nimport * as route2 from \"/_remix/_buy-sell-shell.kr.search.buy-sel"
+          "import \"/_remix/manifest-80c7e7e7.js\";\nimport * as route0 from \"/_remix/root-CQn7i3LA.js\";\nimport * as route1 from \"/_remix/_buy-sell-shell-BYzxjvGZ.js\";\nimport * as route2 from \"/_remix/_buy-sell-shell.kr.search.buy-sel"
         ]
       }
     },
-    "searchUniqueListings": 1138,
-    "globalUniqueListings": 288,
-    "duplicateListingsRemoved": 850,
-    "detailQueueStart": 23,
-    "freshDetailTasks": 23,
+    "searchUniqueListings": 1350,
+    "globalUniqueListings": 618,
+    "duplicateListingsRemoved": 732,
+    "detailQueueStart": 35,
+    "freshDetailTasks": 35,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 23,
-    "detailSucceeded": 23,
-    "detailFailed": 0,
-    "detail404": 0,
+    "detailRequestsExecuted": 35,
+    "detailSucceeded": 34,
+    "detailFailed": 1,
+    "detail404": 1,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 288,
+    "postedAtResolvedFromSearch": 618,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 107983,
+    "candidateCount": 3,
+    "scanDurationMs": 132268,
     "cities": [
       {
         "city": "군포시",
@@ -174,8 +176,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 285,
-        "durationMs": 12860
+        "uniqueListings": 218,
+        "durationMs": 12834
       },
       {
         "city": "의왕시",
@@ -190,8 +192,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 286,
-        "durationMs": 26134
+        "uniqueListings": 495,
+        "durationMs": 36086
       },
       {
         "city": "안양시",
@@ -208,8 +210,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 286,
-        "durationMs": 35425
+        "uniqueListings": 372,
+        "durationMs": 35077
       },
       {
         "city": "과천시",
@@ -220,17 +222,123 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 281,
-        "durationMs": 6404
+        "uniqueListings": 265,
+        "durationMs": 6734
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 3,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 107987
+    "durationMs": 132274
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "nkgqeorenb1n",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 2000000,
+      "priceDropPercent": null,
+      "city": "안양시",
+      "location": "안양2동",
+      "regionPath": "경기도 안양시 만안구 안양2동",
+      "title": "삼성 갤럭시북4 울트라 16인치 그라파이트 NT960XGL-XC72G",
+      "modelHint": "삼성 갤럭시북4 울트라 16인치 그라파이트 NT960XGL-XC72G",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": "RTX 4050",
+      "vramGB": null,
+      "ramGB": 32,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "RAM: 32GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 1024,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "specConfidence": "confirmed",
+      "postedAt": "2026-12-03T05:24:13.054Z",
+      "boostedAt": "2026-12-03T05:24:13.054Z",
+      "status": "Ongoing",
+      "description": "안녕하세요! 삼성 갤럭시북4 울트라 16인치 모델 판매합니다.\n약 2년전쯤 영상 편집 입문용으로 구매했으나, 초반 3개월 정도 사용 후 작업할 일이 없어져 보관 위주로 간간이 사용했습니다. 사용감이 적어 외관 및 기능 모두 A급 컨디션 유지 중입니다.\n​판매 전 삼성 공식 서비스센터에서 전체 점검 완료했으며, 모든 기능 이상 없음 판정받았습니다. 배터리 효율도 100% 그대로라 새 제품급 성능으로 쾌적하게 사용하실 수 있습니다.\n박스 보관중이라 같이 드릴 수 있습니다.\n\n​💻 주요 스펙\n​모델명: 삼성 갤럭시북4 울트라 (NT960XGL-XC72G)\n​색상 / 화면: 그라파이트 / 16인치\n​CPU: 인텔 코어 Ultra 7\n​RAM: 32GB\n​저장장치: SSD 1TB\n​그래픽: NVIDIA GeForce RTX 4050\n​배터리 효율: 100%\n\n​🎁 기본 구성품 및 추가 증정품\n​기본 구성: 정품 충전기, 로지텍 M240 무선 마우스\n​추가 증정: 사용하던 노트북 거치대 (별도 구매 없이 바로 사용 가능!)\n파우치 필요하시면 같이 드릴게요.\n\n​📍 거래 안내\n​고가 전자제품인 만큼 직접 상태 확인 후 거래하시는 직거래 선호합니다. (거래 희망 장소: 안양역,관악역 / 박달동 인근)\n​초기화 완료해 두었으며, 편하게 채팅 주세요!",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%814-%EC%9A%B8%ED%8A%B8%EB%9D%BC-16%EC%9D%B8%EC%B9%98-%EA%B7%B8%EB%9D%BC%ED%8C%8C%EC%9D%B4%ED%8A%B8-nt960xgl-xc72g-nkgqeorenb1n/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "2ah19gpvgdt3",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 2000000,
+      "priceDropPercent": null,
+      "city": "안양시",
+      "location": "관양동",
+      "regionPath": "경기도 안양시 동안구 관양동",
+      "title": "레노버 씽크패드 X1 익스트림 Gen 4 블랙",
+      "modelHint": "레노버 씽크패드 X1 익스트림 Gen 4 블랙",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": "RTX 3080",
+      "vramGB": null,
+      "ramGB": 64,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "64GB RAM",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "specConfidence": "confirmed",
+      "postedAt": "2026-12-03T05:15:30.501Z",
+      "boostedAt": "2026-12-03T05:15:30.499Z",
+      "status": "Ongoing",
+      "description": "인텔 11세대 i9 프로세서와 64GB RAM을 탑재한 고사양 노트북이에요. NVIDIA GeForce RTX 3080 그래픽 카드가 포함되어 있어요. 1.86TB의 넉넉한 저장 공간을 갖추고 있어요. 전문적인 작업에 적합한 모델이에요.",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-x1-%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%A6%BC-gen-4-%EB%B8%94%EB%9E%99-2ah19gpvgdt3/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "yuwkga3cdd4t",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 1700000,
+      "priceDropPercent": null,
+      "city": "안양시",
+      "location": "평촌동",
+      "regionPath": "경기도 안양시 동안구 평촌동",
+      "title": "레노버 리전 5i 15.6 스톰그레이 싸이클 1회",
+      "modelHint": "레노버 리전 5i 15.6 스톰그레이 싸이클 1회",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": "RTX 4060",
+      "vramGB": null,
+      "ramGB": 24,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "24GB 램",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-03T01:47:26.467Z",
+      "boostedAt": "2026-12-03T01:47:26.465Z",
+      "status": "Ongoing",
+      "description": "인텔 13세대 코어 i7과 RTX 4060을 탑재한 고성능 노트북이에요. 1TB 저장공간과 24GB 램을 갖춘 넉넉한 사양이에요. 게임이나 작업용으로 활용하기 좋아요.\n윈도우 정품 설치 되어있습니다. \n전원선 있고 박스는 없으나 상태는 최상입니다.",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%A6%AC%EC%A0%84-5i-15-6-%EC%8A%A4%ED%86%B0%EA%B7%B8%EB%A0%88%EC%9D%B4-%EC%8B%B8%EC%9D%B4%ED%81%B4-1%ED%9A%8C-yuwkga3cdd4t/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
