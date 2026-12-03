@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T09:42:09.945Z",
+  "generatedAt": "2026-12-03T10:22:17.771Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,32 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%8B%9C%EB%A6%AC%EC%A6%88-9-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-3j1p8vrmiqyr/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%8B%9C%EB%A6%AC%EC%A6%88-9-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-3j1p8vrmiqyr/",
+            "title": "삼성 시리즈 9 노트북 블랙",
+            "content": "삼성 시리즈 9 모델 입니다\n무게가 1.31kg으로 가벼워서 휴대하기 좋아요.\nModel : NT900X3A-A88\nSSD 258GB / DDR3 8G",
+            "price": "100000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/6b24c9f3-eea5-4855-88da-97db0855459c.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-11-29T06:23:37.452Z",
+            "boostedAt": "2026-12-03T10:03:09.825Z",
+            "region": {
+              "name": "공평동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.2718129,
+                "longitude": 126.9520839
+              },
+              {
+                "latitude": 37.5702118,
+                "longitude": 126.9828302
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt300e5a-%EB%B8%94%EB%9E%99-g69mdjxeaycq/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt300e5a-%EB%B8%94%EB%9E%99-g69mdjxeaycq/",
             "title": "삼성 노트북 NT300E5A 블랙",
@@ -77,63 +103,37 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8-%EC%9D%B8%ED%85%94-%ED%8E%9C%ED%8B%B0%EC%97%84-%EB%85%B8%ED%8A%B8%EB%B6%81-vvkeewen9597/",
-            "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8-%EC%9D%B8%ED%85%94-%ED%8E%9C%ED%8B%B0%EC%97%84-%EB%85%B8%ED%8A%B8%EB%B6%81-vvkeewen9597/",
-            "title": "LG 그램 화이트 인텔 펜티엄 노트북",
-            "content": "LG 그램 화이트 노트북 판매합니다.\n\n깔끔한 화이트 색상의 LG 그램 노트북입니다.\n\n가벼운 무게로 휴대하기 좋고, HDMI 포트가 있어 외부 모니터 연결도 가능합니다.\n\n제품 사양\n\n• 메모리(RAM): 4GB\n• SSD: 약 104GB\n• 그래픽: Intel HD Graphics\n• 색상: 화이트\n\n인터넷 잘되구요 말 그대로 인터넷 검색, 문서 작성, 한글·엑셀 등 기본적인 학습용이나 사무용으로 사용하기 딱 좋습니다.\n\n배터리는 효율 많이떨어져서 무조건 코드선 꽂아서 사용해야되요 \n\n중고 제품인 만큼 사용감은 있을 수 있으니 사진 참고해 주세요.\n\n필요하신 분 편하게 연락 주세요.",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17962893974964748c7cebbb64ab864d4e7ccc9a9106555e62c2519102f09f28c1eb58429b54a0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EB%94%94%ED%81%B4-%EB%85%B8%ED%8A%B8%EB%B6%81-4buzy3oq42wy/",
+            "href": "/kr/buy-sell/%EB%94%94%ED%81%B4-%EB%85%B8%ED%8A%B8%EB%B6%81-4buzy3oq42wy/",
+            "title": "디클 노트북",
+            "content": "문서작업용으로 사용했습니다. \n중고로 사서 8개월정도 사용후 재판매합니다.\n사용하는데 문제 하나도 없고 속도도 빠릅니다.",
+            "price": "80000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202610/1790925333349a5e8a599a2b1eab37ae44ba9c06cfce383c6206f796f4596711e4c6c322fd1830.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-03T09:23:35.489Z",
-            "boostedAt": "2026-12-03T09:23:35.489Z",
+            "createdAt": "2026-10-02T07:17:06.250Z",
+            "boostedAt": "2026-12-03T10:00:10.813Z",
             "region": {
-              "name": "온천동"
+              "name": "민락동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.1814155,
-                "longitude": 129.1232344
-              },
-              {
-                "latitude": 35.2053139,
-                "longitude": 129.0793412
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt202b5b-s05g-gpybam4uf1vm/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt202b5b-s05g-gpybam4uf1vm/",
-            "title": "삼성 노트북 NT202B5B-S05G",
-            "content": "삼성 15.6인치 노트북 (모델명: NT202B5B-S05G) 판매합니다.\n램 8GB와 SSD로 업그레이드해 두어서 문서 작업이나 인터넷 검색, 유튜브 시청 등 간단한 서브용으로 쓰시기 좋습니다.\n\n1. 주요 사양\n• CPU: 인텔 코어 i5-2450M\n• 메모리(RAM): 8GB (업그레이드 완료)\n• 저장장치: SSD 120GB (업그레이드 완료)\n• 화면크기: 15.6인치\n• 윈도우 10pro(인증완료)\n\n2. 제품 상태 및 구성품\n• 작동 상태: 전원 및 기본 기능 모두 정상 작동합니다.\n• 구성품: 노트북 본체, 호환 어댑터(노트킹)\n• 외관: 연식이 있어 외관은 깨끗하지 않고 스크래치가 많은 편입니다. 외관에 민감하신 분은 피해주시고, 사진 확인 후 신중한 구매 부탁드립니다.\n• 배터리: 항상 어댑터를 연결해 사용해서 정확한 배터리 지속 시간은 알 수 없으나, 연식상 효율이 많이 떨어져 있을 것으로 예상됩니다. (어댑터 연결 사용 권장)",
-            "price": "50000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/aa7d5a79-83b3-4b37-8226-0039e6f90af4.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-03T09:13:55.254Z",
-            "boostedAt": "2026-12-03T09:13:55.251Z",
-            "region": {
-              "name": "삼산동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.5212821,
-                "longitude": 126.7377923
+                "latitude": 37.745452,
+                "longitude": 127.0902813
               }
             ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-11-29T06:23:37.452Z\",\"boostedAt\":\"2026-12-03T10:03:09.825Z\",\"region\":{\"name\":\"공평동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-03T09:30:42.006Z\",\"boostedAt\":\"2026-12-03T09:30:42.003Z\",\"region\":{\"name\":\"인창동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-03T09:23:35.489Z\",\"boostedAt\":\"2026-12-03T09:23:35.489Z\",\"region\":{\"name\":\"온천동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-03T09:13:55.254Z\",\"boostedAt\":\"2026-12-03T09:13:55.251Z\",\"region\":{\"name\":\"삼산동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-03T08:52:43.132Z\",\"boostedAt\":\"2026-12-03T08:52:43.128Z\",\"region\":{\"name\":\"정관읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-03T08:58:17.599Z\",\"boostedAt\":\"2026-12-03T08:58:17.597Z\",\"region\":{\"name\":\"신곡동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-10-02T07:17:06.250Z\",\"boostedAt\":\"2026-12-03T10:00:10.813Z\",\"region\":{\"name\":\"민락동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-03T09:52:31.582Z\",\"boostedAt\":\"2026-12-03T09:52:31.580Z\",\"region\":{\"name\":\"호수동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-03T09:48:13.152Z\",\"boostedAt\":\"2026-12-03T09:48:13.149Z\",\"region\":{\"name\":\"화지동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":56,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 NT300E5A 블랙\",\"descriptio",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":55,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 시리즈 9 노트북 블랙\",\"description\":",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":false,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":false,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_op",
@@ -141,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1178,
-    "globalUniqueListings": 469,
-    "duplicateListingsRemoved": 709,
-    "detailQueueStart": 11,
-    "freshDetailTasks": 11,
+    "searchUniqueListings": 1208,
+    "globalUniqueListings": 455,
+    "duplicateListingsRemoved": 753,
+    "detailQueueStart": 19,
+    "freshDetailTasks": 19,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 11,
-    "detailSucceeded": 11,
+    "detailRequestsExecuted": 19,
+    "detailSucceeded": 19,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 469,
+    "postedAtResolvedFromSearch": 455,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 95480,
+    "scanDurationMs": 101733,
     "cities": [
       {
         "city": "군포시",
@@ -171,7 +171,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 252,
-        "durationMs": 12975
+        "durationMs": 12329
       },
       {
         "city": "의왕시",
@@ -186,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 372,
-        "durationMs": 26457
+        "uniqueListings": 367,
+        "durationMs": 25651
       },
       {
         "city": "안양시",
@@ -204,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 310,
-        "durationMs": 35005
+        "uniqueListings": 346,
+        "durationMs": 35084
       },
       {
         "city": "과천시",
@@ -216,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 244,
-        "durationMs": 7613
+        "uniqueListings": 243,
+        "durationMs": 6622
       }
     ],
     "finalCandidateCount": 0,
@@ -226,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 95487
+    "durationMs": 101738
   },
   "candidates": []
 }
