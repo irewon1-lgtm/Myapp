@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T11:02:19.079101Z",
+  "updatedAt": "2026-12-03T11:42:33.027023Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -19151,6 +19151,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-x1-%EC%B9%B4%EB%B3%B8-gen-9-%EC%B5%9C%EC%83%81%EC%9C%84-%EC%8A%A4%ED%8C%A9-mibdq3vpgo1b/",
       "firstAlertedAt": "2026-12-03T11:02:19.079101Z",
       "lastCandidateAt": "2026-12-03T11:02:19.079101Z"
+    },
+    "ohi19gg7658g": {
+      "id": "ohi19gg7658g",
+      "title": "HP 빅터스 15 게이밍 노트북 RTX 4060 판매합니다",
+      "price": 830000,
+      "previousPrice": 860000,
+      "changeType": "price_drop",
+      "city": "안양시",
+      "location": "호계1동",
+      "cpuHint": null,
+      "gpuHint": "RTX 4060",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM: 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-11-30T09:54:14.634Z",
+      "url": "https://www.daangn.com/kr/buy-sell/hp-%EB%B9%85%ED%84%B0%EC%8A%A4-15-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-4060-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-ohi19gg7658g/",
+      "firstAlertedAt": "2026-12-03T11:42:33.027023Z",
+      "lastCandidateAt": "2026-12-03T11:42:33.027023Z"
+    },
+    "esiumjo4zi8h": {
+      "id": "esiumjo4zi8h",
+      "title": "HP 프로북 450  G8 i7 11세대 판매",
+      "price": 450000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "32GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-03T11:24:11.437Z",
+      "url": "https://www.daangn.com/kr/buy-sell/hp-%ED%94%84%EB%A1%9C%EB%B6%81-450-g8-i7-11%EC%84%B8%EB%8C%80-%ED%8C%90%EB%A7%A4-esiumjo4zi8h/",
+      "firstAlertedAt": "2026-12-03T11:42:33.027023Z",
+      "lastCandidateAt": "2026-12-03T11:42:33.027023Z"
     }
   }
 }
