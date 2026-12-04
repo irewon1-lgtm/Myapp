@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T14:22:21.306449Z",
+  "updatedAt": "2026-12-04T15:02:20.625348Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -19726,6 +19726,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815-%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-qz29eczzgtow/",
       "firstAlertedAt": "2026-12-04T12:22:22.082565Z",
       "lastCandidateAt": "2026-12-04T12:22:22.082565Z"
+    },
+    "exbfm5t2ssbd": {
+      "id": "exbfm5t2ssbd",
+      "title": "HP빅터스15인치.윈11.32GB.1TB.RTX4060게이밍노트북",
+      "price": 1380000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "삼동",
+      "cpuHint": null,
+      "gpuHint": "RTX4060",
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "/32GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-04T14:28:37.564Z",
+      "url": "https://www.daangn.com/kr/buy-sell/hp%EB%B9%85%ED%84%B0%EC%8A%A415%EC%9D%B8%EC%B9%98-%EC%9C%8811-32gb-1tb-rtx4060%EA%B2%8C%EC%9D%B4%EB%B0%8D%EB%85%B8%ED%8A%B8%EB%B6%81-exbfm5t2ssbd/",
+      "firstAlertedAt": "2026-12-04T15:02:20.625348Z",
+      "lastCandidateAt": "2026-12-04T15:02:20.625348Z"
+    },
+    "bqz76mshq6ow": {
+      "id": "bqz76mshq6ow",
+      "title": "애플 맥북 에어 M3 미드나이트 16GB 256",
+      "price": 1200000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "관양동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-04T14:58:20.303Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-m3-%EB%AF%B8%EB%93%9C%EB%82%98%EC%9D%B4%ED%8A%B8-16gb-256-bqz76mshq6ow/",
+      "firstAlertedAt": "2026-12-04T15:02:20.625348Z",
+      "lastCandidateAt": "2026-12-04T15:02:20.625348Z"
     }
   }
 }
