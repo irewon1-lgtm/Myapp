@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T06:42:24.006950Z",
+  "updatedAt": "2026-12-05T07:22:19.251749Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -19530,9 +19530,9 @@
     "5icc7ivton9e": {
       "id": "5icc7ivton9e",
       "title": "애플 맥북 프로 14 M6 스페이스 블랙 1TB 32GB",
-      "price": 3700000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 3680000,
+      "previousPrice": 3700000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "안양2동",
       "cpuHint": null,
@@ -19550,7 +19550,7 @@
       "postedAt": "2026-12-04T07:20:46.995Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-14-m6-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-1tb-32gb-5icc7ivton9e/",
       "firstAlertedAt": "2026-12-04T07:52:18.436762Z",
-      "lastCandidateAt": "2026-12-04T07:52:18.436762Z"
+      "lastCandidateAt": "2026-12-05T07:22:19.251749Z"
     },
     "bskjyemfk7tr": {
       "id": "bskjyemfk7tr",
@@ -20076,6 +20076,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815-16%EC%9D%B8%EC%B9%98-core-ultra5-ogfbepbtwrue/",
       "firstAlertedAt": "2026-12-05T06:02:17.410689Z",
       "lastCandidateAt": "2026-12-05T06:02:17.410689Z"
+    },
+    "ux3xr3yitjkt": {
+      "id": "ux3xr3yitjkt",
+      "title": "Rtx 3060 ASUS TUF Dash F15 게이밍 노트북 팝니다",
+      "price": 660000,
+      "previousPrice": 680000,
+      "changeType": "price_drop",
+      "city": "안양시",
+      "location": "호계동",
+      "cpuHint": null,
+      "gpuHint": "Rtx 3060",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB RAM",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-11-30T14:39:30.661Z",
+      "url": "https://www.daangn.com/kr/buy-sell/rtx-3060-asus-tuf-dash-f15-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-ux3xr3yitjkt/",
+      "firstAlertedAt": "2026-12-05T07:22:19.251749Z",
+      "lastCandidateAt": "2026-12-05T07:22:19.251749Z"
+    },
+    "ujfxa3tjtgq8": {
+      "id": "ujfxa3tjtgq8",
+      "title": "레노버 노트복 16인치",
+      "price": 650000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "산본1동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-05T06:52:58.782Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B3%B5-16%EC%9D%B8%EC%B9%98-ujfxa3tjtgq8/",
+      "firstAlertedAt": "2026-12-05T07:22:19.251749Z",
+      "lastCandidateAt": "2026-12-05T07:22:19.251749Z"
     }
   }
 }
