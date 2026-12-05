@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T14:32:11.245209Z",
+  "updatedAt": "2026-12-05T15:12:08.368996Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20351,6 +20351,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/hp-%ED%94%84%EB%A1%9C%EB%B6%81-450-g8-i7-qhpecahvp4bs/",
       "firstAlertedAt": "2026-12-05T13:22:13.830875Z",
       "lastCandidateAt": "2026-12-05T13:22:13.830875Z"
+    },
+    "792zuzqmvs9e": {
+      "id": "792zuzqmvs9e",
+      "title": "LG 그램 16 ZD95P-GX56K 화이트",
+      "price": 800000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "호계1동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램 16 ",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-05T15:05:43.674Z",
+      "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-16-zd95p-gx56k-%ED%99%94%EC%9D%B4%ED%8A%B8-792zuzqmvs9e/",
+      "firstAlertedAt": "2026-12-05T15:12:08.368996Z",
+      "lastCandidateAt": "2026-12-05T15:12:08.368996Z"
     }
   }
 }
