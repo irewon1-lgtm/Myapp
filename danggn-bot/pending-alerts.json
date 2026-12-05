@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T08:02:02.141588Z",
+  "updatedAt": "2026-12-05T08:42:17.135374Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20176,6 +20176,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%95%84%ED%8B%B0%EB%B8%8C%EB%B6%81-9-%EB%9D%BC%EC%9D%B4%ED%8A%B8-2%EB%8C%80-%EC%95%A1%EC%A0%95-%ED%8C%8C%EC%86%90-t58i67dw7zth/",
       "firstAlertedAt": "2026-12-05T07:29:20.118389Z",
       "lastCandidateAt": "2026-12-05T07:29:20.118389Z"
+    },
+    "zuxh6jscxumm": {
+      "id": "zuxh6jscxumm",
+      "title": "애플 맥북 프로 2015 15인치 고급형",
+      "price": 250000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "평안동",
+      "cpuHint": null,
+      "gpuHint": "Radeon R9 M370X",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-05T08:08:44.318Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-2015-15%EC%9D%B8%EC%B9%98-%EA%B3%A0%EA%B8%89%ED%98%95-zuxh6jscxumm/",
+      "firstAlertedAt": "2026-12-05T08:42:17.135374Z",
+      "lastCandidateAt": "2026-12-05T08:42:17.135374Z"
     }
   }
 }
