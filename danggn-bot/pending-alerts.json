@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T07:22:19.251749Z",
+  "updatedAt": "2026-12-05T07:29:20.118389Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20126,6 +20126,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B3%B5-16%EC%9D%B8%EC%B9%98-ujfxa3tjtgq8/",
       "firstAlertedAt": "2026-12-05T07:22:19.251749Z",
       "lastCandidateAt": "2026-12-05T07:22:19.251749Z"
+    },
+    "g1exi1rpv9wd": {
+      "id": "g1exi1rpv9wd",
+      "title": "한성컴퓨터 노트북 TFX5450UC (라이젠5 / 램 16GB / SSD 512GB)",
+      "price": 200000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "청계동",
+      "cpuHint": null,
+      "gpuHint": "Radeon Graphics",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": ":16GB",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-05T07:25:57.476Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%ED%95%9C%EC%84%B1%EC%BB%B4%ED%93%A8%ED%84%B0-%EB%85%B8%ED%8A%B8%EB%B6%81-tfx5450uc-%EB%9D%BC%EC%9D%B4%EC%A0%A05-%EB%9E%A8-16gb-ssd-512gb-g1exi1rpv9wd/",
+      "firstAlertedAt": "2026-12-05T07:29:20.118389Z",
+      "lastCandidateAt": "2026-12-05T07:29:20.118389Z"
+    },
+    "t58i67dw7zth": {
+      "id": "t58i67dw7zth",
+      "title": "삼성 아티브북 9 라이트 2대 (액정 파손)",
+      "price": 100000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "평촌동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 128,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "128GB",
+      "storageGB": 128,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-05T07:24:38.774Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%95%84%ED%8B%B0%EB%B8%8C%EB%B6%81-9-%EB%9D%BC%EC%9D%B4%ED%8A%B8-2%EB%8C%80-%EC%95%A1%EC%A0%95-%ED%8C%8C%EC%86%90-t58i67dw7zth/",
+      "firstAlertedAt": "2026-12-05T07:29:20.118389Z",
+      "lastCandidateAt": "2026-12-05T07:29:20.118389Z"
     }
   }
 }
