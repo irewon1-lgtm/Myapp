@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T16:32:03.721Z",
+  "generatedAt": "2026-12-05T16:38:03.772Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -81,28 +81,6 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%ED%8C%9D%EB%8B%88%EB%8B%A4-kkd473xepgo5/",
-            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%ED%8C%9D%EB%8B%88%EB%8B%A4-kkd473xepgo5/",
-            "title": "레노버 팝니다.",
-            "content": "사진 참조",
-            "price": "1300000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/292de8c4-9f80-4f0d-9bf7-339e5195078e.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-21T14:32:46.932Z",
-            "boostedAt": "2026-12-05T15:46:34.108Z",
-            "region": {
-              "name": "평리2동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.8681887,
-                "longitude": 128.5551156
-              }
-            ]
-          },
-          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i3-8gb-466gb-et5tv5zur522/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i3-8gb-466gb-et5tv5zur522/",
             "title": "삼성 노트북 i3 8GB 466GB",
@@ -123,17 +101,39 @@
                 "longitude": 127.0889165
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%ED%8C%9D%EB%8B%88%EB%8B%A4-kkd473xepgo5/",
+            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%ED%8C%9D%EB%8B%88%EB%8B%A4-kkd473xepgo5/",
+            "title": "레노버 팝니다.",
+            "content": "사진 참조",
+            "price": "1300000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/292de8c4-9f80-4f0d-9bf7-339e5195078e.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-11-21T14:32:46.932Z",
+            "boostedAt": "2026-12-05T15:46:34.108Z",
+            "region": {
+              "name": "평리2동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.8681887,
+                "longitude": 128.5551156
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
           "createdAt\":\"2026-11-30T09:02:19.375Z\",\"boostedAt\":\"2026-12-05T16:27:36.812Z\",\"region\":{\"name\":\"임동\"},\"category\":null,\"contentCoord",
-          "createdAt\":\"2026-11-21T14:32:46.932Z\",\"boostedAt\":\"2026-12-05T15:46:34.108Z\",\"region\":{\"name\":\"평리2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-05T16:18:40.780Z\",\"boostedAt\":\"2026-12-05T16:18:40.778Z\",\"region\":{\"name\":\"삼전동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-11-21T14:32:46.932Z\",\"boostedAt\":\"2026-12-05T15:46:34.108Z\",\"region\":{\"name\":\"평리2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-11-26T09:51:10.727Z\",\"boostedAt\":\"2026-12-05T15:56:07.845Z\",\"region\":{\"name\":\"조양동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-05T16:18:46.744Z\",\"boostedAt\":\"2026-12-05T16:18:46.740Z\",\"region\":{\"name\":\"대곶면\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"OMEN 16 급처분해요.\",\"description\":",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":263,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"OMEN 16 급처분해요.\",\"description\":",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_opti",
@@ -141,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1260,
-    "globalUniqueListings": 551,
-    "duplicateListingsRemoved": 709,
-    "detailQueueStart": 6,
-    "freshDetailTasks": 6,
+    "searchUniqueListings": 1269,
+    "globalUniqueListings": 536,
+    "duplicateListingsRemoved": 733,
+    "detailQueueStart": 0,
+    "freshDetailTasks": 0,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 6,
-    "detailSucceeded": 6,
+    "detailRequestsExecuted": 0,
+    "detailSucceeded": 0,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 551,
+    "postedAtResolvedFromSearch": 536,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 87670,
+    "scanDurationMs": 82012,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 207,
-        "durationMs": 12408
+        "uniqueListings": 206,
+        "durationMs": 13580
       },
       {
         "city": "의왕시",
@@ -186,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 399,
-        "durationMs": 25896
+        "uniqueListings": 415,
+        "durationMs": 25917
       },
       {
         "city": "안양시",
@@ -204,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 386,
-        "durationMs": 35365
+        "uniqueListings": 402,
+        "durationMs": 35722
       },
       {
         "city": "과천시",
@@ -216,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 268,
-        "durationMs": 7072
+        "uniqueListings": 246,
+        "durationMs": 6660
       }
     ],
     "finalCandidateCount": 0,
@@ -226,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 87674
+    "durationMs": 82016
   },
   "candidates": []
 }
