@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:31:54.343Z",
+  "generatedAt": "2026-12-05T19:11:54.634Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt900x5l-%EC%8B%A4%EB%B2%84-i5-8gb-15%EC%9D%B8%EC%B9%98-3kbaz7xy8pk6/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt900x5l-%EC%8B%A4%EB%B2%84-i5-8gb-15%EC%9D%B8%EC%B9%98-3kbaz7xy8pk6/",
+            "title": "삼성 노트북 nt900x5l 실버 i5 8GB  15인치",
+            "content": "Intel Core i5 프로세서와 8GB RAM을 탑재한 삼성 노트북이에요\n238GB 저장 공간과 실버 색상의 깔끔한 디자인이 특징이에요\n본체와 충전기 구성품으로 바로 사용 가능해요\n가벼운 사무용이나 인강 시청용으로 활용하기 좋아요\n\n\nI5 6세대 256기가 생활기스외 깨끗해요 \n\n본체+충전기",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1796203197419f9c6599e5e3f7c4dbb66177ef67e4ce250d0bdc0fa255a8adb1178f0ec95e0710.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-02T09:21:24.195Z",
+            "boostedAt": "2026-12-05T16:54:55.347Z",
+            "region": {
+              "name": "오천읍"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.962117,
+                "longitude": 129.403648
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%A0%88%EB%93%9C-%ED%82%A4%EB%B3%B4%EB%93%9C-18w7qfjrzfhn/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%A0%88%EB%93%9C-%ED%82%A4%EB%B3%B4%EB%93%9C-18w7qfjrzfhn/",
             "title": "삼성 노트북 화이트 레드 키보드",
@@ -77,28 +99,6 @@
               {
                 "latitude": 33.4494895,
                 "longitude": 126.5605888
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-i5-8gb-15%EC%9D%B8%EC%B9%98-3kbaz7xy8pk6/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-i5-8gb-15%EC%9D%B8%EC%B9%98-3kbaz7xy8pk6/",
-            "title": "삼성 노트북 실버 i5 8GB  15인치",
-            "content": "Intel Core i5 프로세서와 8GB RAM을 탑재한 삼성 노트북이에요\n238GB 저장 공간과 실버 색상의 깔끔한 디자인이 특징이에요\n본체와 충전기 구성품으로 바로 사용 가능해요\n가벼운 사무용이나 인강 시청용으로 활용하기 좋아요\n\n\nI5 6세대 256기가 생활기스외 깨끗해요 \n\n본체+충전기",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1796203197419f9c6599e5e3f7c4dbb66177ef67e4ce250d0bdc0fa255a8adb1178f0ec95e0710.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-02T09:21:24.195Z",
-            "boostedAt": "2026-12-05T16:54:55.347Z",
-            "region": {
-              "name": "오천읍"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.962117,
-                "longitude": 129.403648
               }
             ]
           },
@@ -126,14 +126,14 @@
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-05T18:03:52.422Z\",\"boostedAt\":\"2026-12-05T18:03:52.422Z\",\"region\":{\"name\":\"아라동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-02T09:21:24.195Z\",\"boostedAt\":\"2026-12-05T16:54:55.347Z\",\"region\":{\"name\":\"오천읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-05T18:03:52.422Z\",\"boostedAt\":\"2026-12-05T18:03:52.422Z\",\"region\":{\"name\":\"아라동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-10-02T14:32:55.459Z\",\"boostedAt\":\"2026-12-05T17:42:01.035Z\",\"region\":{\"name\":\"창신동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-05T17:33:04.458Z\",\"boostedAt\":\"2026-12-05T17:33:04.456Z\",\"region\":{\"name\":\"장평면\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-10-27T07:57:52.904Z\",\"boostedAt\":\"2026-12-05T16:50:39.179Z\",\"region\":{\"name\":\"정왕3동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-10-27T07:57:52.904Z\",\"boostedAt\":\"2026-12-05T16:50:39.179Z\",\"region\":{\"name\":\"정왕3동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-05T14:08:38.067Z\",\"boostedAt\":\"2026-12-05T14:08:38.067Z\",\"region\":{\"name\":\"청룡동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":54,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 화이트 레드 키보드\",\"description",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":56,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 nt900x5l 실버 i5 8GB  15인치",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_opti",
@@ -141,9 +141,9 @@
         ]
       }
     },
-    "searchUniqueListings": 1191,
-    "globalUniqueListings": 522,
-    "duplicateListingsRemoved": 669,
+    "searchUniqueListings": 955,
+    "globalUniqueListings": 403,
+    "duplicateListingsRemoved": 552,
     "detailQueueStart": 1,
     "freshDetailTasks": 1,
     "backlogDetailTasks": 0,
@@ -155,10 +155,10 @@
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 522,
+    "postedAtResolvedFromSearch": 403,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 80261,
+    "scanDurationMs": 81619,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 173,
-        "durationMs": 12657
+        "uniqueListings": 175,
+        "durationMs": 12349
       },
       {
         "city": "의왕시",
@@ -186,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 394,
-        "durationMs": 25529
+        "uniqueListings": 395,
+        "durationMs": 25872
       },
       {
         "city": "안양시",
@@ -204,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 378,
-        "durationMs": 34839
+        "uniqueListings": 210,
+        "durationMs": 35364
       },
       {
         "city": "과천시",
@@ -216,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 246,
-        "durationMs": 6585
+        "uniqueListings": 175,
+        "durationMs": 7022
       }
     ],
     "finalCandidateCount": 0,
@@ -226,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 80267
+    "durationMs": 81625
   },
   "candidates": []
 }
