@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T01:32:37.301977Z",
+  "updatedAt": "2026-12-06T02:12:42.620332Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -19080,9 +19080,9 @@
     "x693r2xqakd9": {
       "id": "x693r2xqakd9",
       "title": "LG 노트북 i7 8550U 16GB GTX 1050 게이밍노트북",
-      "price": 350000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 340000,
+      "previousPrice": 350000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "호계동",
       "cpuHint": "i7-8550U",
@@ -19100,7 +19100,7 @@
       "postedAt": "2026-12-03T10:41:39.344Z",
       "url": "https://www.daangn.com/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-8550u-16gb-gtx-1050-%EA%B2%8C%EC%9D%B4%EB%B0%8D%EB%85%B8%ED%8A%B8%EB%B6%81-x693r2xqakd9/",
       "firstAlertedAt": "2026-12-03T11:02:19.079101Z",
-      "lastCandidateAt": "2026-12-03T11:02:19.079101Z"
+      "lastCandidateAt": "2026-12-06T02:12:42.620332Z"
     },
     "9i8pwdiachvp": {
       "id": "9i8pwdiachvp",
@@ -20476,6 +20476,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-thinkbook-%EA%B7%B8%EB%A0%88%EC%9D%B4-u6ho7kanutj9/",
       "firstAlertedAt": "2026-12-06T01:32:37.301977Z",
       "lastCandidateAt": "2026-12-06T01:32:37.301977Z"
+    },
+    "166kfk84vv92": {
+      "id": "166kfk84vv92",
+      "title": "[미사용] 맥북프로 14 M5Pro 24GB 2TB 스페이스 블랙",
+      "price": 3400000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "범계동",
+      "cpuHint": "M5Pro",
+      "gpuHint": "M5Pro",
+      "vramGB": null,
+      "ramGB": 24,
+      "ambiguousMemoryGB": 24,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "메모리 24GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "24GB",
+      "storageGB": 2048,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-06T02:03:00.365Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%AF%B8%EC%82%AC%EC%9A%A9-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-14-m5pro-24gb-2tb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-166kfk84vv92/",
+      "firstAlertedAt": "2026-12-06T02:12:42.620332Z",
+      "lastCandidateAt": "2026-12-06T02:12:42.620332Z"
     }
   }
 }
