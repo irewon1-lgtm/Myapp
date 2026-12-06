@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T22:02:25.929Z",
+  "generatedAt": "2026-12-06T22:42:25.551Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-%ED%94%8C%EB%A0%89%EC%8A%A4-%EB%B8%94%EB%9E%99-rmib35rzjx12/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-%ED%94%8C%EB%A0%89%EC%8A%A4-%EB%B8%94%EB%9E%99-rmib35rzjx12/",
+            "title": "삼성 갤럭시북 플렉스 블랙",
+            "content": "삼성 갤럭시북 플렉스 모델이에요. 인텔 코어 i7 1167g7  프로세서와 16g ssd512 엔비디아 그래픽 카드가 탑재되어 있어요. \n노트북 본체와 무선 동글이 포함된 구성이에요. 노트북 dp충전기 다양한 작업에 활용하기 좋아요.",
+            "price": "620000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/26576c2d-5992-436b-92f7-8ab63aec9847.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-11-27T08:56:06.927Z",
+            "boostedAt": "2026-12-06T22:35:20.252Z",
+            "region": {
+              "name": "산본1동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.3748624,
+                "longitude": 126.9370085
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-2usgte4xnwqs/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-2usgte4xnwqs/",
             "title": "삼성 노트북 화이트",
@@ -101,39 +123,17 @@
                 "longitude": 127.1559173
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/lg-xnote-i5-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-9cx3j3evvsdc/",
-            "href": "/kr/buy-sell/lg-xnote-i5-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-9cx3j3evvsdc/",
-            "title": "LG XNOTE i5 실버 노트북",
-            "content": "LG XNOTE 모델이에요. Intel Core i5 프로세서와 4GB RAM이 탑재되어 있어요. 가벼운 사무용이나 인강용으로 활용하기 좋아요. 깔끔한 실버 색상이에요.",
-            "price": "81000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/c589e1bf-2ea3-4df6-990e-f6e661ab65b8.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-22T06:27:03.896Z",
-            "boostedAt": "2026-12-06T21:54:41.770Z",
-            "region": {
-              "name": "청당동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 36.7793598,
-                "longitude": 127.1581435
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-11-27T08:56:06.927Z\",\"boostedAt\":\"2026-12-06T22:35:20.252Z\",\"region\":{\"name\":\"산본1동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-06T21:56:56.928Z\",\"boostedAt\":\"2026-12-06T21:56:56.926Z\",\"region\":{\"name\":\"안중읍\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-06T17:28:13.156Z\",\"boostedAt\":\"2026-12-06T17:28:13.156Z\",\"region\":{\"name\":\"청룡동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-22T06:27:03.896Z\",\"boostedAt\":\"2026-12-06T21:54:41.770Z\",\"region\":{\"name\":\"청당동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-06T21:50:58.914Z\",\"boostedAt\":\"2026-12-06T21:50:58.906Z\",\"region\":{\"name\":\"논현2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-11-11T06:14:42.804Z\",\"boostedAt\":\"2026-12-06T21:23:50.449Z\",\"region\":{\"name\":\"산본동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-06T22:40:44.294Z\",\"boostedAt\":\"2026-12-06T22:40:44.291Z\",\"region\":{\"name\":\"효자1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-11-15T05:05:51.967Z\",\"boostedAt\":\"2026-12-06T22:15:23.104Z\",\"region\":{\"name\":\"무실동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":269,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 화이트\",\"description\":\"깔끔한",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":269,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 갤럭시북 플렉스 블랙\",\"description\":",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_opti",
@@ -141,9 +141,9 @@
         ]
       }
     },
-    "searchUniqueListings": 1341,
-    "globalUniqueListings": 518,
-    "duplicateListingsRemoved": 823,
+    "searchUniqueListings": 1022,
+    "globalUniqueListings": 382,
+    "duplicateListingsRemoved": 640,
     "detailQueueStart": 6,
     "freshDetailTasks": 6,
     "backlogDetailTasks": 0,
@@ -155,10 +155,10 @@
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 518,
+    "postedAtResolvedFromSearch": 382,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 86105,
+    "candidateCount": 1,
+    "scanDurationMs": 87640,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 291,
-        "durationMs": 12511
+        "uniqueListings": 331,
+        "durationMs": 12615
       },
       {
         "city": "의왕시",
@@ -186,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 397,
-        "durationMs": 25486
+        "uniqueListings": 173,
+        "durationMs": 26425
       },
       {
         "city": "안양시",
@@ -204,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 382,
-        "durationMs": 35397
+        "uniqueListings": 345,
+        "durationMs": 34949
       },
       {
         "city": "과천시",
@@ -216,17 +216,53 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 271,
-        "durationMs": 6233
+        "uniqueListings": 173,
+        "durationMs": 6847
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 1,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 86113
+    "durationMs": 87645
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "ztoens9qcvar",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 1050000,
+      "priceDropPercent": null,
+      "city": "안양시",
+      "location": "비산3동",
+      "regionPath": "경기도 안양시 동안구 비산3동",
+      "title": "HP ZBOOK power g9 노트북",
+      "modelHint": "HP ZBOOK power g9 노트북",
+      "cpuHint": "i7-12700H",
+      "cpuBaselinePass": null,
+      "gpuHint": "RTX A2000",
+      "vramGB": null,
+      "ramGB": 32,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "RAM: 32GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "specConfidence": "confirmed",
+      "postedAt": "2026-12-06T22:22:08.559Z",
+      "boostedAt": "2026-12-06T22:22:08.558Z",
+      "status": "Ongoing",
+      "description": "모델명: HP ZBook Power 15.6 G9 \nCPU: 인텔 코어 i7-12700H\nRAM: 32GB DDR5\nNVMe SSD 512GB\n그래픽카드: NVIDIA RTX A2000\n디스플레이: 15.6인치 FHD\n\nNVIDIA RTX A2000 8GB 전문가용 그래픽카드가 탑재된 고성능 모바일 워크스테이션입니다.\n간혹 그래픽카드 없는 모델도 있는데 이건 추가한 모델이고 2023년 구매가는 330만원대였습니다.\n일반 사무용 노트북보다 그래픽 작업에 특화된 제품으로 AutoCAD, SolidWorks 등 CAD 설계와 Blender, SketchUp 등 3D 모델링, 렌더링 작업, 설계에 적합합니다.\n\n배터리 사이클 39회정도 배터리 capa 80\n\n윈도우 11 정품, 오피스 2021 프로페셔널, 한글2022 모두 정품으로 설치해두었습니다. 오피스 키 같이 드려요",
+      "url": "https://www.daangn.com/kr/buy-sell/hp-zbook-power-g9-%EB%85%B8%ED%8A%B8%EB%B6%81-ztoens9qcvar/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
