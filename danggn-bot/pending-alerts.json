@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T09:12:51.334191Z",
+  "updatedAt": "2026-12-06T09:52:39.353433Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20776,6 +20776,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-m5-13%EC%9D%B8%EC%B9%98-%EC%8B%A4%EB%B2%84-16gb-512gb-z2rbac6acp9s/",
       "firstAlertedAt": "2026-12-06T09:12:51.334191Z",
       "lastCandidateAt": "2026-12-06T09:12:51.334191Z"
+    },
+    "jyatu7e7fm8h": {
+      "id": "jyatu7e7fm8h",
+      "title": "HP 하이퍼엑스 오멘 16 게이밍 노트북 (RTX 5060 / 라이젠 AI / 24GB / 512GB)",
+      "price": 1800000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양동",
+      "cpuHint": null,
+      "gpuHint": "RTX 5060",
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 24,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "24GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-06T09:13:20.519Z",
+      "url": "https://www.daangn.com/kr/buy-sell/hp-%ED%95%98%EC%9D%B4%ED%8D%BC%EC%97%91%EC%8A%A4-%EC%98%A4%EB%A9%98-16-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-5060-%EB%9D%BC%EC%9D%B4%EC%A0%A0-ai-24gb-512gb-jyatu7e7fm8h/",
+      "firstAlertedAt": "2026-12-06T09:52:39.353433Z",
+      "lastCandidateAt": "2026-12-06T09:52:39.353433Z"
     }
   }
 }
