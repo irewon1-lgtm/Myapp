@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T13:52:27.831250Z",
+  "updatedAt": "2026-12-06T14:32:39.104587Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -19655,8 +19655,8 @@
     "gozd7gbp63tj": {
       "id": "gozd7gbp63tj",
       "title": "삼성 갤럭시북 이온 15.6인치",
-      "price": 450000,
-      "previousPrice": 460000,
+      "price": 430000,
+      "previousPrice": 450000,
       "changeType": "price_drop",
       "city": "안양시",
       "location": "비산1동",
@@ -19675,7 +19675,7 @@
       "postedAt": "2026-12-04T11:15:57.174Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-%EC%9D%B4%EC%98%A8-15-6%EC%9D%B8%EC%B9%98-gozd7gbp63tj/",
       "firstAlertedAt": "2026-12-04T11:42:24.575068Z",
-      "lastCandidateAt": "2026-12-05T02:02:20.651504Z"
+      "lastCandidateAt": "2026-12-06T14:32:39.104587Z"
     },
     "coohqnsgjgst": {
       "id": "coohqnsgjgst",
@@ -21001,6 +21001,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/lg%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-16zd95p-i7-11%EC%84%B8%EB%8C%80-16%EC%9D%B8%EC%B9%98-16g-256g-nnv62ux2sc6u/",
       "firstAlertedAt": "2026-12-06T13:15:58.022487Z",
       "lastCandidateAt": "2026-12-06T13:15:58.022487Z"
+    },
+    "vjotq5dks2es": {
+      "id": "vjotq5dks2es",
+      "title": "26년4월제조 삼성 갤럭시북2프로 se 950XGK",
+      "price": 850000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "갈산동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램: 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-06T13:59:03.772Z",
+      "url": "https://www.daangn.com/kr/buy-sell/26%EB%85%844%EC%9B%94%EC%A0%9C%EC%A1%B0-%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%812%ED%94%84%EB%A1%9C-se-950xgk-vjotq5dks2es/",
+      "firstAlertedAt": "2026-12-06T14:32:39.104587Z",
+      "lastCandidateAt": "2026-12-06T14:32:39.104587Z"
     }
   }
 }
