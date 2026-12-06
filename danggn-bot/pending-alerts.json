@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T10:32:48.004045Z",
+  "updatedAt": "2026-12-06T11:07:43.893409Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -19530,8 +19530,8 @@
     "5icc7ivton9e": {
       "id": "5icc7ivton9e",
       "title": "애플 맥북 프로 14 M6 스페이스 블랙 1TB 32GB",
-      "price": 3680000,
-      "previousPrice": 3700000,
+      "price": 3650000,
+      "previousPrice": 3680000,
       "changeType": "price_drop",
       "city": "안양시",
       "location": "안양2동",
@@ -19550,7 +19550,7 @@
       "postedAt": "2026-12-04T07:20:46.995Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-14-m6-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-1tb-32gb-5icc7ivton9e/",
       "firstAlertedAt": "2026-12-04T07:52:18.436762Z",
-      "lastCandidateAt": "2026-12-05T07:22:19.251749Z"
+      "lastCandidateAt": "2026-12-06T11:07:43.893409Z"
     },
     "bskjyemfk7tr": {
       "id": "bskjyemfk7tr",
@@ -20826,6 +20826,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-17%EC%9D%B8%EC%B9%98-17zd95p-gx7bk-%EB%B8%94%EB%9E%99-2zw6kx4c5ghf/",
       "firstAlertedAt": "2026-12-06T10:32:48.004045Z",
       "lastCandidateAt": "2026-12-06T10:32:48.004045Z"
+    },
+    "c7qotpt9n4hh": {
+      "id": "c7qotpt9n4hh",
+      "title": "MSI 게이밍 노트북 Sword GF76 (i7 13세대 / RTX 4060 / 17.3인치) 팝니다",
+      "price": 900000,
+      "previousPrice": 950000,
+      "changeType": "price_drop",
+      "city": "안양시",
+      "location": "박달동",
+      "cpuHint": null,
+      "gpuHint": "RTX 4060",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램: 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-01T12:34:12.496Z",
+      "url": "https://www.daangn.com/kr/buy-sell/msi-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-sword-gf76-i7-13%EC%84%B8%EB%8C%80-rtx-4060-17-3%EC%9D%B8%EC%B9%98-%ED%8C%9D%EB%8B%88%EB%8B%A4-c7qotpt9n4hh/",
+      "firstAlertedAt": "2026-12-06T11:07:43.893409Z",
+      "lastCandidateAt": "2026-12-06T11:07:43.893409Z"
+    },
+    "p7pgbj5aazu4": {
+      "id": "p7pgbj5aazu4",
+      "title": "레노버 아이디어패드 슬림3 노트북, 레노버 무선 마우스",
+      "price": 420000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "금정동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB RAM",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-06T11:02:04.183Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-%EC%8A%AC%EB%A6%BC3-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%A0%88%EB%85%B8%EB%B2%84-%EB%AC%B4%EC%84%A0-%EB%A7%88%EC%9A%B0%EC%8A%A4-p7pgbj5aazu4/",
+      "firstAlertedAt": "2026-12-06T11:07:43.893409Z",
+      "lastCandidateAt": "2026-12-06T11:07:43.893409Z"
     }
   }
 }
