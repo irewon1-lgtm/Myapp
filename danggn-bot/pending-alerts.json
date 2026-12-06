@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T07:12:34.816156Z",
+  "updatedAt": "2026-12-06T07:52:31.485446Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20701,6 +20701,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A4%EC%9A%B0%EB%B9%A0%EB%A5%B8-%EC%82%BC%EC%84%B1-i7-16gb-%EC%BA%90%EB%93%9C-%EA%B7%B8%EB%9E%98%ED%94%BD%EC%9A%A9-%EB%85%B8%ED%8A%B8%EB%B6%81-3tgou5tdqtfd/",
       "firstAlertedAt": "2026-12-06T06:32:48.008339Z",
       "lastCandidateAt": "2026-12-06T06:32:48.008339Z"
+    },
+    "ur9ekekb4sak": {
+      "id": "ur9ekekb4sak",
+      "title": "애플 맥북 프로 16인치 16GB 512GB",
+      "price": 1400000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "궁내동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-06T07:41:02.316Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-16gb-512gb-ur9ekekb4sak/",
+      "firstAlertedAt": "2026-12-06T07:52:31.485446Z",
+      "lastCandidateAt": "2026-12-06T07:52:31.485446Z"
     }
   }
 }
