@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T23:32:26.261636Z",
+  "updatedAt": "2026-12-06T00:12:36.334478Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20376,6 +20376,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-16-zd95p-gx56k-%ED%99%94%EC%9D%B4%ED%8A%B8-792zuzqmvs9e/",
       "firstAlertedAt": "2026-12-05T15:12:08.368996Z",
       "lastCandidateAt": "2026-12-05T15:12:08.368996Z"
+    },
+    "1i61ewfxrv2g": {
+      "id": "1i61ewfxrv2g",
+      "title": "(미개봉) 애플 맥북 에어 13 M5 실버 16GB 512GB",
+      "price": 1600000,
+      "previousPrice": 1650000,
+      "changeType": "price_drop",
+      "city": "의왕시",
+      "location": "내손동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 통합 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-11-24T04:58:22.243Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-13-m5-%EC%8B%A4%EB%B2%84-16gb-512gb-1i61ewfxrv2g/",
+      "firstAlertedAt": "2026-12-06T00:12:36.334478Z",
+      "lastCandidateAt": "2026-12-06T00:12:36.334478Z"
+    },
+    "47py198d1h68": {
+      "id": "47py198d1h68",
+      "title": "맥북프로 16 proled xdr 스블 48g1tb 미개봉 새제품",
+      "price": 5800000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "오전동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 48,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "48g ram",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-05T23:54:33.326Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-16-proled-xdr-%EC%8A%A4%EB%B8%94-48g1tb-%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%83%88%EC%A0%9C%ED%92%88-47py198d1h68/",
+      "firstAlertedAt": "2026-12-06T00:12:36.334478Z",
+      "lastCandidateAt": "2026-12-06T00:12:36.334478Z"
     }
   }
 }
