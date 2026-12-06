@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T09:52:39.353433Z",
+  "updatedAt": "2026-12-06T10:32:48.004045Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -19930,9 +19930,9 @@
     "iwb9qhpa32yh": {
       "id": "iwb9qhpa32yh",
       "title": "LG 그램 14Z990I5 노트북 (램 최상위 모델)",
-      "price": 250000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 200000,
+      "previousPrice": 250000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "석수동",
       "cpuHint": null,
@@ -19950,7 +19950,7 @@
       "postedAt": "2026-12-05T02:39:44.079Z",
       "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-14z990i5-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%9E%A8-%EC%B5%9C%EC%83%81%EC%9C%84-%EB%AA%A8%EB%8D%B8-iwb9qhpa32yh/",
       "firstAlertedAt": "2026-12-05T02:42:33.313692Z",
-      "lastCandidateAt": "2026-12-05T02:42:33.313692Z"
+      "lastCandidateAt": "2026-12-06T10:32:48.004045Z"
     },
     "f2853jv198sb": {
       "id": "f2853jv198sb",
@@ -20801,6 +20801,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/hp-%ED%95%98%EC%9D%B4%ED%8D%BC%EC%97%91%EC%8A%A4-%EC%98%A4%EB%A9%98-16-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-5060-%EB%9D%BC%EC%9D%B4%EC%A0%A0-ai-24gb-512gb-jyatu7e7fm8h/",
       "firstAlertedAt": "2026-12-06T09:52:39.353433Z",
       "lastCandidateAt": "2026-12-06T09:52:39.353433Z"
+    },
+    "2zw6kx4c5ghf": {
+      "id": "2zw6kx4c5ghf",
+      "title": "LG 그램 17인치 17ZD95P-GX7BK 블랙",
+      "price": 670000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "과천시",
+      "location": "중앙동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM: 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-06T09:56:25.965Z",
+      "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-17%EC%9D%B8%EC%B9%98-17zd95p-gx7bk-%EB%B8%94%EB%9E%99-2zw6kx4c5ghf/",
+      "firstAlertedAt": "2026-12-06T10:32:48.004045Z",
+      "lastCandidateAt": "2026-12-06T10:32:48.004045Z"
     }
   }
 }
