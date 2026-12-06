@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T12:22:36.945625Z",
+  "updatedAt": "2026-12-06T13:02:40.978668Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -19305,8 +19305,8 @@
     "4v4xfqo7wv4o": {
       "id": "4v4xfqo7wv4o",
       "title": "맥북 프로터치바13인치 스페이스 그레이 2017",
-      "price": 280000,
-      "previousPrice": 300000,
+      "price": 260000,
+      "previousPrice": 280000,
       "changeType": "price_drop",
       "city": "의왕시",
       "location": "부곡동",
@@ -19325,7 +19325,7 @@
       "postedAt": "2026-11-29T11:03:48.880Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C%ED%84%B0%EC%B9%98%EB%B0%9413%EC%9D%B8%EC%B9%98-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-2017-4v4xfqo7wv4o/",
       "firstAlertedAt": "2026-12-04T01:52:14.849485Z",
-      "lastCandidateAt": "2026-12-04T01:52:14.849485Z"
+      "lastCandidateAt": "2026-12-06T13:02:40.978668Z"
     },
     "m2be8tbucm7r": {
       "id": "m2be8tbucm7r",
@@ -20780,9 +20780,9 @@
     "jyatu7e7fm8h": {
       "id": "jyatu7e7fm8h",
       "title": "HP 하이퍼엑스 오멘 16 게이밍 노트북 (RTX 5060 / 라이젠 AI / 24GB / 512GB)",
-      "price": 1800000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 1750000,
+      "previousPrice": 1800000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "안양동",
       "cpuHint": null,
@@ -20800,7 +20800,7 @@
       "postedAt": "2026-12-06T09:13:20.519Z",
       "url": "https://www.daangn.com/kr/buy-sell/hp-%ED%95%98%EC%9D%B4%ED%8D%BC%EC%97%91%EC%8A%A4-%EC%98%A4%EB%A9%98-16-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-5060-%EB%9D%BC%EC%9D%B4%EC%A0%A0-ai-24gb-512gb-jyatu7e7fm8h/",
       "firstAlertedAt": "2026-12-06T09:52:39.353433Z",
-      "lastCandidateAt": "2026-12-06T09:52:39.353433Z"
+      "lastCandidateAt": "2026-12-06T13:02:40.978668Z"
     },
     "2zw6kx4c5ghf": {
       "id": "2zw6kx4c5ghf",
@@ -20951,6 +20951,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-15%EC%9D%B8%EC%B9%98-m4-32gb-512gb-%EC%8B%A4%EB%B2%84-%ED%92%80%EB%B0%95%EC%8A%A4-neevqgnida3b/",
       "firstAlertedAt": "2026-12-06T11:42:38.661770Z",
       "lastCandidateAt": "2026-12-06T11:42:38.661770Z"
+    },
+    "6df7dits6z2z": {
+      "id": "6df7dits6z2z",
+      "title": "삼성 갤럭시북5 프로 14인치 1TB 258V",
+      "price": 1600000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "부곡동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 32,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "32GB RAM",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 1024,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-06T12:48:59.884Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815-%ED%94%84%EB%A1%9C-14%EC%9D%B8%EC%B9%98-1tb-258v-6df7dits6z2z/",
+      "firstAlertedAt": "2026-12-06T13:02:40.978668Z",
+      "lastCandidateAt": "2026-12-06T13:02:40.978668Z"
     }
   }
 }
