@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T16:12:52.891Z",
+  "generatedAt": "2026-12-07T16:52:49.010Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,81 +55,89 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt550xda-%EA%B7%B8%EB%A0%88%EC%9D%B4-cfr82hjj8a1v/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt550xda-%EA%B7%B8%EB%A0%88%EC%9D%B4-cfr82hjj8a1v/",
-            "title": "삼성 노트북 NT550XDA 그레이",
-            "content": "삼성 인텔 코어 i7 프로세서가 탑재된 노트북이에요. 깔끔한 그레이 색상이며 15.6인치 화면을 가지고 있어요. 업무용이나 학습용으로 활용하기 적합한 모델이에요.",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%814-%ED%94%84%EB%A1%9C-%EC%8B%A4%EB%B2%84-16gb-512gb-q3n96hfh2msb/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%814-%ED%94%84%EB%A1%9C-%EC%8B%A4%EB%B2%84-16gb-512gb-q3n96hfh2msb/",
+            "title": "삼성 갤럭시북4 프로 실버 16GB 512GB",
+            "content": "삼성 갤럭시북4 프로 모델이에요. 깔끔한 실버 색상에 전용 박스가 포함되어 있어요. 세련된 디자인으로 어디서든 사용하기 좋아요.\n\n덮개쪽 작은 흠집이 있습니다.",
+            "price": "900000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/179666126168314c2fd80bd095fb080847c880f668edb78d6e88c7f4fdf66e35dc5dadbf891180.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-07T16:35:48.834Z",
+            "boostedAt": "2026-12-07T16:35:48.832Z",
+            "region": {
+              "name": "산본동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.360443,
+                "longitude": 126.9305772
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-igs366a8gdys/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-igs366a8gdys/",
+            "title": "삼성 ㅍㅍ노트북",
+            "content": "삼성노트북\n바로구매 가능합니다.\n자세한것은 사진4번째 확인!!",
             "price": "200000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/32a2829e-6d4f-48b2-bf07-b3ede2735855.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/bf5e00be-d4bf-4e8c-bb94-642a0309f800.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-07T16:07:47.388Z",
-            "boostedAt": "2026-12-07T16:07:47.387Z",
+            "createdAt": "2026-12-07T16:42:19.652Z",
+            "boostedAt": "2026-12-07T16:42:19.652Z",
             "region": {
-              "name": "중앙동"
+              "name": "용암동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.1399968,
-                "longitude": 128.2096588
+                "latitude": 37.137805,
+                "longitude": 128.2488692
+              },
+              {
+                "latitude": 36.615622,
+                "longitude": 127.5018606
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-2u5d1hwet4nh/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-2u5d1hwet4nh/",
-            "title": "삼성 노트북 화이트",
-            "content": "깔끔한 화이트 색상의 삼성 노트북이에요. 가벼운 작업이나 학습용으로 활용하기 좋아요. 노트북 본체 구성이에요. 가볍게 휴대하며 사용하기 적합해요. 충전기 있습니다. 스티커 제거 원하시면 떼어서 드려요.",
-            "price": "100000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1796657748403c593b93348c9b66ef40ce5f36413c06133a57ce1fa0236d787c5b2f1504abb770.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-yph2bm48a31m/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-yph2bm48a31m/",
+            "title": "삼성 ㅍㅍ 노트북",
+            "content": "삼성노트북\n바로구매 가능합니다.\n자세한것은 사진4번째 확인!!",
+            "price": "200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/ce4a6791-dc6a-4762-8173-f70a4ba57fea.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-07T15:37:49.776Z",
-            "boostedAt": "2026-12-07T15:37:49.774Z",
+            "createdAt": "2026-12-07T16:32:48.583Z",
+            "boostedAt": "2026-12-07T16:32:48.583Z",
             "region": {
-              "name": "대조동"
+              "name": "용암동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.6185018,
-                "longitude": 126.9215009
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-2%EA%B0%9C-8g6voqyd44za/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-2%EA%B0%9C-8g6voqyd44za/",
-            "title": "삼성 노트북 2개",
-            "content": "첫번째 사진 모델은 충전하면서 노트북 가능하구요\n두번째 사진 노트북은 전원이 안켜지네요 ㅠㅠ\n2개해서 10만원에 팔아요!",
-            "price": "100000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1796658352708bcd41b1a4610096bf27129264a00f4c195b6c29326f53791d85ce7179f45cebf0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-07T15:47:23.859Z",
-            "boostedAt": "2026-12-07T15:47:23.856Z",
-            "region": {
-              "name": "구래동"
-            },
-            "category": null,
-            "contentCoordinates": [
+                "latitude": 37.137805,
+                "longitude": 128.2488692
+              },
               {
-                "latitude": 37.6448219,
-                "longitude": 126.622261
+                "latitude": 36.615622,
+                "longitude": 127.5018606
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-07T16:07:47.388Z\",\"boostedAt\":\"2026-12-07T16:07:47.387Z\",\"region\":{\"name\":\"중앙동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-07T16:35:48.834Z\",\"boostedAt\":\"2026-12-07T16:35:48.832Z\",\"region\":{\"name\":\"산본동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-07T16:42:19.652Z\",\"boostedAt\":\"2026-12-07T16:42:19.652Z\",\"region\":{\"name\":\"용암동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-07T16:32:48.583Z\",\"boostedAt\":\"2026-12-07T16:32:48.583Z\",\"region\":{\"name\":\"용암동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-07T15:37:49.776Z\",\"boostedAt\":\"2026-12-07T15:37:49.774Z\",\"region\":{\"name\":\"대조동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-07T15:47:23.859Z\",\"boostedAt\":\"2026-12-07T15:47:23.856Z\",\"region\":{\"name\":\"구래동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-07T16:09:08.416Z\",\"boostedAt\":\"2026-12-07T16:09:08.416Z\",\"region\":{\"name\":\"대신동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-07T14:41:20.513Z\",\"boostedAt\":\"2026-12-07T14:41:20.511Z\",\"region\":{\"name\":\"산본1동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-07T16:18:10.390Z\",\"boostedAt\":\"2026-12-07T16:18:10.388Z\",\"region\":{\"name\":\"연수동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":268,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 NT550XDA 그레이\",\"descript",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":269,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 갤럭시북4 프로 실버 16GB 512GB\",\"de",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_opti",
@@ -137,24 +145,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1253,
-    "globalUniqueListings": 477,
-    "duplicateListingsRemoved": 776,
-    "detailQueueStart": 10,
-    "freshDetailTasks": 10,
+    "searchUniqueListings": 1125,
+    "globalUniqueListings": 467,
+    "duplicateListingsRemoved": 658,
+    "detailQueueStart": 8,
+    "freshDetailTasks": 8,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 10,
-    "detailSucceeded": 10,
+    "detailRequestsExecuted": 8,
+    "detailSucceeded": 8,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 477,
+    "postedAtResolvedFromSearch": 467,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 90635,
+    "candidateCount": 1,
+    "scanDurationMs": 90382,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +174,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 284,
-        "durationMs": 12462
+        "uniqueListings": 286,
+        "durationMs": 12495
       },
       {
         "city": "의왕시",
@@ -182,8 +190,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 330,
-        "durationMs": 25299
+        "uniqueListings": 200,
+        "durationMs": 25964
       },
       {
         "city": "안양시",
@@ -200,8 +208,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 370,
-        "durationMs": 35075
+        "uniqueListings": 371,
+        "durationMs": 35572
       },
       {
         "city": "과천시",
@@ -212,17 +220,53 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 269,
-        "durationMs": 6376
+        "uniqueListings": 268,
+        "durationMs": 7113
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 1,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 90641
+    "durationMs": 90389
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "q3n96hfh2msb",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 900000,
+      "priceDropPercent": null,
+      "city": "군포시",
+      "location": "산본동",
+      "regionPath": "경기도 군포시 산본동",
+      "title": "삼성 갤럭시북4 프로 실버 16GB 512GB",
+      "modelHint": "삼성 갤럭시북4 프로 실버 16GB 512GB",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-07T16:35:48.834Z",
+      "boostedAt": "2026-12-07T16:35:48.832Z",
+      "status": "Ongoing",
+      "description": "삼성 갤럭시북4 프로 모델이에요. 깔끔한 실버 색상에 전용 박스가 포함되어 있어요. 세련된 디자인으로 어디서든 사용하기 좋아요.\n\n덮개쪽 작은 흠집이 있습니다.",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%814-%ED%94%84%EB%A1%9C-%EC%8B%A4%EB%B2%84-16gb-512gb-q3n96hfh2msb/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
