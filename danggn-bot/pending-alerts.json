@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T12:52:54.955943Z",
+  "updatedAt": "2026-12-07T13:33:10.451427Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20655,9 +20655,9 @@
     "c66tyzwxk7cr": {
       "id": "c66tyzwxk7cr",
       "title": "LG 그램 16인치 12세대 i5 ssd 1tb RAM 16GB",
-      "price": 850000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 830000,
+      "previousPrice": 850000,
+      "changeType": "price_drop",
       "city": "군포시",
       "location": "수리동",
       "cpuHint": null,
@@ -20675,7 +20675,7 @@
       "postedAt": "2026-12-06T06:13:30.307Z",
       "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-16%EC%9D%B8%EC%B9%98-12%EC%84%B8%EB%8C%80-i5-ssd-1tb-ram-16gb-c66tyzwxk7cr/",
       "firstAlertedAt": "2026-12-06T06:32:48.008339Z",
-      "lastCandidateAt": "2026-12-06T06:32:48.008339Z"
+      "lastCandidateAt": "2026-12-07T13:33:10.451427Z"
     },
     "3tgou5tdqtfd": {
       "id": "3tgou5tdqtfd",
@@ -21526,6 +21526,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16-m1-pro-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-gp6c8hgqnvir/",
       "firstAlertedAt": "2026-12-07T12:52:54.955943Z",
       "lastCandidateAt": "2026-12-07T12:52:54.955943Z"
+    },
+    "9f73tzf7an3d": {
+      "id": "9f73tzf7an3d",
+      "title": "갤럭시북2 프로 5g 2tb 16g",
+      "price": 680000,
+      "previousPrice": 750000,
+      "changeType": "price_drop",
+      "city": "군포시",
+      "location": "금정동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16g",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-11-21T16:39:07.129Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%812-%ED%94%84%EB%A1%9C-5g-2tb-16g-9f73tzf7an3d/",
+      "firstAlertedAt": "2026-12-07T13:33:10.451427Z",
+      "lastCandidateAt": "2026-12-07T13:33:10.451427Z"
     }
   }
 }
