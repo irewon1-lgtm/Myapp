@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T09:22:43.897Z",
+  "generatedAt": "2026-12-07T09:58:08.479Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,7 +16,9 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": []
+    "warnings": [
+      "군포시: detail failed riynp1zspytq: Error: HTTP 404 Not Found"
+    ]
   },
   "rules": {
     "newnessField": "postedAt",
@@ -55,28 +57,50 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-lg15u53-%ED%8C%94%EC%95%84%EC%9A%94-3i8mistv9ubc/",
-            "href": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-lg15u53-%ED%8C%94%EC%95%84%EC%9A%94-3i8mistv9ubc/",
-            "title": "LG 노트북(LG15U53) 팔아요",
-            "content": "Intel Core i3-4005U 프로세서\n4GB 램\n128 SSD \nLG 노트북(실버)\n\n사무실에서 사용하다가 판매합니다\n전원선 뽑으면 꺼져서 유선으로만 사용가능해요\n(무선사용불가능)\n그외에는 사용하는데 문제 없습니다\n",
-            "price": "85000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/5bf30ddb-7d88-4221-b0d1-6755f4b18c0e.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8g-120g-2qpxqskd7ujn/",
+            "href": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8g-120g-2qpxqskd7ujn/",
+            "title": "LG 노트북 i5 8g 120g",
+            "content": "Intel Core i5-4200M 프로세서와 8GB RAM이 탑재된 LG 노트북이에요. NVIDIA GeForce 840M 그래픽카드가 포함되어 있고 저장 공간은 112GB예요. 충전 어댑터와 마우스가 함께 구성되어 있어요. \n배터리 1시간정도 갑니다",
+            "price": "140000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/0e2c793c-221c-4134-9f98-190a4ae85a86.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-11-22T08:19:32.994Z",
-            "boostedAt": "2026-12-07T09:18:37.615Z",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-07T09:27:01.339Z",
+            "boostedAt": "2026-12-07T09:27:01.336Z",
             "region": {
-              "name": "오전동"
+              "name": "농소3동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.3616394,
-                "longitude": 126.9647002
+                "latitude": 35.6292726,
+                "longitude": 129.3378392
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%8A%AC%EB%A6%BC-%EB%85%B8%ED%8A%B8%EB%B6%81-nt531u4e-ssd-120gb-%ED%95%9C%EA%B8%80-%EC%98%A4%ED%94%BC%EC%8A%A4-%EC%84%A4%EC%B9%98-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EC%96%91%ED%98%B8-ahyeg7tks7xn/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%8A%AC%EB%A6%BC-%EB%85%B8%ED%8A%B8%EB%B6%81-nt531u4e-ssd-120gb-%ED%95%9C%EA%B8%80-%EC%98%A4%ED%94%BC%EC%8A%A4-%EC%84%A4%EC%B9%98-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EC%96%91%ED%98%B8-ahyeg7tks7xn/",
+            "title": "삼성 슬림 노트북 NT531U4E (SSD 120GB / 한글·오피스 설치 / 배터리 양호)%",
+            "content": "삼성 14인치 메탈 슬림형 노트북 판매합니다.\n가볍고 얇아서 휴대하기 좋으며, 기본 점검 및 프로그램 세팅을 마쳐 받으신 후 바로 사용 가능합니다.\n📌 상세 사양\n모델명: 삼성 노트북 5 (NT531U4E-A501C)\n메모리(RAM): 4GB (DDR3 1600MHz)\n저장장치: SSD 120GB (BIOSTAR S100E) + 보조 SSD 24GB\n네트워크: 유선랜 및 무선 Wi-Fi (5GHz 지원)\n운영체제: Windows 10 설치 완료\n\n📌 주요 특징 및 상태\n프로그램 완비: 한글 2024(한컴오피스), MS 오피스(엑셀·파워포인트·워드) 설치되어 있어 문서 작업, 인터넷 강의, 웹서핑용으로 딱 좋습니다.\n배터리 양호: 100% 충전 시 사용 가능 시간 약 3시간 50분대 표기될 정도로 배터리 상태 양호합니다. (사용 환경에 따라 차이는 있을 수 있습니다.)\n구성품: 노트북 본체 + 전용 충전 어댑터\n네고× 가져다 드려요.",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/ba5617b6-a620-45cb-bd28-da3f07c78d36.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-07T09:46:51.764Z",
+            "boostedAt": "2026-12-07T09:46:51.763Z",
+            "region": {
+              "name": "고덕동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.0354911,
+                "longitude": 127.0690978
               },
               {
-                "latitude": 37.3656307,
-                "longitude": 126.9566928
+                "latitude": 36.9249264,
+                "longitude": 127.0449248
               }
             ]
           },
@@ -101,39 +125,17 @@
                 "longitude": 128.632102
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%84%BC%EC%8A%A4-r530-%EA%B7%B8%EB%A0%88%EC%9D%B4-%EB%85%B8%ED%8A%B8%EB%B6%81-pe7zjy4996x6/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%84%BC%EC%8A%A4-r530-%EA%B7%B8%EB%A0%88%EC%9D%B4-%EB%85%B8%ED%8A%B8%EB%B6%81-pe7zjy4996x6/",
-            "title": "삼성 센스 R530 그레이 노트북",
-            "content": "삼성 Sens R530 모델이에요. ssd로 빠른 편\n그레이 색상의 깔끔한 디자인이에요.\n노트북 본체 구성이에요.\n가벼운 사무용이나 영상 시청용으로 활용하기 좋아요.작업에 필요한 도구 모두있어요. 팩키지 값도 안됩니다 투박하지만 탄탄합니다. 깔끔하고 카매라,밧데리도 정상\n가방 제외시 4만",
-            "price": "45000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/59190741-5cf7-42c5-93d3-00ad35e08495.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-07T09:17:13.790Z",
-            "boostedAt": "2026-12-07T09:17:13.784Z",
-            "region": {
-              "name": "고덕제2동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.5641355,
-                "longitude": 127.1688344
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-11-22T08:19:32.994Z\",\"boostedAt\":\"2026-12-07T09:18:37.615Z\",\"region\":{\"name\":\"오전동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-07T09:27:01.339Z\",\"boostedAt\":\"2026-12-07T09:27:01.336Z\",\"region\":{\"name\":\"농소3동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-07T09:46:51.764Z\",\"boostedAt\":\"2026-12-07T09:46:51.763Z\",\"region\":{\"name\":\"고덕동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-07T09:12:36.302Z\",\"boostedAt\":\"2026-12-07T09:12:36.299Z\",\"region\":{\"name\":\"황금1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-07T09:17:13.790Z\",\"boostedAt\":\"2026-12-07T09:17:13.784Z\",\"region\":{\"name\":\"고덕제2동\"},\"category\":null,\"contentCo",
-          "createdAt\":\"2026-10-07T13:27:56.094Z\",\"boostedAt\":\"2026-12-07T09:18:47.312Z\",\"region\":{\"name\":\"신길동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-27T12:34:12.887Z\",\"boostedAt\":\"2026-12-07T09:09:30.922Z\",\"region\":{\"name\":\"소하동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-07T09:25:46.278Z\",\"boostedAt\":\"2026-12-07T09:25:46.276Z\",\"region\":{\"name\":\"언양읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-07T09:29:07.941Z\",\"boostedAt\":\"2026-12-07T09:29:07.939Z\",\"region\":{\"name\":\"미사1동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":271,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 노트북(LG15U53) 팔아요\",\"descript",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":55,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 노트북 i5 8g 120g\",\"description",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_opti",
@@ -141,24 +143,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1089,
-    "globalUniqueListings": 451,
-    "duplicateListingsRemoved": 638,
-    "detailQueueStart": 20,
-    "freshDetailTasks": 20,
+    "searchUniqueListings": 872,
+    "globalUniqueListings": 353,
+    "duplicateListingsRemoved": 519,
+    "detailQueueStart": 21,
+    "freshDetailTasks": 21,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 20,
+    "detailRequestsExecuted": 21,
     "detailSucceeded": 20,
-    "detailFailed": 0,
-    "detail404": 0,
+    "detailFailed": 1,
+    "detail404": 1,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 451,
+    "postedAtResolvedFromSearch": 353,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 3,
-    "scanDurationMs": 105107,
+    "candidateCount": 0,
+    "scanDurationMs": 116794,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +172,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 285,
-        "durationMs": 12571
+        "uniqueListings": 173,
+        "durationMs": 13377
       },
       {
         "city": "의왕시",
@@ -186,8 +188,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 175,
-        "durationMs": 26510
+        "uniqueListings": 173,
+        "durationMs": 30613
       },
       {
         "city": "안양시",
@@ -204,8 +206,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 362,
-        "durationMs": 35374
+        "uniqueListings": 353,
+        "durationMs": 37701
       },
       {
         "city": "과천시",
@@ -216,123 +218,17 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 267,
-        "durationMs": 6786
+        "uniqueListings": 173,
+        "durationMs": 9672
       }
     ],
-    "finalCandidateCount": 3,
+    "finalCandidateCount": 0,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 105114
+    "durationMs": 116802
   },
-  "candidates": [
-    {
-      "id": "jnfxg5w4968c",
-      "changeType": "price_drop",
-      "previousPrice": 1900000,
-      "price": 1850000,
-      "priceDropPercent": 2.6,
-      "city": "군포시",
-      "location": "산본동",
-      "regionPath": "경기도 군포시 산본동",
-      "title": "Crosshair 18인치 라이젠9 HX RTX 5070 게이밍 노트북 단순개봉 팔아요",
-      "modelHint": "Crosshair 18인치 라이젠9 HX RTX 5070 게이밍 노트북 단순개봉 팔아요",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": "RTX 5070",
-      "vramGB": null,
-      "ramGB": null,
-      "ambiguousMemoryGB": 16,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": null,
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "16GB",
-      "storageGB": 512,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-11-11T06:14:42.804Z",
-      "boostedAt": "2026-12-06T21:23:50.449Z",
-      "status": "Ongoing",
-      "description": "강력한 성능의 MSI 게이밍 노트북이에요\n18인치 QHD+ 240Hz 고주사율 디스플레이와 RTX 5070 그래픽카드로 쾌적한 게이밍 환경을 제공해요\nAMD 라이젠 HX 프로세서와 16GB DDR5 메모리, 512GB NVMe SSD 탑재로 문서 작업 및 영상 편집에도 손색없어요\n화려한 24-Zone RGB 키보드로 나만의 개성을 표현해보세요\n최고의 퍼포먼스를 경험하고 싶으신 분들께 추천드려요\n단순개봉 프리도스라 윈도우11깔고 시디키 드림\n500니트 엄청 선명함",
-      "url": "https://www.daangn.com/kr/buy-sell/crosshair-18%EC%9D%B8%EC%B9%98-%EB%9D%BC%EC%9D%B4%EC%A0%A09-hx-rtx-5070-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%8B%A8%EC%88%9C%EA%B0%9C%EB%B4%89-%ED%8C%94%EC%95%84%EC%9A%94-jnfxg5w4968c/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    },
-    {
-      "id": "rbb6znbd6pdp",
-      "changeType": "price_drop",
-      "previousPrice": 610000,
-      "price": 590000,
-      "priceDropPercent": 3.3,
-      "city": "군포시",
-      "location": "금정동",
-      "regionPath": "경기도 군포시 금정동",
-      "title": "삼성 갤럭시북4 상태A급",
-      "modelHint": "삼성 갤럭시북4 상태A급",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": 16,
-      "ambiguousMemoryGB": null,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "RAM - 16GB",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": null,
-      "storageGB": 256,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-07T08:15:48.596Z",
-      "boostedAt": "2026-12-07T08:15:48.579Z",
-      "status": "Ongoing",
-      "description": "상태 A급. 기스 없음.\nRAM - 16GB\nSSD - 256GB\nCPU - i5-1335U\nWindows 11 pro\n정품 충전기 1개\n노트북 가방 1개\n시즈모드로 사용하면서 배터리 80프로 완충으로 사용함. 상태 최상.\n네고 안받습니다.\n\n직거래는 금정역 근처 회사 앞에서 거래하겠습니다. 주소 보내드립니다.",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%814-%EC%83%81%ED%83%9Ca%EA%B8%89-rbb6znbd6pdp/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    },
-    {
-      "id": "ged9f3wg667c",
-      "changeType": "price_drop",
-      "previousPrice": 500000,
-      "price": 480000,
-      "priceDropPercent": 4,
-      "city": "안양시",
-      "location": "평촌동",
-      "regionPath": "경기도 안양시 동안구 평촌동",
-      "title": "삼성 / NT750XGR-A51AG / 13세대 i5 / RAM 16GB",
-      "modelHint": "삼성 / NT750XGR-A51AG / 13세대 i5 / RAM 16GB",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": 16,
-      "ambiguousMemoryGB": 16,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "RAM 16GB",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "16GB",
-      "storageGB": 1024,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-07T07:00:18.725Z",
-      "boostedAt": "2026-12-07T07:00:18.717Z",
-      "status": "Ongoing",
-      "description": "삼성전자 노트북 판매합니다. (13세대 i5 / RAM 16GB / 총 1TB)\n삼성전자 노트북 판매합니다.\n13세대 인텔 i5 프로세서와 16GB 메모리가 탑재되어 쾌적하게 사용할 수 있는 노트북입니다.\nSSD 500GB와 HDD 500GB로 총 1TB 저장공간을 갖추고 있어 속도와 저장 용량을 모두 확보했습니다.\n윈도우 11 Pro 설치되어 있어 바로 사용 가능합니다.\n■ 주요 사양\n제조사 : 삼성전자\n모델명 : NT750XGR-A51AG\n프로세서 : Intel Core i5-1335U (13세대)\n메모리 : RAM 16GB\n저장공간 : SSD 500GB + HDD 500GB (총 1TB)\n운영체제 : Windows 11 Pro\n■ 추천 용도\n사무용 및 업무용\n엑셀, 파워포인트, 문서 작업\n인터넷 및 온라인 강의\n일반적인 멀티태스킹",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-nt750xgr-a51ag-13%EC%84%B8%EB%8C%80-i5-ram-16gb-ged9f3wg667c/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    }
-  ]
+  "candidates": []
 }
