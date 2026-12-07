@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:22:52.479Z",
+  "generatedAt": "2026-12-07T08:02:43.331Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,9 +16,7 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": [
-      "군포시: detail failed 3uyv2rybhoin: Error: HTTP 404 Not Found"
-    ]
+    "warnings": []
   },
   "rules": {
     "newnessField": "postedAt",
@@ -57,85 +55,81 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt270e5k-%ED%99%94%EC%9D%B4%ED%8A%B8-bvxnfp22uhwt/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt270e5k-%ED%99%94%EC%9D%B4%ED%8A%B8-bvxnfp22uhwt/",
-            "title": "삼성 노트북 NT270E5K 화이트",
-            "content": "삼성 노트북 NT270E5K 모델이에요. 화이트 색상이며 노트북 본체와 전원 어댑터, 무선 마우스가 함께 구성되어 있어요. 가벼운 사무용이나 영상 시청용으로 활용하기 좋아요. 포멧완료된상태이며 저렴하게가져가셔서 쓰실분은 쓰세요!",
-            "price": "100000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/24507871-bd10-40b2-82f2-cb18c50e2926.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-07T06:57:24.144Z",
-            "boostedAt": "2026-12-07T06:57:24.144Z",
-            "region": {
-              "name": "팔용동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.2365059,
-                "longitude": 128.6868519
-              },
-              {
-                "latitude": 35.2574477,
-                "longitude": 128.6145185
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-%ED%99%94%EC%9D%B4%ED%8A%B8-7mtd9hyn8z5f/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-%ED%99%94%EC%9D%B4%ED%8A%B8-7mtd9hyn8z5f/",
-            "title": "삼성 노트북 i5 화이트",
-            "content": "Intel i5-5200U 프로세서와 8GB RAM을 탑재한 깔끔한 화이트 노트북이에요. \n 넉넉한 저장 공간과 윈도우 11이 설치되어 있어요. 충전 어댑터와 마우스도 함께 구성품으로 드려요. 가벼운 사무용이나 학습용으로 활용하기 좋아요.\n\n삼성 NT500R5K-K58W\ni5-5200u\nram: 8GB \n256GB (m.2 ssd) +500GB HDD\n윈도우11 크린설치 (26H2버전)\n모든장치 정상작동하며\n키보드,마우스터치패드,모니터 이상없이작동 \n파손이나 까짐없이  깨끗하게(키보드스킨)사용했어요\n배터리는 완충후 2시간정도 가능해요",
-            "price": "155000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/7a948ce6-e319-4058-9ba2-f6972966994d.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-07T06:46:42.564Z",
-            "boostedAt": "2026-12-07T06:46:42.561Z",
-            "region": {
-              "name": "화지동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 36.2107659,
-                "longitude": 127.0950097
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r5l-%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%8C%9D%EB%8B%88%EB%8B%A4-91ekidmawtx7/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r5l-%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%8C%9D%EB%8B%88%EB%8B%A4-91ekidmawtx7/",
-            "title": "삼성 노트북 NT500R5L 화이트 팝니다",
-            "content": "CPU  I5-6200U\nRAM  8GB\nSSD  128GB\nVGA  지포스 940M\n변색이있어싸게판매합니다\n\n노트북과아답터만있습니다\n",
+            "id": "/kr/buy-sell/lg-%EC%9D%B8%ED%85%94-i3-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-4iomf7xyh4oa/",
+            "href": "/kr/buy-sell/lg-%EC%9D%B8%ED%85%94-i3-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-4iomf7xyh4oa/",
+            "title": "LG 인텔 i3 노트북 화이트",
+            "content": "LG 노트북 화이트 색상이에요. 인텔 i3-6100U 프로세서와 238GB SSD를 탑재하고 있어요. 윈도우 11 홈 버전이 설치되어 있어 바로 사용하기 좋아요. 가벼운 사무용이나 학습용으로 활용하기 적합해요.\n\n연식이 좀 된 제품이라 충전기 선을 연결한채로 사용하시는걸 추천해드립니다 \n\n위 아래로 스크롤할때 터치패드가 안됩니다.. 그래서 마우스를 쓰시는게 좋은거 같습니다.\n사용감이 있어서 잔기스 조금 있습니다\n윈도우 11 정품인증 되어있습니다",
             "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/a9fb354a-508c-4ef0-97b4-65f1c13f8484.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17966296617230a9eaa3d1aba399ee78c0fec1d76617d601a7c3d145362d5c4e1db440d96ce400.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-07T06:48:54.031Z",
-            "boostedAt": "2026-12-07T06:48:54.026Z",
+            "createdAt": "2026-12-07T07:51:18.835Z",
+            "boostedAt": "2026-12-07T07:51:18.834Z",
             "region": {
-              "name": "풍산동"
+              "name": "삼승면"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.5460209,
-                "longitude": 127.192891
+                "latitude": 36.4300734,
+                "longitude": 127.7206571
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-6300hq-%ED%8C%9D%EB%8B%88%EB%8B%A4-h5g1ctugbfqs/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-6300hq-%ED%8C%9D%EB%8B%88%EB%8B%A4-h5g1ctugbfqs/",
+            "title": "삼성 노트북 i5-6300HQ 팝니다",
+            "content": "CPU  I5-6300HQ\n\nRAM  8GB\n\nSSD  없습니다 \n\n노트북과아답터만있습니다\n\n상판스크레치살짝있습니다\n\nSSD 만구하셔서바로사용하시면되십니다",
+            "price": "100000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/ee780f6940b91d97f1635c4086867c72bbe561622eb2a78c7ba9039ba1955fe0_0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-07T07:49:25.229Z",
+            "boostedAt": "2026-12-07T07:49:25.228Z",
+            "region": {
+              "name": "감일동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.5118132,
+                "longitude": 127.1582606
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EC%96%87%EA%B3%A0%EA%B0%80%EB%B2%BC%EC%9A%B4%EB%85%B8%ED%8A%B8%EB%B6%81-7%EC%84%B8%EB%8C%80-13-3%EC%9D%B8%EC%B9%98-win11-ssd-x4var3dbyz5t/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EC%96%87%EA%B3%A0%EA%B0%80%EB%B2%BC%EC%9A%B4%EB%85%B8%ED%8A%B8%EB%B6%81-7%EC%84%B8%EB%8C%80-13-3%EC%9D%B8%EC%B9%98-win11-ssd-x4var3dbyz5t/",
+            "title": "삼성얇고가벼운노트북/7세대/13.3인치/win11/ssd",
+            "content": "삼성13.3인치노트북\n●win11(26H2)최신버젼영구인증및 신규설치햇음 \nCel3865(7세대cpu)\n메모리8G(ddr4)\nssd128G\nHd610그레픽(HD1920~1080)\n●배터리무척오래갑니다\n외형깨끗 모든기능작동완벽 \n한글2024 엑셀 파포2024 ●모든프로그램 새로설치햇으므로 손볼것전혀없이 신품처럼 바로사용하면됩니다 \n검색  동영상시청 인강\n사무용최적 ~~\n고급가죽파우치 어뎁터 마우스포함 \n얇고가벼워 휴대및이동이 쉬운모델입니다 \n\n",
+            "price": "120000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/92950596-4fef-4fec-b17c-ff0b48776f0d.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-07T07:51:10.544Z",
+            "boostedAt": "2026-12-07T07:51:10.541Z",
+            "region": {
+              "name": "대명4동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.8435872,
+                "longitude": 128.5629529
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-07T06:57:24.144Z\",\"boostedAt\":\"2026-12-07T06:57:24.144Z\",\"region\":{\"name\":\"팔용동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-07T06:46:42.564Z\",\"boostedAt\":\"2026-12-07T06:46:42.561Z\",\"region\":{\"name\":\"화지동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-07T06:48:54.031Z\",\"boostedAt\":\"2026-12-07T06:48:54.026Z\",\"region\":{\"name\":\"풍산동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-07T06:55:51.964Z\",\"boostedAt\":\"2026-12-07T06:55:51.958Z\",\"region\":{\"name\":\"월피동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-07T06:14:27.912Z\",\"boostedAt\":\"2026-12-07T06:14:27.909Z\",\"region\":{\"name\":\"원평동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-07T07:51:18.835Z\",\"boostedAt\":\"2026-12-07T07:51:18.834Z\",\"region\":{\"name\":\"삼승면\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-07T07:49:25.229Z\",\"boostedAt\":\"2026-12-07T07:49:25.228Z\",\"region\":{\"name\":\"감일동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-07T07:51:10.544Z\",\"boostedAt\":\"2026-12-07T07:51:10.541Z\",\"region\":{\"name\":\"대명4동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-07T07:47:32.022Z\",\"boostedAt\":\"2026-12-07T07:47:32.020Z\",\"region\":{\"name\":\"남산동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-07T07:15:11.843Z\",\"boostedAt\":\"2026-12-07T07:15:11.840Z\",\"region\":{\"name\":\"문흥1동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":52,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 NT270E5K 화이트\",\"descripti",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":55,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 인텔 i3 노트북 화이트\",\"description\"",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_opti",
@@ -143,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1326,
-    "globalUniqueListings": 512,
-    "duplicateListingsRemoved": 814,
-    "detailQueueStart": 31,
-    "freshDetailTasks": 31,
+    "searchUniqueListings": 1311,
+    "globalUniqueListings": 510,
+    "duplicateListingsRemoved": 801,
+    "detailQueueStart": 22,
+    "freshDetailTasks": 22,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 31,
-    "detailSucceeded": 30,
-    "detailFailed": 1,
-    "detail404": 1,
+    "detailRequestsExecuted": 22,
+    "detailSucceeded": 22,
+    "detailFailed": 0,
+    "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 512,
+    "postedAtResolvedFromSearch": 510,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 4,
-    "scanDurationMs": 117366,
+    "candidateCount": 2,
+    "scanDurationMs": 107843,
     "cities": [
       {
         "city": "군포시",
@@ -172,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 295,
-        "durationMs": 12910
+        "uniqueListings": 275,
+        "durationMs": 13402
       },
       {
         "city": "의왕시",
@@ -188,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 385,
-        "durationMs": 26035
+        "uniqueListings": 384,
+        "durationMs": 26216
       },
       {
         "city": "안양시",
@@ -206,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 399,
-        "durationMs": 35548
+        "uniqueListings": 386,
+        "durationMs": 35454
       },
       {
         "city": "과천시",
@@ -218,154 +212,84 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 247,
-        "durationMs": 6353
+        "uniqueListings": 266,
+        "durationMs": 6739
       }
     ],
-    "finalCandidateCount": 4,
+    "finalCandidateCount": 2,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 117372
+    "durationMs": 107849
   },
   "candidates": [
     {
-      "id": "ugmzyvrmp5wc",
+      "id": "9s9k9pk2zp8u",
       "changeType": "new",
       "previousPrice": null,
-      "price": 2400000,
+      "price": 1200000,
       "priceDropPercent": null,
-      "city": "의왕시",
-      "location": "삼동",
-      "regionPath": "경기도 의왕시 삼동",
-      "title": "에이서 프레데터 헬리오스 네오 16 블랙 S급",
-      "modelHint": "에이서 프레데터 헬리오스 네오 16 블랙 S급",
+      "city": "안양시",
+      "location": "안양2동",
+      "regionPath": "경기도 안양시 만안구 안양2동",
+      "title": "애플 맥북 프로 14 M1 Pro 16GB 실버",
+      "modelHint": "애플 맥북 프로 14 M1 Pro 16GB 실버",
+      "cpuHint": "M1 Pro",
+      "cpuBaselinePass": null,
+      "gpuHint": "M1 Pro",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-07T07:50:39.018Z",
+      "boostedAt": "2026-12-07T07:50:39.018Z",
+      "status": "Ongoing",
+      "description": "애플 M1 Pro 칩이 탑재된 맥북 프로 14인치 모델이에요. 16GB 메모리와 Liquid Retina XDR 디스플레이를 갖추고 있어요. 제품 박스와 구성품이 함께 포함되어 있어요. 전문적인 작업에도 활용하기 좋은 모델이에요.",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-14-m1-pro-16gb-%EC%8B%A4%EB%B2%84-9s9k9pk2zp8u/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "d6yt4ef8rvh5",
+      "changeType": "price_drop",
+      "previousPrice": 2100000,
+      "price": 2050000,
+      "priceDropPercent": 2.4,
+      "city": "안양시",
+      "location": "안양동",
+      "regionPath": "경기도 안양시 만안구 안양동",
+      "title": "s급 맥북프로 m4 14인치 24gb 512gb 급처",
+      "modelHint": "s급 맥북프로 m4 14인치 24gb 512gb 급처",
       "cpuHint": null,
       "cpuBaselinePass": null,
-      "gpuHint": "RTX 5070",
+      "gpuHint": null,
       "vramGB": null,
       "ramGB": null,
-      "ambiguousMemoryGB": 32,
+      "ambiguousMemoryGB": 24,
       "hardwareReviewStatus": "CHECK_MEMORY_GPU",
       "ramEvidence": null,
       "vramEvidence": null,
-      "ambiguousMemoryEvidence": "32G",
+      "ambiguousMemoryEvidence": "24gb",
       "storageGB": null,
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "specConfidence": "needs_review",
-      "postedAt": "2026-12-07T07:07:54.744Z",
-      "boostedAt": "2026-12-07T07:07:54.743Z",
+      "postedAt": "2026-12-03T07:03:55.242Z",
+      "boostedAt": "2026-12-05T13:33:18.316Z",
       "status": "Ongoing",
-      "description": "26년 6월25일 쿠팡에서 구매했습니다.(영수증있음)\n\n프레데터 헬리오스도 종류가(스팩) 여러가지 입니다.\n\n모델넘버 확인하세요.\n제꺼는 PHN16-73-90EL 입니다.\n\n제품마다 천차만별 다르니 검색할때 꼭 확인하세요.\n\n박스까지 그대로 있는 풀박스 입니다.\n\n노트북은 AS가 생명입니다.\n기간 넉넉합니다.제품등록해서 2년으로 알고 있습니다.\n\n제품은 워낙 유명해서 인터넷 및 사진과 아래사항 확인 하시면 됩니다.\n\n나이들어 지방생활에 심심하기도하고 해서 욕심내서 집이랑 회사 왔다갔다 쓰려고 구매했는데 한번도 가지고 다닌적 없네요 ㅎㅎ 그래서 정품 충전기도 10만원 이상하는데 하나더 구매해서 2개 있습니다.\n\n개임은 스타만 했습니다 ㅡㅡ;;\n\n프리도스 제품이며 윈도우 설치해서 정품인증받아 사용중입니다.\n\n판매이유는 \n\n첫째가 올해 졸업하는데 아이패드 사달라네요.\n\n또 곧 지방생활 끝내고 올라가면 더 쓸일 없을듯 한구요.\n\n문의사항 있으시면 연락주세요.\n\n가격 제안 및 이유있는 네고 받습니다. \n\n인텔 코어 울트라 9 270 최상위 프로세서\nRTX 5070 그래픽을 탑재한 게이밍 노트북이에요. \n16인치 WQXGA 240Hz \n1TB Gen4\nDDR 6400 32G",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%97%90%EC%9D%B4%EC%84%9C-%ED%94%84%EB%A0%88%EB%8D%B0%ED%84%B0-%ED%97%AC%EB%A6%AC%EC%98%A4%EC%8A%A4-%EB%84%A4%EC%98%A4-16-%EB%B8%94%EB%9E%99-s%EA%B8%89-ugmzyvrmp5wc/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    },
-    {
-      "id": "wbdt7xxvuw3i",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 700000,
-      "priceDropPercent": null,
-      "city": "안양시",
-      "location": "부림동",
-      "regionPath": "경기도 안양시 동안구 부림동",
-      "title": "Msi sword 17 A11UE RTX 3060 게이밍노트북",
-      "modelHint": "Msi sword 17 A11UE RTX 3060 게이밍노트북",
-      "cpuHint": "i7-11800H",
-      "cpuBaselinePass": null,
-      "gpuHint": "RTX 3060",
-      "vramGB": null,
-      "ramGB": 16,
-      "ambiguousMemoryGB": null,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "Ram 16G",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": null,
-      "storageGB": null,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-07T07:11:21.484Z",
-      "boostedAt": "2026-12-07T07:11:21.482Z",
-      "status": "Ongoing",
-      "description": "- 모델명 (SKU): Sword 17 A11UE-491XKR \n  윈도우 설치되어 있음\n- 제조년월 (MFG): 2023년 1월\n- CPU: 인텔 코어 i7-11800H (11세대, 8코어 16스레드) [1, 2]\n- 그래픽카드 (GPU): NVIDIA GeForce RTX 3060 Laptop (6GB GDDR6, TGP 85W) [1, 2]\n- 디스플레이: 17.3인치 FHD (1920x1080) IPS 레벨, 144Hz 주사율 [1]\n-Ram 16G 하드 1테라\n-외관 사용감없기 깨끗함\n-베터리 효율 72%\n평촌역 직거래 선호, 노트북 가방없음, 전용아답터 있음, 소음없으며 발열도 없음, 알루미늄 거치대 드림",
-      "url": "https://www.daangn.com/kr/buy-sell/msi-sword-17-a11ue-rtx-3060-%EA%B2%8C%EC%9D%B4%EB%B0%8D%EB%85%B8%ED%8A%B8%EB%B6%81-wbdt7xxvuw3i/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    },
-    {
-      "id": "ged9f3wg667c",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 550000,
-      "priceDropPercent": null,
-      "city": "안양시",
-      "location": "평촌동",
-      "regionPath": "경기도 안양시 동안구 평촌동",
-      "title": "삼성 / NT750XGR-A51AG / 13세대 i5 / RAM 16GB",
-      "modelHint": "삼성 / NT750XGR-A51AG / 13세대 i5 / RAM 16GB",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": 16,
-      "ambiguousMemoryGB": 16,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "RAM 16GB",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "16GB",
-      "storageGB": 1024,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-07T07:00:18.725Z",
-      "boostedAt": "2026-12-07T07:00:18.717Z",
-      "status": "Ongoing",
-      "description": "삼성전자 노트북 판매합니다. (13세대 i5 / RAM 16GB / 총 1TB)\n삼성전자 노트북 판매합니다.\n13세대 인텔 i5 프로세서와 16GB 메모리가 탑재되어 쾌적하게 사용할 수 있는 노트북입니다.\nSSD 500GB와 HDD 500GB로 총 1TB 저장공간을 갖추고 있어 속도와 저장 용량을 모두 확보했습니다.\n윈도우 11 Pro 설치되어 있어 바로 사용 가능합니다.\n■ 주요 사양\n제조사 : 삼성전자\n모델명 : NT750XGR-A51AG\n프로세서 : Intel Core i5-1335U (13세대)\n메모리 : RAM 16GB\n저장공간 : SSD 500GB + HDD 500GB (총 1TB)\n운영체제 : Windows 11 Pro\n■ 추천 용도\n사무용 및 업무용\n엑셀, 파워포인트, 문서 작업\n인터넷 및 온라인 강의\n일반적인 멀티태스킹",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-nt750xgr-a51ag-13%EC%84%B8%EB%8C%80-i5-ram-16gb-ged9f3wg667c/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    },
-    {
-      "id": "zq3j25k936xb",
-      "changeType": "price_drop",
-      "previousPrice": 630000,
-      "price": 590000,
-      "priceDropPercent": 6.3,
-      "city": "안양시",
-      "location": "비산동",
-      "regionPath": "경기도 안양시 동안구 비산동",
-      "title": "맥북 에어 M1 16GB / 256GB 배터리 92% 판매",
-      "modelHint": "맥북 에어 M1 16GB / 256GB 배터리 92% 판매",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": 16,
-      "ambiguousMemoryGB": 16,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "RAM 16GB",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "16GB",
-      "storageGB": 256,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-05T12:30:46.366Z",
-      "boostedAt": "2026-12-07T06:43:29.987Z",
-      "status": "Ongoing",
-      "description": "MacBook Air M1 (2020)\nRAM 16GB\nSSD 256GB\n배터리 성능 92%\n정품 충전기 없음\n박스 없음\n외관 거의 깨끗함",
-      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-m1-16gb-256gb-%EB%B0%B0%ED%84%B0%EB%A6%AC-92-%ED%8C%90%EB%A7%A4-zq3j25k936xb/",
+      "description": "맥북프로 m4 14인치 24gb 512gb\n배터리 사이클: 22\n배터리 효율: 100%\n\n사고 케이스에서 한 번도 안 뺐습니다. 잘 안쓰다가  급전이 필요해서 급하게 판매합니다. 집에서만 썼고 케이스+애플 공홈에서 파는 파우치에 넣어놓아서 기스나 사용감 없습니다. 박스는 없고 구성품은 전부 있습니다. 원하시면 파우치도 같이 드려요. 파손 때문에 가급적 직거래만 원합니다.",
+      "url": "https://www.daangn.com/kr/buy-sell/s%EA%B8%89-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-m4-14%EC%9D%B8%EC%B9%98-24gb-512gb-%EA%B8%89%EC%B2%98-d6yt4ef8rvh5/",
       "favoriteCount": 0,
       "chatCount": 0,
       "sellerName": null,

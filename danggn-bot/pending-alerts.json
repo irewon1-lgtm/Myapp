@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T07:22:52.761241Z",
+  "updatedAt": "2026-12-07T08:02:43.385390Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -18980,8 +18980,8 @@
     "d6yt4ef8rvh5": {
       "id": "d6yt4ef8rvh5",
       "title": "s급 맥북프로 m4 14인치 24gb 512gb 급처",
-      "price": 2100000,
-      "previousPrice": 2150000,
+      "price": 2050000,
+      "previousPrice": 2100000,
       "changeType": "price_drop",
       "city": "안양시",
       "location": "안양동",
@@ -19000,7 +19000,7 @@
       "postedAt": "2026-12-03T07:03:55.242Z",
       "url": "https://www.daangn.com/kr/buy-sell/s%EA%B8%89-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-m4-14%EC%9D%B8%EC%B9%98-24gb-512gb-%EA%B8%89%EC%B2%98-d6yt4ef8rvh5/",
       "firstAlertedAt": "2026-12-03T07:42:22.347137Z",
-      "lastCandidateAt": "2026-12-07T01:52:40.531362Z"
+      "lastCandidateAt": "2026-12-07T08:02:43.385390Z"
     },
     "bkb2bytvc8ew": {
       "id": "bkb2bytvc8ew",
@@ -21326,6 +21326,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-nt750xgr-a51ag-13%EC%84%B8%EB%8C%80-i5-ram-16gb-ged9f3wg667c/",
       "firstAlertedAt": "2026-12-07T07:22:52.761241Z",
       "lastCandidateAt": "2026-12-07T07:22:52.761241Z"
+    },
+    "9s9k9pk2zp8u": {
+      "id": "9s9k9pk2zp8u",
+      "title": "애플 맥북 프로 14 M1 Pro 16GB 실버",
+      "price": 1200000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양2동",
+      "cpuHint": "M1 Pro",
+      "gpuHint": "M1 Pro",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-07T07:50:39.018Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-14-m1-pro-16gb-%EC%8B%A4%EB%B2%84-9s9k9pk2zp8u/",
+      "firstAlertedAt": "2026-12-07T08:02:43.385390Z",
+      "lastCandidateAt": "2026-12-07T08:02:43.385390Z"
     }
   }
 }
