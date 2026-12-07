@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:52:41.417Z",
+  "generatedAt": "2026-12-07T21:32:51.796Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B8%89%EC%B2%98-eweevgqi1f17/",
+            "href": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B8%89%EC%B2%98-eweevgqi1f17/",
+            "title": "노트북 급처",
+            "content": "사용한지 한달도 안됐고 잘 돌아갑니다 키보드 키하나 안먹는거 말곤 깨끗해요 싸게 올립니다 교환 환불x",
+            "price": "180000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17966755252813ef283387ab47b41a0feb5395faeadcbb9d0b3cd04dc54b87c17f1588be3b1b60.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-07T20:32:45.035Z",
+            "boostedAt": "2026-12-07T20:32:45.032Z",
+            "region": {
+              "name": "청학동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.4194434,
+                "longitude": 126.6720173
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-ram-%EB%B8%94%EB%9E%99-ts8b8s2b48in/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-ram-%EB%B8%94%EB%9E%99-ts8b8s2b48in/",
             "title": "삼성 노트북 i5 8GB RAM 블랙",
@@ -77,28 +99,6 @@
               {
                 "latitude": 37.4909314,
                 "longitude": 127.0117947
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B8%89%EC%B2%98-eweevgqi1f17/",
-            "href": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B8%89%EC%B2%98-eweevgqi1f17/",
-            "title": "노트북 급처",
-            "content": "사용한지 한달도 안됐고 잘 돌아갑니다 키보드 키하나 안먹는거 말곤 깨끗해요 싸게 올립니다 교환 환불x",
-            "price": "180000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17966755252813ef283387ab47b41a0feb5395faeadcbb9d0b3cd04dc54b87c17f1588be3b1b60.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-07T20:32:45.035Z",
-            "boostedAt": "2026-12-07T20:32:45.032Z",
-            "region": {
-              "name": "청학동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4194434,
-                "longitude": 126.6720173
               }
             ]
           },
@@ -130,14 +130,14 @@
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-11-17T05:49:46.777Z\",\"boostedAt\":\"2026-12-07T20:00:51.454Z\",\"region\":{\"name\":\"서초동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-07T20:32:45.035Z\",\"boostedAt\":\"2026-12-07T20:32:45.032Z\",\"region\":{\"name\":\"청학동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-11-17T05:49:46.777Z\",\"boostedAt\":\"2026-12-07T20:00:51.454Z\",\"region\":{\"name\":\"서초동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-05T14:34:08.826Z\",\"boostedAt\":\"2026-12-07T20:31:17.031Z\",\"region\":{\"name\":\"매곡동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-01T14:38:09.308Z\",\"boostedAt\":\"2026-12-07T20:07:32.824Z\",\"region\":{\"name\":\"연산제9동\"},\"category\":null,\"contentCo",
-          "createdAt\":\"2026-11-15T06:20:06.075Z\",\"boostedAt\":\"2026-12-07T20:21:48.110Z\",\"region\":{\"name\":\"성산동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-07T15:37:49.776Z\",\"boostedAt\":\"2026-12-07T15:37:49.774Z\",\"region\":{\"name\":\"대조동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-07T09:12:36.302Z\",\"boostedAt\":\"2026-12-07T09:12:36.299Z\",\"region\":{\"name\":\"황금1동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":265,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 i5 8GB RAM 블랙\",\"descrip",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":53,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"노트북 급처\",\"description\":\"사용한지 한달도",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":false,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_opti",
@@ -145,24 +145,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1299,
-    "globalUniqueListings": 481,
-    "duplicateListingsRemoved": 818,
-    "detailQueueStart": 2,
-    "freshDetailTasks": 2,
+    "searchUniqueListings": 866,
+    "globalUniqueListings": 353,
+    "duplicateListingsRemoved": 513,
+    "detailQueueStart": 3,
+    "freshDetailTasks": 3,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 2,
-    "detailSucceeded": 2,
+    "detailRequestsExecuted": 3,
+    "detailSucceeded": 3,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 481,
+    "postedAtResolvedFromSearch": 353,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 82782,
+    "scanDurationMs": 96511,
     "cities": [
       {
         "city": "군포시",
@@ -174,8 +174,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 284,
-        "durationMs": 12739
+        "uniqueListings": 171,
+        "durationMs": 12607
       },
       {
         "city": "의왕시",
@@ -190,8 +190,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 383,
-        "durationMs": 25858
+        "uniqueListings": 171,
+        "durationMs": 28258
       },
       {
         "city": "안양시",
@@ -208,8 +208,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 364,
-        "durationMs": 35408
+        "uniqueListings": 353,
+        "durationMs": 40313
       },
       {
         "city": "과천시",
@@ -220,8 +220,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 268,
-        "durationMs": 6684
+        "uniqueListings": 171,
+        "durationMs": 11957
       }
     ],
     "finalCandidateCount": 0,
@@ -230,7 +230,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 82788
+    "durationMs": 96517
   },
   "candidates": []
 }
