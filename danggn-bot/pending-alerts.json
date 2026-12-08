@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:03:03.860498Z",
+  "updatedAt": "2026-12-08T07:43:04.336057Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -17508,8 +17508,8 @@
       "price": 4350000,
       "previousPrice": 4400000,
       "changeType": "price_drop",
-      "city": "안양시",
-      "location": "안양1동",
+      "city": "군포시",
+      "location": "금정동",
       "cpuHint": null,
       "gpuHint": null,
       "vramGB": null,
@@ -17525,7 +17525,7 @@
       "postedAt": "2026-10-31T06:19:44.279Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%AF%B8%EA%B0%9C%EB%B4%89-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C14-%EB%9E%A848gb-ssd1tg-15%EC%BD%94%EC%96%B4-16%EC%BD%94%EC%96%B4-%EB%B8%94%EB%9E%99-cto-qyandkf76ohz/",
       "firstAlertedAt": "2026-11-09T09:22:31.326133Z",
-      "lastCandidateAt": "2026-11-09T09:22:31.326133Z"
+      "lastCandidateAt": "2026-12-08T07:43:04.336057Z"
     },
     "m863pdr5prvq": {
       "id": "m863pdr5prvq",
@@ -19130,8 +19130,8 @@
     "mibdq3vpgo1b": {
       "id": "mibdq3vpgo1b",
       "title": "레노버 씽크패드 X1 카본 Gen 9 최상위 스팩",
-      "price": 680000,
-      "previousPrice": 700000,
+      "price": 660000,
+      "previousPrice": 680000,
       "changeType": "price_drop",
       "city": "안양시",
       "location": "호계동",
@@ -19150,7 +19150,7 @@
       "postedAt": "2026-12-03T10:52:14.247Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-x1-%EC%B9%B4%EB%B3%B8-gen-9-%EC%B5%9C%EC%83%81%EC%9C%84-%EC%8A%A4%ED%8C%A9-mibdq3vpgo1b/",
       "firstAlertedAt": "2026-12-03T11:02:19.079101Z",
-      "lastCandidateAt": "2026-12-05T11:22:16.336221Z"
+      "lastCandidateAt": "2026-12-08T07:43:04.336057Z"
     },
     "ohi19gg7658g": {
       "id": "ohi19gg7658g",
@@ -19455,8 +19455,8 @@
     "pc6d1y6an9nv": {
       "id": "pc6d1y6an9nv",
       "title": "맥북프로14 M6 실버 각 12코어 램32GB SSD1TB 미개봉",
-      "price": 3600000,
-      "previousPrice": 3640000,
+      "price": 3550000,
+      "previousPrice": 3600000,
       "changeType": "price_drop",
       "city": "군포시",
       "location": "금정동",
@@ -19475,7 +19475,7 @@
       "postedAt": "2026-11-30T06:05:55.207Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C14-m6-%EC%8B%A4%EB%B2%84-%EA%B0%81-12%EC%BD%94%EC%96%B4-%EB%9E%A832gb-ssd1tb-%EB%AF%B8%EA%B0%9C%EB%B4%89-pc6d1y6an9nv/",
       "firstAlertedAt": "2026-12-04T07:52:18.436762Z",
-      "lastCandidateAt": "2026-12-04T07:52:18.436762Z"
+      "lastCandidateAt": "2026-12-08T07:43:04.336057Z"
     },
     "1kjbkegq1dym": {
       "id": "1kjbkegq1dym",
@@ -21901,6 +21901,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/26%EB%85%84-9%EC%9B%94-%EA%B5%AC%EB%A7%A4-s%EA%B8%89-hp-%EC%98%A4%EB%A9%98-15-ga0031tx-rtx-5060-32gb-%EC%9C%88%EB%8F%84%EC%9A%B0-%ED%8F%AC%ED%95%A8-nnmaky6rb4vg/",
       "firstAlertedAt": "2026-12-08T05:42:53.644190Z",
       "lastCandidateAt": "2026-12-08T05:42:53.644190Z"
+    },
+    "y8o7vpxu1tm6": {
+      "id": "y8o7vpxu1tm6",
+      "title": "맥북에어 13 M5 16GB 실버 (사이클 16회, 미개봉급)",
+      "price": 1550000,
+      "previousPrice": 1600000,
+      "changeType": "price_drop",
+      "city": "의왕시",
+      "location": "고천동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "메모리: 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-11-28T09:33:32.998Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-13-m5-16gb-%EC%8B%A4%EB%B2%84-%EC%82%AC%EC%9D%B4%ED%81%B4-16%ED%9A%8C-%EB%AF%B8%EA%B0%9C%EB%B4%89%EA%B8%89-y8o7vpxu1tm6/",
+      "firstAlertedAt": "2026-12-08T07:43:04.336057Z",
+      "lastCandidateAt": "2026-12-08T07:43:04.336057Z"
+    },
+    "x891rvdsjg8e": {
+      "id": "x891rvdsjg8e",
+      "title": "LG 그램 14인치 화이트 노트북",
+      "price": 580000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "관양1동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM 16G",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-08T07:16:25.781Z",
+      "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-14%EC%9D%B8%EC%B9%98-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-x891rvdsjg8e/",
+      "firstAlertedAt": "2026-12-08T07:43:04.336057Z",
+      "lastCandidateAt": "2026-12-08T07:43:04.336057Z"
     }
   }
 }
