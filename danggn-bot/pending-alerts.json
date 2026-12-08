@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T10:53:02.819840Z",
+  "updatedAt": "2026-12-08T11:33:11.752441Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -16779,10 +16779,10 @@
     },
     "afmqcka7a11q": {
       "id": "afmqcka7a11q",
-      "title": "삼성노트북 북5프로 360 [CPU 인텔 울트라 7 / RAM 32GB/ SSD 1TB]",
+      "title": "삼성 갤럭시북5프로 360 [CPU 인텔 울트라 7 / RAM 32GB/ SSD 1TB]",
       "price": 2200000,
-      "previousPrice": null,
-      "changeType": "new",
+      "previousPrice": 2300000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "호계1동",
       "cpuHint": null,
@@ -16798,9 +16798,9 @@
       "llmCapability": "WORK_DEV_RAM32",
       "llmReason": "RAM 32GB 이상 확정 후보",
       "postedAt": "2026-11-08T06:17:44.993Z",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B6%815%ED%94%84%EB%A1%9C-360-cpu-%EC%9D%B8%ED%85%94-%EC%9A%B8%ED%8A%B8%EB%9D%BC-7-ram-32gb-ssd-1tb-afmqcka7a11q/",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815%ED%94%84%EB%A1%9C-360-cpu-%EC%9D%B8%ED%85%94-%EC%9A%B8%ED%8A%B8%EB%9D%BC-7-ram-32gb-ssd-1tb-afmqcka7a11q/",
       "firstAlertedAt": "2026-11-08T06:23:02.130173Z",
-      "lastCandidateAt": "2026-11-08T06:23:02.130173Z"
+      "lastCandidateAt": "2026-12-08T11:33:11.752441Z"
     },
     "9pkdxgbj5uvm": {
       "id": "9pkdxgbj5uvm",
@@ -22026,6 +22026,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C14-m5%ED%94%84%EB%A1%9C-cpu-15%EC%BD%94%EC%96%B4-gpu-16%EC%BD%94%EC%96%B4-mgdr4kh-a-t4d5ohycdoae/",
       "firstAlertedAt": "2026-12-08T10:53:02.819840Z",
       "lastCandidateAt": "2026-12-08T10:53:02.819840Z"
+    },
+    "dyti6piifsdr": {
+      "id": "dyti6piifsdr",
+      "title": "MSI 크로스헤어 A18 HX 블랙 라이젠9 5070",
+      "price": 1900000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "산본1동",
+      "cpuHint": null,
+      "gpuHint": "RTX 5070",
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-08T11:20:02.126Z",
+      "url": "https://www.daangn.com/kr/buy-sell/msi-%ED%81%AC%EB%A1%9C%EC%8A%A4%ED%97%A4%EC%96%B4-a18-hx-%EB%B8%94%EB%9E%99-%EB%9D%BC%EC%9D%B4%EC%A0%A09-5070-dyti6piifsdr/",
+      "firstAlertedAt": "2026-12-08T11:33:11.752441Z",
+      "lastCandidateAt": "2026-12-08T11:33:11.752441Z"
+    },
+    "zw777aiictuv": {
+      "id": "zw777aiictuv",
+      "title": "애플 맥북프로16 m5 proled xdr 스블 24/1tb 미개봉 새제품",
+      "price": 4750000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "오전동",
+      "cpuHint": "m5 pro",
+      "gpuHint": "m5 pro",
+      "vramGB": null,
+      "ramGB": 24,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "24g ram",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-08T11:18:40.329Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C16-m5-proled-xdr-%EC%8A%A4%EB%B8%94-24-1tb-%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%83%88%EC%A0%9C%ED%92%88-zw777aiictuv/",
+      "firstAlertedAt": "2026-12-08T11:33:11.752441Z",
+      "lastCandidateAt": "2026-12-08T11:33:11.752441Z"
     }
   }
 }
