@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T14:02:49.577618Z",
+  "updatedAt": "2026-12-08T14:43:07.458011Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -22076,6 +22076,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C16-m5-proled-xdr-%EC%8A%A4%EB%B8%94-24-1tb-%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%83%88%EC%A0%9C%ED%92%88-zw777aiictuv/",
       "firstAlertedAt": "2026-12-08T11:33:11.752441Z",
       "lastCandidateAt": "2026-12-08T11:33:11.752441Z"
+    },
+    "56fgjrtdk2qd": {
+      "id": "56fgjrtdk2qd",
+      "title": "게이밍 노트북 i7-7700HQ GTX1050",
+      "price": 270000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양동",
+      "cpuHint": "i7-7700HQ",
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM : 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 1024,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-08T14:27:05.892Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-7700hq-gtx1050-56fgjrtdk2qd/",
+      "firstAlertedAt": "2026-12-08T14:43:07.458011Z",
+      "lastCandidateAt": "2026-12-08T14:43:07.458011Z"
+    },
+    "jo5uy6apvdgk": {
+      "id": "jo5uy6apvdgk",
+      "title": "갤럭시 북 프로 360 + 맥북 프로 m1  정리 합니다",
+      "price": 1200000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "석수1동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 32,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "Memory 32g",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-08T14:31:22.114Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B6%81-%ED%94%84%EB%A1%9C-360-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-m1-%EC%A0%95%EB%A6%AC-%ED%95%A9%EB%8B%88%EB%8B%A4-jo5uy6apvdgk/",
+      "firstAlertedAt": "2026-12-08T14:43:07.458011Z",
+      "lastCandidateAt": "2026-12-08T14:43:07.458011Z"
     }
   }
 }
