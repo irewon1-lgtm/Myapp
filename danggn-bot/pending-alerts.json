@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:23:05.525744Z",
+  "updatedAt": "2026-12-08T08:57:19.083169Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -21954,10 +21954,10 @@
     },
     "qj2xboss8rpp": {
       "id": "qj2xboss8rpp",
-      "title": "삼성 갤럭시북5 프로 램32GB SSD1TB NT960XHA-K71AR",
-      "price": 2800000,
-      "previousPrice": null,
-      "changeType": "new",
+      "title": "삼성 갤럭시북5 프로 램32GB SSD512GB NT940XHA-k71ar",
+      "price": 2650000,
+      "previousPrice": 2800000,
+      "changeType": "price_drop",
       "city": "군포시",
       "location": "금정동",
       "cpuHint": null,
@@ -21969,13 +21969,38 @@
       "ramEvidence": "램32GB",
       "vramEvidence": null,
       "ambiguousMemoryEvidence": null,
-      "storageGB": 1024,
+      "storageGB": 512,
       "llmCapability": "WORK_DEV_RAM32",
       "llmReason": "RAM 32GB 이상 확정 후보",
       "postedAt": "2026-12-08T08:18:48.093Z",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815-%ED%94%84%EB%A1%9C-%EB%9E%A832gb-ssd1tb-nt960xha-k71ar-qj2xboss8rpp/",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815-%ED%94%84%EB%A1%9C-%EB%9E%A832gb-ssd512gb-nt940xha-k71ar-qj2xboss8rpp/",
       "firstAlertedAt": "2026-12-08T08:23:05.525744Z",
-      "lastCandidateAt": "2026-12-08T08:23:05.525744Z"
+      "lastCandidateAt": "2026-12-08T08:57:19.083169Z"
+    },
+    "poeda5hug52g": {
+      "id": "poeda5hug52g",
+      "title": "LG 울트라기어 게이밍 노트북 GTX1050 실버",
+      "price": 300000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램16 ",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-08T08:54:51.709Z",
+      "url": "https://www.daangn.com/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BC%EA%B8%B0%EC%96%B4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-gtx1050-%EC%8B%A4%EB%B2%84-poeda5hug52g/",
+      "firstAlertedAt": "2026-12-08T08:57:19.083169Z",
+      "lastCandidateAt": "2026-12-08T08:57:19.083169Z"
     }
   }
 }
