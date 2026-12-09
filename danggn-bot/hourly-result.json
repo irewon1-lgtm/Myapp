@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:43:11.914Z",
+  "generatedAt": "2026-12-09T11:46:21.350Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -129,11 +129,11 @@
           "createdAt\":\"2026-12-09T11:29:43.666Z\",\"boostedAt\":\"2026-12-09T11:29:43.663Z\",\"region\":{\"name\":\"당동\"},\"category\":null,\"contentCoord",
           "createdAt\":\"2026-12-09T11:35:25.405Z\",\"boostedAt\":\"2026-12-09T11:35:25.402Z\",\"region\":{\"name\":\"재송제1동\"},\"category\":null,\"contentCo",
           "createdAt\":\"2026-12-09T10:45:17.931Z\",\"boostedAt\":\"2026-12-09T10:45:17.931Z\",\"region\":{\"name\":\"무거동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-09T11:33:51.477Z\",\"boostedAt\":\"2026-12-09T11:33:51.475Z\",\"region\":{\"name\":\"공단동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-09T10:33:12.185Z\",\"boostedAt\":\"2026-12-09T10:33:12.185Z\",\"region\":{\"name\":\"화정동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-11-15T06:48:47.305Z\",\"boostedAt\":\"2026-12-09T10:08:54.500Z\",\"region\":{\"name\":\"죽왕면\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-09-11T12:25:20.502Z\",\"boostedAt\":\"2026-12-09T11:26:52.616Z\",\"region\":{\"name\":\"율천동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":260,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"애플 맥북에어15 M5 미드나이트\",\"descripti",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"애플 맥북에어15 M5 미드나이트\",\"descripti",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -141,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1323,
-    "globalUniqueListings": 526,
-    "duplicateListingsRemoved": 797,
-    "detailQueueStart": 27,
-    "freshDetailTasks": 27,
+    "searchUniqueListings": 1338,
+    "globalUniqueListings": 521,
+    "duplicateListingsRemoved": 817,
+    "detailQueueStart": 1,
+    "freshDetailTasks": 1,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 27,
-    "detailSucceeded": 27,
+    "detailRequestsExecuted": 1,
+    "detailSucceeded": 1,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 526,
+    "postedAtResolvedFromSearch": 521,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 1,
-    "scanDurationMs": 111947,
+    "candidateCount": 0,
+    "scanDurationMs": 82058,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 290,
-        "durationMs": 12409
+        "uniqueListings": 293,
+        "durationMs": 12707
       },
       {
         "city": "의왕시",
@@ -186,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 412,
-        "durationMs": 25765
+        "uniqueListings": 408,
+        "durationMs": 26083
       },
       {
         "city": "안양시",
@@ -204,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 382,
-        "durationMs": 35183
+        "uniqueListings": 370,
+        "durationMs": 35473
       },
       {
         "city": "과천시",
@@ -216,53 +216,17 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 239,
-        "durationMs": 6453
+        "uniqueListings": 267,
+        "durationMs": 6708
       }
     ],
-    "finalCandidateCount": 1,
+    "finalCandidateCount": 0,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 111952
+    "durationMs": 82066
   },
-  "candidates": [
-    {
-      "id": "nfazpem7f1kx",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 2050000,
-      "priceDropPercent": null,
-      "city": "군포시",
-      "location": "당동",
-      "regionPath": "경기도 군포시 당동",
-      "title": "애플 맥북에어15 M5 미드나이트",
-      "modelHint": "애플 맥북에어15 M5 미드나이트",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": null,
-      "ambiguousMemoryGB": 16,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": null,
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "16GB",
-      "storageGB": null,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-09T11:29:43.666Z",
-      "boostedAt": "2026-12-09T11:29:43.663Z",
-      "status": "Ongoing",
-      "description": "애플 맥북에어 15 M5 CPU 10코어 GPU 10코어 16GB, 512GB, 미드나이트\n\n10월 말에 구매했는데 생각보다 사용하지않을거같아 판매합니다 처음에 잠깐 사용하고 쭉 보관만하고있어서 새상품이나 다름없습니다. \n구성품 빠짐없이 모두있고 박스에 넣어서 드립니다.",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B415-m5-%EB%AF%B8%EB%93%9C%EB%82%98%EC%9D%B4%ED%8A%B8-nfazpem7f1kx/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    }
-  ]
+  "candidates": []
 }
