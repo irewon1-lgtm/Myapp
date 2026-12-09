@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T17:02:53.597772Z",
+  "updatedAt": "2026-12-09T17:42:46.288840Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -22626,6 +22626,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/asus-vivobook-16x-rtx4050-w5y5ywosee9o/",
       "firstAlertedAt": "2026-12-09T15:43:01.237667Z",
       "lastCandidateAt": "2026-12-09T15:43:01.237667Z"
+    },
+    "g8cupu9gk2ef": {
+      "id": "g8cupu9gk2ef",
+      "title": "레노버 ThinkBook 16IPL G9 U5 3K AI",
+      "price": 1500000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "당동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-09T17:38:05.828Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-thinkbook-16ipl-g9-u5-3k-ai-g8cupu9gk2ef/",
+      "firstAlertedAt": "2026-12-09T17:42:46.288840Z",
+      "lastCandidateAt": "2026-12-09T17:42:46.288840Z"
     }
   }
 }
