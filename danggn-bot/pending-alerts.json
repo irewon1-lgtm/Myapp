@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T12:22:59.014336Z",
+  "updatedAt": "2026-12-09T13:03:06.839813Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -22501,6 +22501,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-15%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-11%EC%84%B8%EB%8C%80-matkdthxz5xr/",
       "firstAlertedAt": "2026-12-09T12:22:59.014336Z",
       "lastCandidateAt": "2026-12-09T12:22:59.014336Z"
+    },
+    "4fkdkqfdi5ft": {
+      "id": "4fkdkqfdi5ft",
+      "title": "레노버 씽크패드(ThinkPad) T480s 고급형 (i7 / 램 16G / SSD 512G)",
+      "price": 300000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "호계2동",
+      "cpuHint": "i7-8550U",
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램 16G",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-09T12:42:01.440Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-thinkpad-t480s-%EA%B3%A0%EA%B8%89%ED%98%95-i7-%EB%9E%A8-16g-ssd-512g-4fkdkqfdi5ft/",
+      "firstAlertedAt": "2026-12-09T13:03:06.839813Z",
+      "lastCandidateAt": "2026-12-09T13:03:06.839813Z"
+    },
+    "1ppdhvmbtttw": {
+      "id": "1ppdhvmbtttw",
+      "title": "레노버리전 Pro RTX5070Ti 32GB 1.5TB 게이밍노트북",
+      "price": 3000000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "관양동",
+      "cpuHint": "Intel Core Ultra 9 275HX",
+      "gpuHint": "RTX5070Ti",
+      "vramGB": 12,
+      "ramGB": null,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": "VRAM 12GB",
+      "ambiguousMemoryEvidence": "32GB",
+      "storageGB": 1536,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-09T13:01:36.748Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84%EB%A6%AC%EC%A0%84-pro-rtx5070ti-32gb-1-5tb-%EA%B2%8C%EC%9D%B4%EB%B0%8D%EB%85%B8%ED%8A%B8%EB%B6%81-1ppdhvmbtttw/",
+      "firstAlertedAt": "2026-12-09T13:03:06.839813Z",
+      "lastCandidateAt": "2026-12-09T13:03:06.839813Z"
     }
   }
 }
