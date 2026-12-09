@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T02:23:18.856Z",
+  "generatedAt": "2026-12-09T03:03:11.545Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,7 +16,9 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": []
+    "warnings": [
+      "의왕시: detail failed ifs5q7v7dbbt: Error: HTTP 404 Not Found"
+    ]
   },
   "rules": {
     "newnessField": "postedAt",
@@ -55,89 +57,81 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/hp-%ED%95%98%EC%9D%B4%ED%8D%BC%EC%97%91%EC%8A%A4-%EC%98%A4%EB%A9%98-16-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-5060-%EB%9D%BC%EC%9D%B4%EC%A0%A0-ai-24gb-512gb-jyatu7e7fm8h/",
-            "href": "/kr/buy-sell/hp-%ED%95%98%EC%9D%B4%ED%8D%BC%EC%97%91%EC%8A%A4-%EC%98%A4%EB%A9%98-16-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-5060-%EB%9D%BC%EC%9D%B4%EC%A0%A0-ai-24gb-512gb-jyatu7e7fm8h/",
-            "title": "HP 하이퍼엑스 오멘 16 게이밍 노트북 (RTX 5060 / 라이젠 AI / 24GB / 512GB)",
-            "content": ":\n2026년 10월 7일에 구매한 HP 2026 하이퍼엑스 오멘 16 (16-ap1075AX) 모델 판매합니다.\n데스크탑을 새로 맞추게 되어 내놓습니다.\n실사용 시간 200시간 미만으로 상태 매우 깨끗하며, 구매 당시 구성품 및 박스 모두 그대로 보관 중입니다.\n\n[주요 사양]\n * 모델명: HP 하이퍼엑스 오멘 16 (16-ap1075AX / Shadow Black)\n * CPU: AMD 라이젠 AI 400 시리즈 (NPU 50 TOPS)\n * GPU: RTX 5060\n * 램 / 저장장치: 24GB / 512GB\n * 디스플레이: 16인치 WQXGA(2560x1600) / 240Hz 주사율 / 500nits 밝기\n * 기타: 8K 폴링레이트 키보드, Wi-Fi 7 무선랜 지원\n * OS: Free DOS (윈도우 미설치 모델)\n\n[거래 안내]\n * 구매일자: 2026년 10월 7일 수령 (구매내역 인증 가능)\n * 구성품: 본체, 정품 충전기, 오리지널 박스 풀구성\n * 거래방식: 안양 직거래 우선 (직접 상태 확인 후 거래 원합니다)\n관심 있으신 분은 편하게 채팅 주세요!\n",
-            "price": "1580000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/552bfff8-e077-4671-b14e-d73e98a6ced3.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/asus-tuf-%EA%B2%8C%EC%9D%B4%EB%B0%8D-f15-rtx-3050-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-rv14ips9dh8x/",
+            "href": "/kr/buy-sell/asus-tuf-%EA%B2%8C%EC%9D%B4%EB%B0%8D-f15-rtx-3050-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-rv14ips9dh8x/",
+            "title": "ASUS TUF 게이밍 F15 RTX 3050 노트북 판매합니다",
+            "content": "ASUS TUF Gaming F15 게이밍 노트북 판매합니다.\n\n**[제품 사양]**\n- 모델명: ASUS TUF Gaming F15 FX507ZC4-HN073\n- CPU: Intel Core i5-12500H (12세대)\n- GPU: NVIDIA GeForce RTX 3050 (4GB)\n- RAM: 16GB\n- SSD: 512GB\n- 디스플레이: 15.6인치 FHD 144Hz\n- 운영체제: Windows 11 정품 인증 완료\n\n**[제품 상태]**\n- 전체적으로 상태 양호합니다.\n- 정품 ASUS 충전기 포함입니다.\n- 전원 버튼 수리 이력이 있지만, 현재 정상적으로 작동합니다.\n\n직거래 시 제품 상태와 작동 여부를 직접 확인하실 수 있습니다.\n\n- 희망 가격: 600000원 (가격 협의 가능)\n- 거래 장소: 성균관대역 1번 출구 앞\n\n관심 있으신 분은 편하게 채팅 주세요!\n\n감사합니다.",
+            "price": "600000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17967826626562e03a7cd1317f8091cbb4f6db4af9581709e075f1b6fa6c3f46e7d6cbb7e1a220.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-06T09:13:20.519Z",
-            "boostedAt": "2026-12-09T02:01:01.997Z",
+            "createdAt": "2026-12-09T02:23:32.516Z",
+            "boostedAt": "2026-12-09T02:23:32.514Z",
             "region": {
-              "name": "안양동"
+              "name": "율천동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.4033145,
-                "longitude": 126.9203354
+                "latitude": 37.3000252,
+                "longitude": 126.9717299
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%97%90%EC%9D%B4%EC%88%98%EC%8A%A4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-rtx-5060%ED%83%91%EC%9E%AC-or4hzb6y6614/",
-            "href": "/kr/buy-sell/%EC%97%90%EC%9D%B4%EC%88%98%EC%8A%A4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-rtx-5060%ED%83%91%EC%9E%AC-or4hzb6y6614/",
-            "title": "에이수스 게이밍 노트북 판매합니다(RTX 5060탑재)",
-            "content": "지난 3월에 구입 한 에이수스 게이밍 노트북 판매합니다. 데탑 대체 하려고 샀는데 거의 쓰지를 않았네요.(ssd만 데탑으로 이식해서 사용 했었습니다)\n\n모델명 : ASUS TUF F16(FX608JMR-QT040)\nCPU : 인텔 i7 14세대(i7-14650HX)\n메모리 : DDR5 16기가 1장(2장까지 장착가능)\nSSD : 웨스턴디지털 512기가(2장까지 장착가능)\n그래픽 : RTX 5060(VRAM 8기가)\n\n이미지 첨부했지만 지금 가장 저렴한 제품도 220만원 이상입니다. 이 제품은 썬더볼트3를 지원해서 C타입 충전기 지원합니다. 무거운 충전기는 집에다 두고 가볍게 가지고 다닐 수 있습니다.(65W이상이어야 하고 게임을 풀성능으로 돌리면 당연히 배터리가 떨어지지만 밖에서 충전할수 있는게 큰 장점입니다)\n\n윈도우11 프로 설치 및 각종 드라이버 다 설치되어 있어서 바로 사용하면 됩니다.\nGTA6도 충분히 돌아갈거라 봅니다. \n\n지금 노트북 가격 실시간으로 올라가는 중이라 더 올라갈수 있으니 비싼 가격은 아니라고 봅니다.\n\n제품박스 같이 드립니다.",
-            "price": "1800000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/3eeb9f25-8f40-40be-89b5-f76c032d6c08.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt370e5l-%EB%B8%94%EB%9E%99-i5-6%EC%84%B8%EB%8C%80-8gb-128gb-vq15x9bpcnm4/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt370e5l-%EB%B8%94%EB%9E%99-i5-6%EC%84%B8%EB%8C%80-8gb-128gb-vq15x9bpcnm4/",
+            "title": "삼성 노트북 NT370E5L 블랙 (i5-6세대/8GB/128GB)",
+            "content": "삼성 NT370E5L 모델 블랙 색상이에요. 인텔 코어 i5 6세대 프로세서와 8GB RAM, M.2 128GB SSD가 탑재되어 있어요. 깔끔한 디자인으로 문서 작업이나 영상 시청용으로 활용하기 좋아요.\n\n잘 동작하고 얼마 사용안해서 상태 좋습니다 배터리도 3시간이상 간다고 나옵니다\n윈도우11프로 정품이고 초기화하고 한글, 오피스 설치해놨습니다\n어댑터 같이 드립니다\n동일상태 동일 사양 4대 있어서 여러대 구매시 네고해드립니다",
+            "price": "200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/3d5c8009-4b2c-45f2-b076-1175f0e48d34.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-08T10:30:08.771Z",
-            "boostedAt": "2026-12-08T10:30:08.770Z",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-09T02:39:33.941Z",
+            "boostedAt": "2026-12-09T02:39:33.939Z",
             "region": {
-              "name": "정자3동"
+              "name": "내손2동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.2930973,
-                "longitude": 127.660841
-              },
-              {
-                "latitude": 37.2973506,
-                "longitude": 126.993764
+                "latitude": 37.3912204,
+                "longitude": 126.9792648
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/asus-tuf-gaming-a16-rtx5070-%EA%B3%A0%EC%84%B1%EB%8A%A5-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-yetv9n7a27a1/",
-            "href": "/kr/buy-sell/asus-tuf-gaming-a16-rtx5070-%EA%B3%A0%EC%84%B1%EB%8A%A5-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-yetv9n7a27a1/",
-            "title": "ASUS TUF Gaming A16 rtx5070 고성능 게이밍 노트북",
-            "content": "AMD Ryzen 9 8940HX와 RTX 5070이 탑재된 고성능 게이밍 노트북이에요. 16GB 메모리와 512GB SSD를 갖추고 있으며 전용 어댑터가 포함되어 있어요. 고사양 게임이나 작업도 원활하게 즐길 수 있는 모델이에요.\n\n제조년월 26년 2월\n배터리 싸이클 4회로 새상품급 이구요\n일주일정도 사용한거 같습니다\n사용감 조금 있어요 눈에 잘 안 보입니다\n\n직거래 원하고 지역은 경기도 시흥시 입니다\n협의 후 중간에서 뵙거나 배달 가능해요~",
-            "price": "2000000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/cde02959-dba8-45ed-8dfa-34e85f20d250.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/asus-%EB%B9%84%EB%B3%B4%EB%B6%81-s-14-m3407ga-%EC%8B%A4%EB%B2%84-%EB%8B%A8%EC%88%9C%EA%B0%9C%EB%B4%89-fr3ygwc3emzz/",
+            "href": "/kr/buy-sell/asus-%EB%B9%84%EB%B3%B4%EB%B6%81-s-14-m3407ga-%EC%8B%A4%EB%B2%84-%EB%8B%A8%EC%88%9C%EA%B0%9C%EB%B4%89-fr3ygwc3emzz/",
+            "title": "ASUS 비보북 S 14 M3407GA 실버 단순개봉",
+            "content": "AMD 라이젠 7 7445 프로세서와 16GB 램, 512GB 용량을 갖춘 노트북이에요. 선명한 OLED 디스플레이가 탑재되어 있어요. 제품 박스와 구성품이 모두 포함되어 있어요. 업무용이나 학습용으로 활용하기 좋아요.\n단순개봉 전원만 켜본 새상품급 입니다.",
+            "price": "1150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/ffe81d92-d572-43ed-9866-c3cb457bb014.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": false,
-            "createdAt": "2026-11-27T10:39:07.546Z",
-            "boostedAt": "2026-12-08T08:38:09.993Z",
+            "createdAt": "2026-11-27T15:05:24.526Z",
+            "boostedAt": "2026-12-09T02:50:01.854Z",
             "region": {
-              "name": "안양동"
+              "name": "평촌동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.3491867,
-                "longitude": 126.7080888
-              },
-              {
-                "latitude": 37.3929197,
-                "longitude": 126.9384883
+                "latitude": 37.3933901,
+                "longitude": 126.9775443
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-06T09:13:20.519Z\",\"boostedAt\":\"2026-12-09T02:01:01.997Z\",\"region\":{\"name\":\"안양동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-08T10:30:08.771Z\",\"boostedAt\":\"2026-12-08T10:30:08.770Z\",\"region\":{\"name\":\"정자3동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-11-27T10:39:07.546Z\",\"boostedAt\":\"2026-12-08T08:38:09.993Z\",\"region\":{\"name\":\"안양동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-04T03:42:21.746Z\",\"boostedAt\":\"2026-12-09T02:01:31.301Z\",\"region\":{\"name\":\"오창읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-11T04:36:25.215Z\",\"boostedAt\":\"2026-12-08T08:26:32.702Z\",\"region\":{\"name\":\"부민동2가\"},\"category\":null,\"contentCo"
+          "createdAt\":\"2026-12-09T02:23:32.516Z\",\"boostedAt\":\"2026-12-09T02:23:32.514Z\",\"region\":{\"name\":\"율천동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-09T02:39:33.941Z\",\"boostedAt\":\"2026-12-09T02:39:33.939Z\",\"region\":{\"name\":\"내손2동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-11-27T15:05:24.526Z\",\"boostedAt\":\"2026-12-09T02:50:01.854Z\",\"region\":{\"name\":\"평촌동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-06T11:36:27.921Z\",\"boostedAt\":\"2026-12-09T02:10:34.485Z\",\"region\":{\"name\":\"여의동2가\"},\"category\":null,\"contentCo",
+          "createdAt\":\"2026-12-04T11:57:31.532Z\",\"boostedAt\":\"2026-12-09T01:27:10.645Z\",\"region\":{\"name\":\"모라제3동\"},\"category\":null,\"contentCo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":277,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"HP 하이퍼엑스 오멘 16 게이밍 노트북 (RTX 50",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":258,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"ASUS TUF 게이밍 F15 RTX 3050 노트북 ",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -145,24 +139,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1296,
-    "globalUniqueListings": 510,
-    "duplicateListingsRemoved": 786,
-    "detailQueueStart": 23,
-    "freshDetailTasks": 23,
+    "searchUniqueListings": 1320,
+    "globalUniqueListings": 519,
+    "duplicateListingsRemoved": 801,
+    "detailQueueStart": 20,
+    "freshDetailTasks": 20,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 23,
-    "detailSucceeded": 23,
-    "detailFailed": 0,
-    "detail404": 0,
+    "detailRequestsExecuted": 20,
+    "detailSucceeded": 19,
+    "detailFailed": 1,
+    "detail404": 1,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 510,
+    "postedAtResolvedFromSearch": 519,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 1,
-    "scanDurationMs": 118110,
+    "candidateCount": 3,
+    "scanDurationMs": 103238,
     "cities": [
       {
         "city": "군포시",
@@ -174,8 +168,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 286,
-        "durationMs": 23304
+        "uniqueListings": 285,
+        "durationMs": 12454
       },
       {
         "city": "의왕시",
@@ -190,8 +184,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 399,
-        "durationMs": 25531
+        "uniqueListings": 401,
+        "durationMs": 25692
       },
       {
         "city": "안양시",
@@ -208,8 +202,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 376,
-        "durationMs": 35099
+        "uniqueListings": 371,
+        "durationMs": 35244
       },
       {
         "city": "과천시",
@@ -220,49 +214,119 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 235,
-        "durationMs": 6638
+        "uniqueListings": 263,
+        "durationMs": 6332
       }
     ],
-    "finalCandidateCount": 1,
+    "finalCandidateCount": 3,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 118116
+    "durationMs": 103243
   },
   "candidates": [
     {
-      "id": "jyatu7e7fm8h",
-      "changeType": "price_drop",
-      "previousPrice": 1600000,
-      "price": 1580000,
-      "priceDropPercent": 1.3,
-      "city": "안양시",
-      "location": "안양동",
-      "regionPath": "경기도 안양시 만안구 안양동",
-      "title": "HP 하이퍼엑스 오멘 16 게이밍 노트북 (RTX 5060 / 라이젠 AI / 24GB / 512GB)",
-      "modelHint": "HP 하이퍼엑스 오멘 16 게이밍 노트북 (RTX 5060 / 라이젠 AI / 24GB / 512GB)",
+      "id": "vq15x9bpcnm4",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 200000,
+      "priceDropPercent": null,
+      "city": "의왕시",
+      "location": "내손2동",
+      "regionPath": "경기도 의왕시 내손2동",
+      "title": "삼성 노트북 NT370E5L 블랙 (i5-6세대/8GB/128GB)",
+      "modelHint": "삼성 노트북 NT370E5L 블랙 (i5-6세대/8GB/128GB)",
       "cpuHint": null,
       "cpuBaselinePass": null,
-      "gpuHint": "RTX 5060",
+      "gpuHint": null,
       "vramGB": null,
       "ramGB": null,
-      "ambiguousMemoryGB": 24,
+      "ambiguousMemoryGB": 128,
       "hardwareReviewStatus": "CHECK_MEMORY_GPU",
       "ramEvidence": null,
       "vramEvidence": null,
-      "ambiguousMemoryEvidence": "24GB",
+      "ambiguousMemoryEvidence": "/128GB",
+      "storageGB": 128,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-09T02:39:33.941Z",
+      "boostedAt": "2026-12-09T02:39:33.939Z",
+      "status": "Ongoing",
+      "description": "삼성 NT370E5L 모델 블랙 색상이에요. 인텔 코어 i5 6세대 프로세서와 8GB RAM, M.2 128GB SSD가 탑재되어 있어요. 깔끔한 디자인으로 문서 작업이나 영상 시청용으로 활용하기 좋아요.\n\n잘 동작하고 얼마 사용안해서 상태 좋습니다 배터리도 3시간이상 간다고 나옵니다\n윈도우11프로 정품이고 초기화하고 한글, 오피스 설치해놨습니다\n어댑터 같이 드립니다\n동일상태 동일 사양 4대 있어서 여러대 구매시 네고해드립니다",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt370e5l-%EB%B8%94%EB%9E%99-i5-6%EC%84%B8%EB%8C%80-8gb-128gb-vq15x9bpcnm4/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "d44jiw2yj7k5",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 1200000,
+      "priceDropPercent": null,
+      "city": "안양시",
+      "location": "안양5동",
+      "regionPath": "경기도 안양시 만안구 안양5동",
+      "title": "애플 맥북 에어 13 M4 16GB",
+      "modelHint": "애플 맥북 에어 13 M4 16GB",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
       "storageGB": null,
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "specConfidence": "needs_review",
-      "postedAt": "2026-12-06T09:13:20.519Z",
-      "boostedAt": "2026-12-09T02:01:01.997Z",
+      "postedAt": "2026-12-09T02:22:59.650Z",
+      "boostedAt": "2026-12-09T02:22:59.647Z",
       "status": "Ongoing",
-      "description": ":\n2026년 10월 7일에 구매한 HP 2026 하이퍼엑스 오멘 16 (16-ap1075AX) 모델 판매합니다.\n데스크탑을 새로 맞추게 되어 내놓습니다.\n실사용 시간 200시간 미만으로 상태 매우 깨끗하며, 구매 당시 구성품 및 박스 모두 그대로 보관 중입니다.\n\n[주요 사양]\n * 모델명: HP 하이퍼엑스 오멘 16 (16-ap1075AX / Shadow Black)\n * CPU: AMD 라이젠 AI 400 시리즈 (NPU 50 TOPS)\n * GPU: RTX 5060\n * 램 / 저장장치: 24GB / 512GB\n * 디스플레이: 16인치 WQXGA(2560x1600) / 240Hz 주사율 / 500nits 밝기\n * 기타: 8K 폴링레이트 키보드, Wi-Fi 7 무선랜 지원\n * OS: Free DOS (윈도우 미설치 모델)\n\n[거래 안내]\n * 구매일자: 2026년 10월 7일 수령 (구매내역 인증 가능)\n * 구성품: 본체, 정품 충전기, 오리지널 박스 풀구성\n * 거래방식: 안양 직거래 우선 (직접 상태 확인 후 거래 원합니다)\n관심 있으신 분은 편하게 채팅 주세요!",
-      "url": "https://www.daangn.com/kr/buy-sell/hp-%ED%95%98%EC%9D%B4%ED%8D%BC%EC%97%91%EC%8A%A4-%EC%98%A4%EB%A9%98-16-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-5060-%EB%9D%BC%EC%9D%B4%EC%A0%A0-ai-24gb-512gb-jyatu7e7fm8h/",
+      "description": "애플 M4 칩이 탑재된 맥북 에어 13 모델이에요. 16GB 메모리와 512GB 저장 공간을 갖추고 있어요.\n가벼운 작업부터 전문적인 용도까지 활용하기 좋아요.\n쿠팡에서 2025년6월경에 구매했고\n외관에 스티커부착이랑 박스가 없는걸로 가격책정했습니다\n기존에 같이사용하던 충전기도 드릴게요\n\n거래장소는 다리를 다쳐서 안양5동 부근에서 직거래하면 좋겠습니다",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-13-m4-16gb-d44jiw2yj7k5/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "gp6c8hgqnvir",
+      "changeType": "price_drop",
+      "previousPrice": 1160000,
+      "price": 1080000,
+      "priceDropPercent": 6.9,
+      "city": "안양시",
+      "location": "안양7동",
+      "regionPath": "경기도 안양시 만안구 안양7동",
+      "title": "애플 맥북 프로 16 M1 Pro 스페이스 그레이",
+      "modelHint": "애플 맥북 프로 16 M1 Pro 스페이스 그레이",
+      "cpuHint": "M1 Pro",
+      "cpuBaselinePass": null,
+      "gpuHint": "M1 Pro",
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-07T12:41:02.247Z",
+      "boostedAt": "2026-12-08T12:41:41.165Z",
+      "status": "Ongoing",
+      "description": "애플 M1 Pro 칩이 탑재된 맥북 프로 16인치 모델이에요. 메모리는 16GB 512GB이며 스페이스 그레이 색상이에요. 전문적인 작업에도 적합한 사양을 갖추고 있어요.",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16-m1-pro-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-gp6c8hgqnvir/",
       "favoriteCount": 0,
       "chatCount": 0,
       "sellerName": null,
