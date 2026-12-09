@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:22:46.055Z",
+  "generatedAt": "2026-12-09T19:02:36.664Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,32 +55,6 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-4415u-%EB%B8%94%EB%A3%A8-msahsv7vksdt/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-4415u-%EB%B8%94%EB%A3%A8-msahsv7vksdt/",
-            "title": "삼성 노트북 i5-4415U 블루",
-            "content": "삼성 노트북 블루 색상이에요.\nIntel i5-4415U CPU와 8GB RAM, 1TB HDD를 탑재하고 있어요.\n전용 어댑터가 함께 구성되어 있어요.\n사무용이나 학습용으로 활용하기 좋아요.",
-            "price": "140000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/fba3af19-197a-4ee1-bc1a-f1259f7693b3.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-09T18:16:31.511Z",
-            "boostedAt": "2026-12-09T18:16:31.511Z",
-            "region": {
-              "name": "미사1동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.5660056,
-                "longitude": 127.1802486
-              },
-              {
-                "latitude": 37.4492968,
-                "longitude": 127.3332636
-              }
-            ]
-          },
-          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-1p88mnw5ysws/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-1p88mnw5ysws/",
             "title": "삼성 노트북",
@@ -123,17 +97,39 @@
                 "longitude": 128.4268448
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-5zy9jm3173w2/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-5zy9jm3173w2/",
+            "title": "삼성 노트북 블랙",
+            "content": "삼성 노트북과 전용 어댑터, 마우스 패드 구성이에요.\n노트북 본체와 충전기를 함께 드려요.\n깔끔한 블랙 색상으로 데일리용으로 사용하기 좋아요.약간 느린건 있지만 보는데 지장 없습니다 잘 자동 됩니다 유튜브도 잘 나옵니다 배달 택배 가능합니다 꼭 구매하실 분만 연락 주세요 하자 거의 없습니다 기스 살짝 있습니다 사용하는데 지장 없습니다 깨끗하게 사용했습니다 거의 깨끗합니다(직거래는 어려워서우채국택배로 보내드릴게요, 무료로요~ 환불 안 됩니다",
+            "price": "80000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/0ff45978-c5ec-411d-947b-93f5a9d016f0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-07T03:28:57.164Z",
+            "boostedAt": "2026-12-09T16:06:20.048Z",
+            "region": {
+              "name": "문수동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 34.749001,
+                "longitude": 127.6938338
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-09T18:16:31.511Z\",\"boostedAt\":\"2026-12-09T18:16:31.511Z\",\"region\":{\"name\":\"미사1동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-08-09T04:02:09.952Z\",\"boostedAt\":\"2026-12-09T17:36:09.233Z\",\"region\":{\"name\":\"애월읍\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-09T16:24:12.400Z\",\"boostedAt\":\"2026-12-09T16:24:12.399Z\",\"region\":{\"name\":\"진평동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-07T03:28:57.164Z\",\"boostedAt\":\"2026-12-09T16:06:20.048Z\",\"region\":{\"name\":\"문수동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-09T16:50:34.129Z\",\"boostedAt\":\"2026-12-09T16:50:34.128Z\",\"region\":{\"name\":\"구로동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-11-15T06:48:47.305Z\",\"boostedAt\":\"2026-12-09T10:08:54.500Z\",\"region\":{\"name\":\"죽왕면\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-09T12:18:45.221Z\",\"boostedAt\":\"2026-12-09T12:18:45.219Z\",\"region\":{\"name\":\"비산1동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":266,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 i5-4415U 블루\",\"descripti",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":264,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북\",\"description\":\"사용감 보통\\",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -141,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1305,
-    "globalUniqueListings": 499,
-    "duplicateListingsRemoved": 806,
-    "detailQueueStart": 2,
-    "freshDetailTasks": 2,
+    "searchUniqueListings": 1296,
+    "globalUniqueListings": 495,
+    "duplicateListingsRemoved": 801,
+    "detailQueueStart": 0,
+    "freshDetailTasks": 0,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 2,
-    "detailSucceeded": 2,
+    "detailRequestsExecuted": 0,
+    "detailSucceeded": 0,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 499,
+    "postedAtResolvedFromSearch": 495,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 81216,
+    "scanDurationMs": 80781,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 283,
-        "durationMs": 12642
+        "uniqueListings": 282,
+        "durationMs": 12731
       },
       {
         "city": "의왕시",
@@ -186,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 388,
-        "durationMs": 25686
+        "uniqueListings": 382,
+        "durationMs": 25872
       },
       {
         "city": "안양시",
@@ -204,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 368,
-        "durationMs": 34900
+        "uniqueListings": 366,
+        "durationMs": 35424
       },
       {
         "city": "과천시",
@@ -217,7 +213,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 266,
-        "durationMs": 5871
+        "durationMs": 6619
       }
     ],
     "finalCandidateCount": 0,
@@ -226,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 81221
+    "durationMs": 80785
   },
   "candidates": []
 }
