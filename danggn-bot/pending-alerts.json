@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T15:03:03.389919Z",
+  "updatedAt": "2026-12-09T15:43:01.237667Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -22601,6 +22601,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-13-m5-16gb-512gb-%EB%AF%B8%EA%B0%9C%EB%B4%89-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-j2jzrhd3fijb/",
       "firstAlertedAt": "2026-12-09T13:43:09.421504Z",
       "lastCandidateAt": "2026-12-09T13:43:09.421504Z"
+    },
+    "w5y5ywosee9o": {
+      "id": "w5y5ywosee9o",
+      "title": "ASUS Vivobook 16X rtx4050",
+      "price": 900000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "석수동",
+      "cpuHint": null,
+      "gpuHint": "rtx4050",
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16gb",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-09T15:32:23.829Z",
+      "url": "https://www.daangn.com/kr/buy-sell/asus-vivobook-16x-rtx4050-w5y5ywosee9o/",
+      "firstAlertedAt": "2026-12-09T15:43:01.237667Z",
+      "lastCandidateAt": "2026-12-09T15:43:01.237667Z"
     }
   }
 }
