@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T05:43:01.631885Z",
+  "updatedAt": "2026-12-09T06:22:56.456441Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -22301,6 +22301,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-thinkpad-e16-gen-3-%EC%9A%B8%ED%8A%B8%EB%9D%BC5-225u-16g-512g-win11-pro-u6yv6gct2khv/",
       "firstAlertedAt": "2026-12-09T05:02:57.969480Z",
       "lastCandidateAt": "2026-12-09T05:02:57.969480Z"
+    },
+    "4bmibz264oc7": {
+      "id": "4bmibz264oc7",
+      "title": "맥북에어 M2 13인치 16메모리256GB  배터리95%",
+      "price": 850000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "재궁동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-09T06:15:47.183Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m2-13%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC256gb-%EB%B0%B0%ED%84%B0%EB%A6%AC95-4bmibz264oc7/",
+      "firstAlertedAt": "2026-12-09T06:22:56.456441Z",
+      "lastCandidateAt": "2026-12-09T06:22:56.456441Z"
+    },
+    "g9twi1pif8bv": {
+      "id": "g9twi1pif8bv",
+      "title": "맥북프로 16인치 M3 Max 36GB 1TB 스페이스블랙 풀박스 (애플케어 O)",
+      "price": 2700000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "관양동",
+      "cpuHint": "M3 Max",
+      "gpuHint": "M3 Max",
+      "vramGB": null,
+      "ramGB": 36,
+      "ambiguousMemoryGB": 36,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "램 : 36GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "36GB",
+      "storageGB": 1024,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-09T05:59:36.008Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-m3-max-36gb-1tb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%B8%94%EB%9E%99-%ED%92%80%EB%B0%95%EC%8A%A4-%EC%95%A0%ED%94%8C%EC%BC%80%EC%96%B4-o-g9twi1pif8bv/",
+      "firstAlertedAt": "2026-12-09T06:22:56.456441Z",
+      "lastCandidateAt": "2026-12-09T06:22:56.456441Z"
     }
   }
 }
