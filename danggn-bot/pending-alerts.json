@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T08:23:06.728507Z",
+  "updatedAt": "2026-12-10T09:03:27.127397Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20805,9 +20805,9 @@
     "2zw6kx4c5ghf": {
       "id": "2zw6kx4c5ghf",
       "title": "LG 그램 17인치 17ZD95P-GX7BK 블랙",
-      "price": 670000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 600000,
+      "previousPrice": 670000,
+      "changeType": "price_drop",
       "city": "과천시",
       "location": "중앙동",
       "cpuHint": null,
@@ -20825,7 +20825,7 @@
       "postedAt": "2026-12-06T09:56:25.965Z",
       "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-17%EC%9D%B8%EC%B9%98-17zd95p-gx7bk-%EB%B8%94%EB%9E%99-2zw6kx4c5ghf/",
       "firstAlertedAt": "2026-12-06T10:32:48.004045Z",
-      "lastCandidateAt": "2026-12-06T10:32:48.004045Z"
+      "lastCandidateAt": "2026-12-10T09:03:27.127397Z"
     },
     "c7qotpt9n4hh": {
       "id": "c7qotpt9n4hh",
@@ -22826,6 +22826,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/hp-%EB%B9%85%ED%84%B0%EC%8A%A4-15-6-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-4060-cq3ugx334dkj/",
       "firstAlertedAt": "2026-12-10T07:43:11.302401Z",
       "lastCandidateAt": "2026-12-10T07:43:11.302401Z"
+    },
+    "vwec47sujsf4": {
+      "id": "vwec47sujsf4",
+      "title": "LG전자 그램 프로16  / rtx5050 / 1테라하드 / 램32",
+      "price": 3400000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "과천시",
+      "location": "갈현동",
+      "cpuHint": null,
+      "gpuHint": "rtx5050",
+      "vramGB": null,
+      "ramGB": 32,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "램32 ",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-10T08:51:06.628Z",
+      "url": "https://www.daangn.com/kr/buy-sell/lg%EC%A0%84%EC%9E%90-%EA%B7%B8%EB%9E%A8-%ED%94%84%EB%A1%9C16-rtx5050-1%ED%85%8C%EB%9D%BC%ED%95%98%EB%93%9C-%EB%9E%A832-vwec47sujsf4/",
+      "firstAlertedAt": "2026-12-10T09:03:27.127397Z",
+      "lastCandidateAt": "2026-12-10T09:03:27.127397Z"
+    },
+    "r2e8ornezjjv": {
+      "id": "r2e8ornezjjv",
+      "title": "lg그램 16인치",
+      "price": 700000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "평안동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램 16",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-10T08:38:55.925Z",
+      "url": "https://www.daangn.com/kr/buy-sell/lg%EA%B7%B8%EB%9E%A8-16%EC%9D%B8%EC%B9%98-r2e8ornezjjv/",
+      "firstAlertedAt": "2026-12-10T09:03:27.127397Z",
+      "lastCandidateAt": "2026-12-10T09:03:27.127397Z"
     }
   }
 }
