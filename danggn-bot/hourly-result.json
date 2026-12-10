@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T20:02:45.717Z",
+  "generatedAt": "2026-12-10T20:42:48.133Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,7 +16,9 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": []
+    "warnings": [
+      "의왕시: detail failed cxiosgac9e5h: Error: HTTP 404 Not Found"
+    ]
   },
   "rules": {
     "newnessField": "postedAt",
@@ -55,24 +57,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-oykz8fp51p5e/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-oykz8fp51p5e/",
-            "title": "삼성 노트북",
-            "content": "750XBE/730XBE \n제가 전자기기는 잘 몰라서 일단 싸게 올려요!가볍게 쓰실분들 가져가세요!\n\n오해하시는 분들이 많아서 적어요!두 대 아니고 한 대 입니다!\n구매하실분들만 연락주세요 ㅜ 다 너무 찔러보고 안 사서 너무 힘드네요..",
-            "price": "120000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1796930139803b3e89daef3f9625d678ea3010c273313578b099cb057e0281a70d2b7e03e41160.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-i5-p9st6wyc9w15/",
+            "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-i5-p9st6wyc9w15/",
+            "title": "LG 그램 노트북 화이트 i5",
+            "content": "LG 13인치 슬림형 초경량 노트북 판매합니다 💻\n\n깔끔하고 세련된 디자인의 LG 노트북입니다.\n\n가볍고 슬림한 13인치 사이즈로 휴대하기 편리하며, 학생이나 사무용으로 사용하기 좋습니다.\n\n📌 제품 사양\n\n- 브랜드: LG\n- 화면: 13인치\n- 디자인: 슬림형 & 초경량\n- CPU: Intel Core i5-4200U\n- RAM: 4GB\n- OS: Windows 10 Pro 64-bit\n- 저장장치: 별도 문의\n\n👍 추천 용도\n\n- 인터넷 검색 및 웹서핑\n- 문서 작성 및 과제\n- 온라인 강의\n- 간단한 사무 작업\n\n가볍고 휴대하기 좋은 실속형 노트북입니다.\n\n합리적인 가격에 판매합니다.\n관심 있으신 분은 편하게 연락 주세요!\n\n※ 구매 전 제품 상태를 직접 확인해 주세요.",
+            "price": "195000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/3249cbe0-72fb-4beb-beb7-98e0e1e86a81.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-10T19:16:34.596Z",
-            "boostedAt": "2026-12-10T19:16:34.595Z",
+            "createdAt": "2026-12-10T20:31:16.136Z",
+            "boostedAt": "2026-12-10T20:31:16.136Z",
             "region": {
-              "name": "작전1동"
+              "name": "아라동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.5262848,
-                "longitude": 126.730158
+                "latitude": 33.4522176,
+                "longitude": 126.560493
+              },
+              {
+                "latitude": 33.4522176,
+                "longitude": 126.560493
               }
             ]
           },
@@ -103,37 +109,41 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-%ED%8E%9C%ED%8B%B0%EC%97%84-4gb-ram-obygd2dczh2y/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-%ED%8E%9C%ED%8B%B0%EC%97%84-4gb-ram-obygd2dczh2y/",
-            "title": "삼성 노트북 실버 펜티엄 4GB RAM",
-            "content": "삼성 노트북 실버 색상이에요. 인텔 펜티엄 CPU와 4GB RAM 사양을 갖추고 있어요. 윈도우 10 홈 버전이 설치되어 있어요. 가벼운 웹 서핑이나 문서 작업용으로 적합해요.\n마우스 필요하시면 드려요",
-            "price": "50000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1796931824038abac78540da19f7d26d50e9914611fb7ee7cf656ed52ef492ff1ff356589edea0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-core-i5-%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-5jts6zbc7hjn/",
+            "href": "/kr/buy-sell/lg-core-i5-%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-5jts6zbc7hjn/",
+            "title": "LG Core-i5 울트라북 화이트 노트북",
+            "content": "깔끔한 화이트 컬러의 LG 노트북이에요. 가벼운 무게로 휴대하기 편리한 모델이에요. 기본적인 문서 작업이나 영상 시청용으로 활용하기 좋아요. 가볍게 사용하실 분들에게 추천해요.",
+            "price": "175000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/a3621823-f087-487c-9e85-b4a6bcf972c8.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-10T19:44:12.470Z",
-            "boostedAt": "2026-12-10T19:44:12.468Z",
+            "createdAt": "2026-12-10T20:40:30.995Z",
+            "boostedAt": "2026-12-10T20:40:30.994Z",
             "region": {
-              "name": "대치동"
+              "name": "아라동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.4940683,
-                "longitude": 127.0658322
+                "latitude": 33.4522176,
+                "longitude": 126.560493
+              },
+              {
+                "latitude": 33.4522176,
+                "longitude": 126.560493
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-10T19:16:34.596Z\",\"boostedAt\":\"2026-12-10T19:16:34.595Z\",\"region\":{\"name\":\"작전1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-10T20:31:16.136Z\",\"boostedAt\":\"2026-12-10T20:31:16.136Z\",\"region\":{\"name\":\"아라동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-10T18:27:28.685Z\",\"boostedAt\":\"2026-12-10T18:27:28.685Z\",\"region\":{\"name\":\"삼동\"},\"category\":null,\"contentCoord",
-          "createdAt\":\"2026-12-10T19:44:12.470Z\",\"boostedAt\":\"2026-12-10T19:44:12.468Z\",\"region\":{\"name\":\"대치동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-08T10:30:08.771Z\",\"boostedAt\":\"2026-12-10T18:22:11.193Z\",\"region\":{\"name\":\"정자3동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-08T12:36:54.573Z\",\"boostedAt\":\"2026-12-10T19:30:27.536Z\",\"region\":{\"name\":\"광교1동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-10T20:40:30.995Z\",\"boostedAt\":\"2026-12-10T20:40:30.994Z\",\"region\":{\"name\":\"아라동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-10T19:16:34.596Z\",\"boostedAt\":\"2026-12-10T19:16:34.595Z\",\"region\":{\"name\":\"작전1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-01T13:46:52.312Z\",\"boostedAt\":\"2026-12-10T20:18:14.449Z\",\"region\":{\"name\":\"검단동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":278,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북\",\"description\":\"750XBE/",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":277,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 그램 노트북 화이트 i5\",\"description",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -141,24 +151,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1317,
-    "globalUniqueListings": 499,
-    "duplicateListingsRemoved": 818,
-    "detailQueueStart": 4,
-    "freshDetailTasks": 4,
+    "searchUniqueListings": 1325,
+    "globalUniqueListings": 501,
+    "duplicateListingsRemoved": 824,
+    "detailQueueStart": 6,
+    "freshDetailTasks": 6,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 4,
-    "detailSucceeded": 4,
-    "detailFailed": 0,
-    "detail404": 0,
+    "detailRequestsExecuted": 6,
+    "detailSucceeded": 5,
+    "detailFailed": 1,
+    "detail404": 1,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 499,
+    "postedAtResolvedFromSearch": 501,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 84931,
+    "candidateCount": 1,
+    "scanDurationMs": 87299,
     "cities": [
       {
         "city": "군포시",
@@ -171,7 +181,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 287,
-        "durationMs": 12554
+        "durationMs": 12762
       },
       {
         "city": "의왕시",
@@ -186,8 +196,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 391,
-        "durationMs": 25856
+        "uniqueListings": 395,
+        "durationMs": 25480
       },
       {
         "city": "안양시",
@@ -204,8 +214,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 373,
-        "durationMs": 35301
+        "uniqueListings": 377,
+        "durationMs": 35419
       },
       {
         "city": "과천시",
@@ -217,16 +227,52 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 266,
-        "durationMs": 6967
+        "durationMs": 6768
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 1,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 84939
+    "durationMs": 87307
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "gadbga5pgpt1",
+      "changeType": "price_drop",
+      "previousPrice": 1800000,
+      "price": 1700000,
+      "priceDropPercent": 5.6,
+      "city": "안양시",
+      "location": "갈산동",
+      "regionPath": "경기도 안양시 동안구 갈산동",
+      "title": "삼성 갤럭시북5프로 360 512gb",
+      "modelHint": "삼성 갤럭시북5프로 360 512gb",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "ram 16gb",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-07T22:07:49.882Z",
+      "boostedAt": "2026-12-10T20:34:34.802Z",
+      "status": "Ongoing",
+      "description": "갤럭시북5프로 360 ram 16gb ssd 512gb입니다.\n제조년월은 25년1월이고 구입은 10월쯤 했던거 같습니다. \n취업하고 회사노트북을 쓰게되어서 판매합니다\n취준하면서 도서관에가서 사용하였고 집에서는 데스크탑있어서 사용안했습니다\n상태 최상입니다. 외관상 기스나 이런거 하나없고 배터리도 항상 80퍼 이상 충전안되게 해서 사진처럼 배터리상태도 아주 좋습니다.\n평일에는 퇴근하고 약 7시쯤 샘마을 대안중이나 쌍용아파트 앞에서만 거래 가능합니다\n새벽일찍 출근해야해야하고 자차가 없어서 멀리 못나가는점 양해 부탁드립니다",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815%ED%94%84%EB%A1%9C-360-512gb-gadbga5pgpt1/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
