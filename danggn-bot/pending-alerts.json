@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T16:42:47.183078Z",
+  "updatedAt": "2026-12-10T17:22:53.538300Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23026,6 +23026,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%97%90%EC%9D%B4%EC%84%9C-nitro-v16-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%AF%B8%EA%B0%9C%EB%B4%89-7mpeyxfp641a/",
       "firstAlertedAt": "2026-12-10T15:42:56.698752Z",
       "lastCandidateAt": "2026-12-10T15:42:56.698752Z"
+    },
+    "drewiseb7zjm": {
+      "id": "drewiseb7zjm",
+      "title": "애플 맥북 프로 16 M5 Pro 스페이스 블랙 48GB 1TB",
+      "price": 4800000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "평촌동",
+      "cpuHint": "M5 Pro",
+      "gpuHint": "M5 Pro",
+      "vramGB": null,
+      "ramGB": 48,
+      "ambiguousMemoryGB": 48,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "RAM 48GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "48GB",
+      "storageGB": 1024,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-10T16:49:11.853Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16-m5-pro-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-48gb-1tb-drewiseb7zjm/",
+      "firstAlertedAt": "2026-12-10T17:22:53.538300Z",
+      "lastCandidateAt": "2026-12-10T17:22:53.538300Z"
+    },
+    "v3kzhus1kh8a": {
+      "id": "v3kzhus1kh8a",
+      "title": "(미개봉)애플 맥북 프로 14 M5 Pro 15C,48gb,1tb",
+      "price": 4200000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "평촌동",
+      "cpuHint": "M5 Pro",
+      "gpuHint": "M5 Pro",
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 48,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": ",48gb",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-10T16:57:28.725Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-14-m5-pro-15c-48gb-1tb-v3kzhus1kh8a/",
+      "firstAlertedAt": "2026-12-10T17:22:53.538300Z",
+      "lastCandidateAt": "2026-12-10T17:22:53.538300Z"
     }
   }
 }
