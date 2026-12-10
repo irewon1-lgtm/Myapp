@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:02:49.128Z",
+  "generatedAt": "2026-12-10T18:42:42.085Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,58 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/2020-macbook-air-jnmfpry55p64/",
+            "href": "/kr/buy-sell/2020-macbook-air-jnmfpry55p64/",
+            "title": "2020 macbook air",
+            "content": "21년 구매 후 업무용 사용 했어요.\n\n배터리 교체이력 있습니다. \n\n내외관 기스 없어요.\n\n사연을 보내주시면 꼭 필요한 한분에게 나눔 하고자 합니다.\n\n감사 합니다.",
+            "price": "0",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1796927019265cc2c7c6eca45086360034613a8945cbae5e773070473fbfbde52e32e64f84e190.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-10T18:27:28.685Z",
+            "boostedAt": "2026-12-10T18:27:28.685Z",
+            "region": {
+              "name": "삼동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.3215826,
+                "longitude": 126.9450911
+              },
+              {
+                "latitude": 37.3215826,
+                "longitude": 126.9450911
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%97%90%EC%9D%B4%EC%88%98%EC%8A%A4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-rtx-5060%ED%83%91%EC%9E%AC-or4hzb6y6614/",
+            "href": "/kr/buy-sell/%EC%97%90%EC%9D%B4%EC%88%98%EC%8A%A4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-rtx-5060%ED%83%91%EC%9E%AC-or4hzb6y6614/",
+            "title": "에이수스 게이밍 노트북 판매합니다(RTX 5060탑재)",
+            "content": "지난 3월에 구입 한 에이수스 게이밍 노트북 판매합니다. 데탑 대체 하려고 샀는데 거의 쓰지를 않았네요.(ssd만 데탑으로 이식해서 사용 했었습니다)\n\n모델명 : ASUS TUF F16(FX608JMR-QT040)\nCPU : 인텔 i7 14세대(i7-14650HX)\n메모리 : DDR5 16기가 1장(2장까지 장착가능)\nSSD : 웨스턴디지털 512기가(2장까지 장착가능)\n그래픽 : RTX 5060(VRAM 8기가)\n\n이미지 첨부했지만 지금 가장 저렴한 제품도 220만원 이상입니다. 이 제품은 썬더볼트3를 지원해서 C타입 충전기 지원합니다. 무거운 충전기는 집에다 두고 가볍게 가지고 다닐 수 있습니다.(65W이상이어야 하고 게임을 풀성능으로 돌리면 당연히 배터리가 떨어지지만 밖에서 충전할수 있는게 큰 장점입니다)\n\n윈도우11 프로 설치 및 각종 드라이버 다 설치되어 있어서 바로 사용하면 됩니다.\nGTA6도 충분히 돌아갈거라 봅니다. \n\n지금 노트북 가격 실시간으로 올라가는 중이라 더 올라갈수 있으니 비싼 가격은 아니라고 봅니다.\n\n제품박스 같이 드립니다.",
+            "price": "1600000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/3eeb9f25-8f40-40be-89b5-f76c032d6c08.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-08T10:30:08.771Z",
+            "boostedAt": "2026-12-10T18:22:11.193Z",
+            "region": {
+              "name": "정자3동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.2930973,
+                "longitude": 127.660841
+              },
+              {
+                "latitude": 37.2973506,
+                "longitude": 126.993764
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B8%89%EC%B2%98-eweevgqi1f17/",
             "href": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B8%89%EC%B2%98-eweevgqi1f17/",
             "title": "노트북 급처",
@@ -75,61 +127,17 @@
                 "longitude": 126.6720173
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EA%B0%80%EC%84%B1%EB%B9%84-%ED%92%80%EC%84%B8%ED%8A%B8-%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8%EC%84%B8%EB%8C%80-ssd-1tb-%EB%8C%80%EC%9A%A9%EB%9F%89-1aumvenjexbc/",
-            "href": "/kr/buy-sell/%EA%B0%80%EC%84%B1%EB%B9%84-%ED%92%80%EC%84%B8%ED%8A%B8-%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8%EC%84%B8%EB%8C%80-ssd-1tb-%EB%8C%80%EC%9A%A9%EB%9F%89-1aumvenjexbc/",
-            "title": "가성비 풀세트 삼성 노트북 i5 8세대 SSD+1TB 대용량",
-            "content": "사무용·인강용으로 쓰기 좋은 삼성 15.6인치 노트북입니다.\n윈도우 11과 오피스가 설치되어 있어 받자마자 바로 쓸 수 있습니다.\n\n🔧 주요 사양\n\n• CPU : Intel Core i5-8250U (8세대, 4코어 8스레드)\n• RAM : 8GB DDR4 / 2400MHz\n• 그래픽 : Intel UHD Graphics 620\n• 저장장치 : 128GB SSD(C드라이브, 빠른 부팅) + 1TB HDD(D드라이브, 자료 저장용)\n• 운영체제 : Windows 11 Home (25H2)\n• 오피스 : Word / Excel / PowerPoint / Access 설치\n• 15.6인치 화면 / 숫자키패드 포함 풀배열 키보드\n• HDMI / USB / 유선랜 / 이어폰 단자\n• 구성품 : 충전기(어댑터) + 노트북 가방 포함\n• 🔋 배터리 51%에서 약 1시간 49분 남은 것으로 표시\n※ 실제 사용시간은 사용 환경에 따라 달라질 수 있습니다.\n\n🎮 게임 성능\n\n내장그래픽이라 고사양 게임보다는 가벼운 게임 위주입니다.\n\n• 🟢 리그 오브 레전드 → 낮음~중간 옵션 플레이 가능\n• 🟢 메이플스토리 → 원활한 편\n• 🟢 던전앤파이터 → 플레이 가능\n• 🟢 로블록스 → 가벼운 게임 위주 가능\n• 🟢 마인크래프트 → 낮은 옵션 플레이 가능\n• 🟡 발로란트 → 최저 옵션 위주 플레이 가능\n• 🟡 FC온라인 → 낮은 옵션 위주\n• 🔴 배틀그라운드 → 비추천\n• 🔴 오버워치 2 / 최신 고사양 게임 → 비추천\n\n게임보다는 인터넷, 유튜브, 문서작업, 인강, 사무용으로 추천드립니다. 사용하면서 생긴 생활 기스가 있으면 ○번째 사진에 표시해 두었습니다.\n\n📊 그래픽 성능은 어느 정도?\n\nUHD 620은 GT 710급 보급형 외장그래픽과 비슷한 수준입니다.\n대신 저장공간이 SSD와 1TB HDD를 합쳐 1TB가 넘어서 사진·영상·과제 자료를 넉넉하게 담을 수 있습니다. 8세대 CPU라 윈도우 11도 공식 지원합니다.\n\n💼 이런 분께 추천\n\n✔ 재택근무 / 사무용\n✔ 인터넷 / 유튜브\n✔ 한글 / Excel / Word / PowerPoint\n✔ 인강 / 온라인 수업\n✔ 가벼운 게임\n✔ 대학교 과제용\n✔ 저장공간 넉넉한 노트북 찾으시는 분\n\n🎁 1TB 넘는 저장공간에 오피스, 충전기, 가방까지 모두 포함된 풀세트라 받자마자 바로 쓸 수 있습니다.",
-            "price": "200000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/179692334535784282075a9cf75307a2e618b54be437ca8c7a9d3b3e39cbcab5068527b221ce40.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-10T17:22:51.099Z",
-            "boostedAt": "2026-12-10T17:22:51.098Z",
-            "region": {
-              "name": "역곡1동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4853548,
-                "longitude": 126.7777853
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt-rv511-a55-e7udvqvm1ga1/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt-rv511-a55-e7udvqvm1ga1/",
-            "title": "삼성 노트북 NT-RV511-A55",
-            "content": "메모리 4G\nSSD 128G\n깨지거나 금 간곳 없이 아주 깨끗합니다.\nWin10 한글 MS 오피스 기본 프로그램이 다 설치되어 있어서 바로 그대로 쓰시면 됩니다.\n본체 어답터",
-            "price": "80000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17969235561227a565081b5f896581c6b601f155faf738ec7091500de00745a210aee48f9dbc80.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-10T17:26:39.508Z",
-            "boostedAt": "2026-12-10T17:26:39.506Z",
-            "region": {
-              "name": "화명동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.2244675,
-                "longitude": 129.0075811
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-10T18:27:28.685Z\",\"boostedAt\":\"2026-12-10T18:27:28.685Z\",\"region\":{\"name\":\"삼동\"},\"category\":null,\"contentCoord",
+          "createdAt\":\"2026-12-08T10:30:08.771Z\",\"boostedAt\":\"2026-12-10T18:22:11.193Z\",\"region\":{\"name\":\"정자3동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-07T20:32:45.035Z\",\"boostedAt\":\"2026-12-10T17:34:29.905Z\",\"region\":{\"name\":\"청학동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-10T17:22:51.099Z\",\"boostedAt\":\"2026-12-10T17:22:51.098Z\",\"region\":{\"name\":\"역곡1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-10T17:26:39.508Z\",\"boostedAt\":\"2026-12-10T17:26:39.506Z\",\"region\":{\"name\":\"화명동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-10T15:45:04.605Z\",\"boostedAt\":\"2026-12-10T15:45:04.600Z\",\"region\":{\"name\":\"양촌읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-19T04:47:10.128Z\",\"boostedAt\":\"2026-12-10T17:43:20.993Z\",\"region\":{\"name\":\"평산동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-09-30T15:16:51.074Z\",\"boostedAt\":\"2026-12-10T18:21:32.710Z\",\"region\":{\"name\":\"빛가람동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-10T14:00:07.866Z\",\"boostedAt\":\"2026-12-10T14:00:07.864Z\",\"region\":{\"name\":\"원평동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":274,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"노트북 급처\",\"description\":\"사용한지 한달",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":273,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"2020 macbook air\",\"description",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +145,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1322,
-    "globalUniqueListings": 500,
-    "duplicateListingsRemoved": 822,
-    "detailQueueStart": 6,
-    "freshDetailTasks": 6,
+    "searchUniqueListings": 1329,
+    "globalUniqueListings": 502,
+    "duplicateListingsRemoved": 827,
+    "detailQueueStart": 3,
+    "freshDetailTasks": 3,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 6,
-    "detailSucceeded": 6,
+    "detailRequestsExecuted": 3,
+    "detailSucceeded": 3,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 500,
+    "postedAtResolvedFromSearch": 502,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 87257,
+    "scanDurationMs": 84081,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +174,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 291,
-        "durationMs": 12616
+        "uniqueListings": 290,
+        "durationMs": 12742
       },
       {
         "city": "의왕시",
@@ -182,8 +190,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 392,
-        "durationMs": 25829
+        "uniqueListings": 396,
+        "durationMs": 25992
       },
       {
         "city": "안양시",
@@ -200,8 +208,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 374,
-        "durationMs": 35231
+        "uniqueListings": 378,
+        "durationMs": 35539
       },
       {
         "city": "과천시",
@@ -213,7 +221,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 265,
-        "durationMs": 6627
+        "durationMs": 6451
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +230,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 87265
+    "durationMs": 84086
   },
   "candidates": []
 }
