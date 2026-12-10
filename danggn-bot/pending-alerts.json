@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T05:43:05.198248Z",
+  "updatedAt": "2026-12-10T06:23:02.996597Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20780,8 +20780,8 @@
     "jyatu7e7fm8h": {
       "id": "jyatu7e7fm8h",
       "title": "HP 하이퍼엑스 오멘 16 게이밍 노트북 (RTX 5060 / 라이젠 AI / 24GB / 512GB)",
-      "price": 1580000,
-      "previousPrice": 1600000,
+      "price": 1500000,
+      "previousPrice": 1580000,
       "changeType": "price_drop",
       "city": "안양시",
       "location": "안양동",
@@ -20800,7 +20800,7 @@
       "postedAt": "2026-12-06T09:13:20.519Z",
       "url": "https://www.daangn.com/kr/buy-sell/hp-%ED%95%98%EC%9D%B4%ED%8D%BC%EC%97%91%EC%8A%A4-%EC%98%A4%EB%A9%98-16-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-5060-%EB%9D%BC%EC%9D%B4%EC%A0%A0-ai-24gb-512gb-jyatu7e7fm8h/",
       "firstAlertedAt": "2026-12-06T09:52:39.353433Z",
-      "lastCandidateAt": "2026-12-09T02:23:18.915689Z"
+      "lastCandidateAt": "2026-12-10T06:23:02.996597Z"
     },
     "2zw6kx4c5ghf": {
       "id": "2zw6kx4c5ghf",
@@ -22776,6 +22776,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16-m1-512gb-nvndwf4rp1mm/",
       "firstAlertedAt": "2026-12-10T05:03:10.987293Z",
       "lastCandidateAt": "2026-12-10T05:03:10.987293Z"
+    },
+    "2jy16pzpodjk": {
+      "id": "2jy16pzpodjk",
+      "title": "맥북에어 M2 13인치 16메모리256GB 풀박스",
+      "price": 840000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "재궁동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-10T06:03:10.933Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m2-13%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC256gb-%ED%92%80%EB%B0%95%EC%8A%A4-2jy16pzpodjk/",
+      "firstAlertedAt": "2026-12-10T06:23:02.996597Z",
+      "lastCandidateAt": "2026-12-10T06:23:02.996597Z"
     }
   }
 }
