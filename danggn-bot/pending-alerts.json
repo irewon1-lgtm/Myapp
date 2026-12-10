@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T11:43:11.244877Z",
+  "updatedAt": "2026-12-10T12:23:06.169025Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -21255,8 +21255,8 @@
     "ugmzyvrmp5wc": {
       "id": "ugmzyvrmp5wc",
       "title": "노트북 에이서 프레데터 헬리오스 네오 16 블랙 S급",
-      "price": 2350000,
-      "previousPrice": 2400000,
+      "price": 2320000,
+      "previousPrice": 2350000,
       "changeType": "price_drop",
       "city": "의왕시",
       "location": "삼동",
@@ -21275,7 +21275,7 @@
       "postedAt": "2026-12-07T07:07:54.744Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%97%90%EC%9D%B4%EC%84%9C-%ED%94%84%EB%A0%88%EB%8D%B0%ED%84%B0-%ED%97%AC%EB%A6%AC%EC%98%A4%EC%8A%A4-%EB%84%A4%EC%98%A4-16-%EB%B8%94%EB%9E%99-s%EA%B8%89-ugmzyvrmp5wc/",
       "firstAlertedAt": "2026-12-07T07:22:52.761241Z",
-      "lastCandidateAt": "2026-12-09T13:43:09.421504Z"
+      "lastCandidateAt": "2026-12-10T12:23:06.169025Z"
     },
     "wbdt7xxvuw3i": {
       "id": "wbdt7xxvuw3i",
@@ -22405,9 +22405,9 @@
     "xm5s8ydot1py": {
       "id": "xm5s8ydot1py",
       "title": "애플 맥북 에어 15인치 M3 스페이스 그레이",
-      "price": 1400000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 1350000,
+      "previousPrice": 1400000,
+      "changeType": "price_drop",
       "city": "의왕시",
       "location": "왕곡동",
       "cpuHint": "Apple M3",
@@ -22425,7 +22425,7 @@
       "postedAt": "2026-12-09T08:53:25.500Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-15%EC%9D%B8%EC%B9%98-m3-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-xm5s8ydot1py/",
       "firstAlertedAt": "2026-12-09T09:03:18.693585Z",
-      "lastCandidateAt": "2026-12-09T09:03:18.693585Z"
+      "lastCandidateAt": "2026-12-10T12:23:06.169025Z"
     },
     "1i3gzeab2m63": {
       "id": "1i3gzeab2m63",
@@ -22901,6 +22901,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/hp-%EC%98%B4%EB%8B%88%EB%B6%81-16-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%9C%88%EB%8F%84%EC%9A%B011-2vcbzongxu5s/",
       "firstAlertedAt": "2026-12-10T11:43:11.244877Z",
       "lastCandidateAt": "2026-12-10T11:43:11.244877Z"
+    },
+    "13vekmawqn4m": {
+      "id": "13vekmawqn4m",
+      "title": "맥북 에어 M4 16g 256g 13인치 스타라이트",
+      "price": 1450000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16g",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-10T11:57:52.908Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-m4-16g-256g-13%EC%9D%B8%EC%B9%98-%EC%8A%A4%ED%83%80%EB%9D%BC%EC%9D%B4%ED%8A%B8-13vekmawqn4m/",
+      "firstAlertedAt": "2026-12-10T12:23:06.169025Z",
+      "lastCandidateAt": "2026-12-10T12:23:06.169025Z"
+    },
+    "8om1qqo9na1j": {
+      "id": "8om1qqo9na1j",
+      "title": "삼성 갤럭시북3 울트라 i7, 32GB, RTX4050, SSD 512, Win11 pro",
+      "price": 1580000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "호계동",
+      "cpuHint": "i7-13700H",
+      "gpuHint": "RTX4050",
+      "vramGB": null,
+      "ramGB": 32,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "RAM: 32GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "32GB",
+      "storageGB": 512,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-10T12:02:43.638Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%813-%EC%9A%B8%ED%8A%B8%EB%9D%BC-i7-32gb-rtx4050-ssd-512-win11-pro-8om1qqo9na1j/",
+      "firstAlertedAt": "2026-12-10T12:23:06.169025Z",
+      "lastCandidateAt": "2026-12-10T12:23:06.169025Z"
     }
   }
 }
