@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T07:03:17.557501Z",
+  "updatedAt": "2026-12-10T07:43:11.302401Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -19355,8 +19355,8 @@
     "nyt9mzyydg1b": {
       "id": "nyt9mzyydg1b",
       "title": "새상품급 애케플o)애플 맥북 프로16인치 m4 스페이스 블랙 24, 512",
-      "price": 3050000,
-      "previousPrice": 3100000,
+      "price": 3000000,
+      "previousPrice": 3050000,
       "changeType": "price_drop",
       "city": "안양시",
       "location": "안양1동",
@@ -19375,13 +19375,13 @@
       "postedAt": "2026-10-05T03:31:53.695Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EC%83%88%EC%83%81%ED%92%88%EA%B8%89-%EC%95%A0%EC%BC%80%ED%94%8Co-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C16%EC%9D%B8%EC%B9%98-m4-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-24-512-nyt9mzyydg1b/",
       "firstAlertedAt": "2026-12-04T04:32:29.284520Z",
-      "lastCandidateAt": "2026-12-04T04:32:29.284520Z"
+      "lastCandidateAt": "2026-12-10T07:43:11.302401Z"
     },
     "ppnqqb4gakpa": {
       "id": "ppnqqb4gakpa",
       "title": "새상품급 애케플o)애플 맥북 프로16인치 m4 스페이스 블랙 24, 512",
-      "price": 3050000,
-      "previousPrice": 3100000,
+      "price": 3000000,
+      "previousPrice": 3050000,
       "changeType": "price_drop",
       "city": "군포시",
       "location": "당정동",
@@ -19400,7 +19400,7 @@
       "postedAt": "2026-10-05T03:31:53.797Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EC%83%88%EC%83%81%ED%92%88%EA%B8%89-%EC%95%A0%EC%BC%80%ED%94%8Co-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C16%EC%9D%B8%EC%B9%98-m4-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-24-512-ppnqqb4gakpa/",
       "firstAlertedAt": "2026-12-04T04:32:29.284520Z",
-      "lastCandidateAt": "2026-12-04T04:32:29.284520Z"
+      "lastCandidateAt": "2026-12-10T07:43:11.302401Z"
     },
     "ea1wjeqbmos2": {
       "id": "ea1wjeqbmos2",
@@ -22801,6 +22801,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m2-13%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC256gb-%ED%92%80%EB%B0%95%EC%8A%A4-2jy16pzpodjk/",
       "firstAlertedAt": "2026-12-10T06:23:02.996597Z",
       "lastCandidateAt": "2026-12-10T06:23:02.996597Z"
+    },
+    "cq3ugx334dkj": {
+      "id": "cq3ugx334dkj",
+      "title": "HP 빅터스 15.6 게이밍 노트북 RTX 4060",
+      "price": 1100000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "내손2동",
+      "cpuHint": null,
+      "gpuHint": "RTX 4060",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 1024,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-10T07:29:26.996Z",
+      "url": "https://www.daangn.com/kr/buy-sell/hp-%EB%B9%85%ED%84%B0%EC%8A%A4-15-6-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-4060-cq3ugx334dkj/",
+      "firstAlertedAt": "2026-12-10T07:43:11.302401Z",
+      "lastCandidateAt": "2026-12-10T07:43:11.302401Z"
     }
   }
 }
