@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:42:42.085Z",
+  "generatedAt": "2026-12-10T19:22:45.599Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-oykz8fp51p5e/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-oykz8fp51p5e/",
+            "title": "삼성 노트북",
+            "content": "750XBE/730XBE \n제가 전자기기는 잘 몰라서 일단 싸게 올려요!가볍게 쓰실분들 가져가세요!\n\n오해하시는 분들이 많아서 적어요!두 대 아니고 한 대 입니다!\n구매하실분들만 연락주세요 ㅜ 다 너무 찔러보고 안 사서 너무 힘드네요..",
+            "price": "120000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1796930139803b3e89daef3f9625d678ea3010c273313578b099cb057e0281a70d2b7e03e41160.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-10T19:16:34.596Z",
+            "boostedAt": "2026-12-10T19:16:34.595Z",
+            "region": {
+              "name": "작전1동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.5262848,
+                "longitude": 126.730158
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/2020-macbook-air-jnmfpry55p64/",
             "href": "/kr/buy-sell/2020-macbook-air-jnmfpry55p64/",
             "title": "2020 macbook air",
@@ -105,39 +127,17 @@
                 "longitude": 126.993764
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B8%89%EC%B2%98-eweevgqi1f17/",
-            "href": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B8%89%EC%B2%98-eweevgqi1f17/",
-            "title": "노트북 급처",
-            "content": "사용한지 한달도 안됐고 잘 돌아갑니다 키보드 키하나 안먹는거 말곤 깨끗해요 싸게 올립니다 교환 환불x",
-            "price": "180000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17966755252813ef283387ab47b41a0feb5395faeadcbb9d0b3cd04dc54b87c17f1588be3b1b60.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-07T20:32:45.035Z",
-            "boostedAt": "2026-12-10T17:34:29.905Z",
-            "region": {
-              "name": "청학동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4194434,
-                "longitude": 126.6720173
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-10T19:16:34.596Z\",\"boostedAt\":\"2026-12-10T19:16:34.595Z\",\"region\":{\"name\":\"작전1동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-10T18:27:28.685Z\",\"boostedAt\":\"2026-12-10T18:27:28.685Z\",\"region\":{\"name\":\"삼동\"},\"category\":null,\"contentCoord",
           "createdAt\":\"2026-12-08T10:30:08.771Z\",\"boostedAt\":\"2026-12-10T18:22:11.193Z\",\"region\":{\"name\":\"정자3동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-07T20:32:45.035Z\",\"boostedAt\":\"2026-12-10T17:34:29.905Z\",\"region\":{\"name\":\"청학동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-09-30T15:16:51.074Z\",\"boostedAt\":\"2026-12-10T18:21:32.710Z\",\"region\":{\"name\":\"빛가람동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-10T14:00:07.866Z\",\"boostedAt\":\"2026-12-10T14:00:07.864Z\",\"region\":{\"name\":\"원평동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-09T15:24:26.065Z\",\"boostedAt\":\"2026-12-10T18:31:33.978Z\",\"region\":{\"name\":\"남양읍\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":273,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"2020 macbook air\",\"description",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":275,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북\",\"description\":\"750XBE/",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -145,24 +145,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1329,
-    "globalUniqueListings": 502,
-    "duplicateListingsRemoved": 827,
-    "detailQueueStart": 3,
-    "freshDetailTasks": 3,
+    "searchUniqueListings": 1302,
+    "globalUniqueListings": 499,
+    "duplicateListingsRemoved": 803,
+    "detailQueueStart": 4,
+    "freshDetailTasks": 4,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 3,
-    "detailSucceeded": 3,
+    "detailRequestsExecuted": 4,
+    "detailSucceeded": 4,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 502,
+    "postedAtResolvedFromSearch": 499,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 84081,
+    "scanDurationMs": 84874,
     "cities": [
       {
         "city": "군포시",
@@ -175,7 +175,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 290,
-        "durationMs": 12742
+        "durationMs": 12489
       },
       {
         "city": "의왕시",
@@ -191,7 +191,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 396,
-        "durationMs": 25992
+        "durationMs": 25818
       },
       {
         "city": "안양시",
@@ -208,8 +208,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 378,
-        "durationMs": 35539
+        "uniqueListings": 376,
+        "durationMs": 35436
       },
       {
         "city": "과천시",
@@ -220,8 +220,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 265,
-        "durationMs": 6451
+        "uniqueListings": 240,
+        "durationMs": 6481
       }
     ],
     "finalCandidateCount": 0,
@@ -230,7 +230,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 84086
+    "durationMs": 84881
   },
   "candidates": []
 }
