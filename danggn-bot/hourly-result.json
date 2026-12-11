@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T21:16:09.652Z",
+  "generatedAt": "2026-12-11T21:30:37.929Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -81,28 +81,6 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EB%84%A4%EC%98%A4%EB%B6%81-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8D%BC%ED%94%8C-nkzaphknu48e/",
-            "href": "/kr/buy-sell/%EB%84%A4%EC%98%A4%EB%B6%81-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8D%BC%ED%94%8C-nkzaphknu48e/",
-            "title": "네오북 노트북 퍼플",
-            "content": "깔끔한 퍼플 색상의 네오북 노트북이에요. 충전 어댑터와 함께 구성되어 있어요. 가벼운 작업용으로 활용하기 좋아요.\n128기가 60램 외상은 생활기스 작동 잘함",
-            "price": "200000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797018906841ffb83adb3ed15e415bbc7792120949a023610a01b8329a3c40f0b6c148d563170.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-11T19:55:48.444Z",
-            "boostedAt": "2026-12-11T19:55:48.442Z",
-            "region": {
-              "name": "시기동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.5576676,
-                "longitude": 126.8517432
-              }
-            ]
-          },
-          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4-36v9e5rhnaaj/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4-36v9e5rhnaaj/",
             "title": "삼성 노트북 판매",
@@ -123,13 +101,39 @@
                 "longitude": 128.6428341
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-15z960-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-eiy8my3eyfou/",
+            "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-15z960-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-eiy8my3eyfou/",
+            "title": "LG 그램 15Z960 화이트 노트북",
+            "content": "Intel Core i5 6200U\n8GB RAM\nssd 250g\n찍힘 전혀없고 액정 스크레치 거의없음\n정말 가벼운 모델입니다\n다만!!! 베터리 상태가 안좋아요 \n아답터 꼽고 사용하셔야 합니다\n적당한 네고 가능",
+            "price": "180000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/b45425ad-ddd0-4fc9-989a-5cff3e678b48.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-02T02:28:39.582Z",
+            "boostedAt": "2026-12-11T11:42:00.385Z",
+            "region": {
+              "name": "문화동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 36.6304177,
+                "longitude": 127.4836423
+              },
+              {
+                "latitude": 36.6344724,
+                "longitude": 127.4914673
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
           "createdAt\":\"2026-11-06T07:32:48.536Z\",\"boostedAt\":\"2026-12-11T20:53:21.217Z\",\"region\":{\"name\":\"미아동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-11T19:55:48.444Z\",\"boostedAt\":\"2026-12-11T19:55:48.442Z\",\"region\":{\"name\":\"시기동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-11T12:29:12.582Z\",\"boostedAt\":\"2026-12-11T12:29:12.579Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-02T02:28:39.582Z\",\"boostedAt\":\"2026-12-11T11:42:00.385Z\",\"region\":{\"name\":\"문화동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-11T19:55:48.444Z\",\"boostedAt\":\"2026-12-11T19:55:48.442Z\",\"region\":{\"name\":\"시기동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-11T02:58:15.772Z\",\"boostedAt\":\"2026-12-11T02:58:15.771Z\",\"region\":{\"name\":\"둔내면\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
@@ -141,24 +145,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1328,
-    "globalUniqueListings": 530,
-    "duplicateListingsRemoved": 798,
-    "detailQueueStart": 1,
-    "freshDetailTasks": 1,
+    "searchUniqueListings": 1309,
+    "globalUniqueListings": 506,
+    "duplicateListingsRemoved": 803,
+    "detailQueueStart": 0,
+    "freshDetailTasks": 0,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 1,
-    "detailSucceeded": 1,
+    "detailRequestsExecuted": 0,
+    "detailSucceeded": 0,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 530,
+    "postedAtResolvedFromSearch": 506,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 80378,
+    "scanDurationMs": 80363,
     "cities": [
       {
         "city": "군포시",
@@ -171,7 +175,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 287,
-        "durationMs": 12477
+        "durationMs": 12238
       },
       {
         "city": "의왕시",
@@ -186,8 +190,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 389,
-        "durationMs": 25647
+        "uniqueListings": 390,
+        "durationMs": 26011
       },
       {
         "city": "안양시",
@@ -204,8 +208,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 391,
-        "durationMs": 35310
+        "uniqueListings": 371,
+        "durationMs": 35082
       },
       {
         "city": "과천시",
@@ -217,7 +221,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 261,
-        "durationMs": 6426
+        "durationMs": 6758
       }
     ],
     "finalCandidateCount": 0,
@@ -226,7 +230,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 80383
+    "durationMs": 80369
   },
   "candidates": []
 }
