@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T07:12:22.185629Z",
+  "updatedAt": "2026-12-11T07:44:22.183452Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23351,6 +23351,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815-%ED%94%84%EB%A1%9C-360-nt960qha-k71ar-%EA%B7%B8%EB%A0%88%EC%9D%B4-ultra7-258v-32gb-1tb-win11-9vb9nwsy3z51/",
       "firstAlertedAt": "2026-12-11T07:12:22.185629Z",
       "lastCandidateAt": "2026-12-11T07:12:22.185629Z"
+    },
+    "ru7e52k16qxg": {
+      "id": "ru7e52k16qxg",
+      "title": "14인치 LG 그램 노트북 팝니다.",
+      "price": 400000,
+      "previousPrice": 450000,
+      "changeType": "price_drop",
+      "city": "의왕시",
+      "location": "고천동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "메모리 16 ",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-11-12T01:28:15.859Z",
+      "url": "https://www.daangn.com/kr/buy-sell/14%EC%9D%B8%EC%B9%98-lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-ru7e52k16qxg/",
+      "firstAlertedAt": "2026-12-11T07:44:22.183452Z",
+      "lastCandidateAt": "2026-12-11T07:44:22.183452Z"
+    },
+    "dpbpj5xbmhu7": {
+      "id": "dpbpj5xbmhu7",
+      "title": "ASUS ProArt PX13 블랙 노트북",
+      "price": 5600000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "과천시",
+      "location": "원문동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 128,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "128gb",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-11T07:12:58.739Z",
+      "url": "https://www.daangn.com/kr/buy-sell/asus-proart-px13-%EB%B8%94%EB%9E%99-%EB%85%B8%ED%8A%B8%EB%B6%81-dpbpj5xbmhu7/",
+      "firstAlertedAt": "2026-12-11T07:44:22.183452Z",
+      "lastCandidateAt": "2026-12-11T07:44:22.183452Z"
     }
   }
 }
