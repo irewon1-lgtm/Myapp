@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T08:23:01.929Z",
+  "generatedAt": "2026-12-11T08:36:55.689Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -133,11 +133,11 @@
           "createdAt\":\"2026-12-11T07:54:37.373Z\",\"boostedAt\":\"2026-12-11T07:54:37.371Z\",\"region\":{\"name\":\"왕길동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-11-17T05:49:46.777Z\",\"boostedAt\":\"2026-12-11T08:05:36.603Z\",\"region\":{\"name\":\"서초동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-11T08:03:43.152Z\",\"boostedAt\":\"2026-12-11T08:03:43.152Z\",\"region\":{\"name\":\"송촌동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-14T11:39:40.082Z\",\"boostedAt\":\"2026-12-11T08:19:47.599Z\",\"region\":{\"name\":\"봉담읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-29T02:39:13.734Z\",\"boostedAt\":\"2026-12-11T07:32:52.333Z\",\"region\":{\"name\":\"내손동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-11-27T01:59:01.702Z\",\"boostedAt\":\"2026-12-11T08:31:10.943Z\",\"region\":{\"name\":\"학의동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-02T06:45:37.634Z\",\"boostedAt\":\"2026-12-11T08:21:17.501Z\",\"region\":{\"name\":\"금촌3동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":263,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 블랙 i5-4200U 8GB 119GB\",",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 블랙 i5-4200U 8GB 119GB\",",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -145,24 +145,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1296,
-    "globalUniqueListings": 491,
-    "duplicateListingsRemoved": 805,
-    "detailQueueStart": 10,
-    "freshDetailTasks": 10,
+    "searchUniqueListings": 1291,
+    "globalUniqueListings": 488,
+    "duplicateListingsRemoved": 803,
+    "detailQueueStart": 2,
+    "freshDetailTasks": 2,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 10,
-    "detailSucceeded": 10,
+    "detailRequestsExecuted": 2,
+    "detailSucceeded": 2,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 491,
+    "postedAtResolvedFromSearch": 488,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 94397,
+    "scanDurationMs": 82880,
     "cities": [
       {
         "city": "군포시",
@@ -174,8 +174,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 287,
-        "durationMs": 12811
+        "uniqueListings": 284,
+        "durationMs": 12644
       },
       {
         "city": "의왕시",
@@ -190,8 +190,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 394,
-        "durationMs": 26098
+        "uniqueListings": 393,
+        "durationMs": 25896
       },
       {
         "city": "안양시",
@@ -208,8 +208,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 375,
-        "durationMs": 36802
+        "uniqueListings": 374,
+        "durationMs": 35391
       },
       {
         "city": "과천시",
@@ -221,7 +221,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 240,
-        "durationMs": 6896
+        "durationMs": 7111
       }
     ],
     "finalCandidateCount": 0,
@@ -230,7 +230,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 94404
+    "durationMs": 82888
   },
   "candidates": []
 }
