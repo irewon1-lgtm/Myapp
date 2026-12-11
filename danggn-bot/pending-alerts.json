@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T02:00:10.714747Z",
+  "updatedAt": "2026-12-11T02:32:58.039754Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23129,9 +23129,9 @@
     },
     "7vwd8pxpr9o8": {
       "id": "7vwd8pxpr9o8",
-      "title": "Midnight Blue 16.1 노트북 퀀텀 블루 판매",
-      "price": 120000,
-      "previousPrice": 200000,
+      "title": "노트북 16.1인치 퀀텀 블루 판매",
+      "price": 100000,
+      "previousPrice": 120000,
       "changeType": "price_drop",
       "city": "군포시",
       "location": "산본1동",
@@ -23141,16 +23141,41 @@
       "ramGB": 32,
       "ambiguousMemoryGB": null,
       "hardwareReviewStatus": "PASS_RAM",
-      "ramEvidence": "32GB RAM",
+      "ramEvidence": "32GB 램",
       "vramEvidence": null,
       "ambiguousMemoryEvidence": null,
       "storageGB": 512,
       "llmCapability": "WORK_DEV_RAM32",
       "llmReason": "RAM 32GB 이상 확정 후보",
       "postedAt": "2026-12-11T00:24:39.431Z",
-      "url": "https://www.daangn.com/kr/buy-sell/midnight-blue-16-1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%80%80%ED%85%80-%EB%B8%94%EB%A3%A8-%ED%8C%90%EB%A7%A4-7vwd8pxpr9o8/",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-16-1%EC%9D%B8%EC%B9%98-%ED%80%80%ED%85%80-%EB%B8%94%EB%A3%A8-%ED%8C%90%EB%A7%A4-7vwd8pxpr9o8/",
       "firstAlertedAt": "2026-12-11T00:43:00.689986Z",
-      "lastCandidateAt": "2026-12-11T01:23:04.387362Z"
+      "lastCandidateAt": "2026-12-11T02:32:58.039754Z"
+    },
+    "f11zbvysn8dd": {
+      "id": "f11zbvysn8dd",
+      "title": "S급 맥북프로 16인치",
+      "price": 540000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양3동",
+      "cpuHint": null,
+      "gpuHint": "Radeon Pro 5500M 4GB",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "메모리 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 1024,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-11T02:00:58.421Z",
+      "url": "https://www.daangn.com/kr/buy-sell/s%EA%B8%89-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-f11zbvysn8dd/",
+      "firstAlertedAt": "2026-12-11T02:32:58.039754Z",
+      "lastCandidateAt": "2026-12-11T02:32:58.039754Z"
     }
   }
 }
