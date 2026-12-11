@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T03:01:54.448714Z",
+  "updatedAt": "2026-12-11T03:30:48.978456Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23131,7 +23131,7 @@
       "id": "7vwd8pxpr9o8",
       "title": "노트북 16.1인치 퀀텀 블루 판매",
       "price": 100000,
-      "previousPrice": 120000,
+      "previousPrice": 100000,
       "changeType": "price_drop",
       "city": "군포시",
       "location": "산본1동",
@@ -23150,7 +23150,7 @@
       "postedAt": "2026-12-11T00:24:39.431Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-16-1%EC%9D%B8%EC%B9%98-%ED%80%80%ED%85%80-%EB%B8%94%EB%A3%A8-%ED%8C%90%EB%A7%A4-7vwd8pxpr9o8/",
       "firstAlertedAt": "2026-12-11T00:43:00.689986Z",
-      "lastCandidateAt": "2026-12-11T02:32:58.039754Z"
+      "lastCandidateAt": "2026-12-11T03:30:48.978456Z"
     },
     "f11zbvysn8dd": {
       "id": "f11zbvysn8dd",
@@ -23176,6 +23176,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/s%EA%B8%89-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-f11zbvysn8dd/",
       "firstAlertedAt": "2026-12-11T02:32:58.039754Z",
       "lastCandidateAt": "2026-12-11T02:32:58.039754Z"
+    },
+    "97w92nkzhfg7": {
+      "id": "97w92nkzhfg7",
+      "title": "삼성 갤럭시북4nt750a51a",
+      "price": 650000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "오전동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램16 ",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-11T03:16:07.331Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%814nt750a51a-97w92nkzhfg7/",
+      "firstAlertedAt": "2026-12-11T03:30:48.978456Z",
+      "lastCandidateAt": "2026-12-11T03:30:48.978456Z"
     }
   }
 }
