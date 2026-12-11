@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T19:30:34.488Z",
+  "generatedAt": "2026-12-11T19:51:42.216Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -134,10 +134,10 @@
           "createdAt\":\"2026-12-11T19:04:42.057Z\",\"boostedAt\":\"2026-12-11T19:04:42.055Z\",\"region\":{\"name\":\"역곡1동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-02T02:28:39.582Z\",\"boostedAt\":\"2026-12-11T11:42:00.385Z\",\"region\":{\"name\":\"문화동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-11T12:29:12.582Z\",\"boostedAt\":\"2026-12-11T12:29:12.579Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-05-01T01:44:23.686Z\",\"boostedAt\":\"2026-12-11T18:57:11.119Z\",\"region\":{\"name\":\"임은동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-11T02:58:15.772Z\",\"boostedAt\":\"2026-12-11T02:58:15.771Z\",\"region\":{\"name\":\"둔내면\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":272,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"네오북 OMEN 14인치 펄 핑크 노트북\",\"descr",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":268,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"네오북 OMEN 14인치 펄 핑크 노트북\",\"descr",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -145,24 +145,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1310,
-    "globalUniqueListings": 492,
-    "duplicateListingsRemoved": 818,
-    "detailQueueStart": 1,
-    "freshDetailTasks": 1,
+    "searchUniqueListings": 1304,
+    "globalUniqueListings": 494,
+    "duplicateListingsRemoved": 810,
+    "detailQueueStart": 2,
+    "freshDetailTasks": 2,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 1,
-    "detailSucceeded": 1,
+    "detailRequestsExecuted": 2,
+    "detailSucceeded": 2,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 492,
+    "postedAtResolvedFromSearch": 494,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 79087,
+    "scanDurationMs": 82265,
     "cities": [
       {
         "city": "군포시",
@@ -174,8 +174,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 289,
-        "durationMs": 11977
+        "uniqueListings": 287,
+        "durationMs": 12654
       },
       {
         "city": "의왕시",
@@ -190,8 +190,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 388,
-        "durationMs": 25631
+        "uniqueListings": 386,
+        "durationMs": 25889
       },
       {
         "city": "안양시",
@@ -208,8 +208,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 373,
-        "durationMs": 34764
+        "uniqueListings": 371,
+        "durationMs": 35075
       },
       {
         "city": "과천시",
@@ -221,7 +221,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 260,
-        "durationMs": 6272
+        "durationMs": 6384
       }
     ],
     "finalCandidateCount": 0,
@@ -230,7 +230,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 79093
+    "durationMs": 82273
   },
   "candidates": []
 }
