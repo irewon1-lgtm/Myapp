@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T18:36:11.258Z",
+  "generatedAt": "2026-12-11T18:51:28.422Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -77,24 +77,28 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/sony-vaio-pcg-gt1-%EB%AF%B8%EB%8B%88-%EC%BA%A0%EC%BD%94%EB%8D%94-%EB%85%B8%ED%8A%B8%EB%B6%81-gocbatkjhkm4/",
-            "href": "/kr/buy-sell/sony-vaio-pcg-gt1-%EB%AF%B8%EB%8B%88-%EC%BA%A0%EC%BD%94%EB%8D%94-%EB%85%B8%ED%8A%B8%EB%B6%81-gocbatkjhkm4/",
-            "title": "SONY VAIO PCG-GT1 미니 캠코더 노트북",
-            "content": "SONY VAIO PCG-GT1 초미니 캠코더 일체형 노트북입니다.\n6인치 모니터와 대구경 캠코더, 영상출력 포트들이 내장되어 있습니다.\nUSB 외장 FDD, CD롬 드라이버 유선랜 등 포함\nCMOS 배터리 방전되었고 윈도 XP 설치해놓았습니다",
-            "price": "550000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17970137856434085c9f699a49fcffa6836e3815eac0233ec783e0af7990657ae363519c5cc6d0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-15z960-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-eiy8my3eyfou/",
+            "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-15z960-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-eiy8my3eyfou/",
+            "title": "LG 그램 15Z960 화이트 노트북",
+            "content": "Intel Core i5 6200U\n8GB RAM\nssd 250g\n찍힘 전혀없고 액정 스크레치 거의없음\n정말 가벼운 모델입니다\n다만!!! 베터리 상태가 안좋아요 \n아답터 꼽고 사용하셔야 합니다\n적당한 네고 가능",
+            "price": "180000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/b45425ad-ddd0-4fc9-989a-5cff3e678b48.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-11T18:30:47.052Z",
-            "boostedAt": "2026-12-11T18:30:47.048Z",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-02T02:28:39.582Z",
+            "boostedAt": "2026-12-11T11:42:00.385Z",
             "region": {
-              "name": "반월동"
+              "name": "문화동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.3123393,
-                "longitude": 126.9037523
+                "latitude": 36.6304177,
+                "longitude": 127.4836423
+              },
+              {
+                "latitude": 36.6344724,
+                "longitude": 127.4914673
               }
             ]
           },
@@ -123,10 +127,10 @@
         ],
         "dateFieldSnippets": [
           "createdAt\":\"2026-12-06T13:34:12.907Z\",\"boostedAt\":\"2026-12-11T18:17:29.790Z\",\"region\":{\"name\":\"평리2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-11T18:30:47.052Z\",\"boostedAt\":\"2026-12-11T18:30:47.048Z\",\"region\":{\"name\":\"반월동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-11T16:55:46.053Z\",\"boostedAt\":\"2026-12-11T16:55:46.052Z\",\"region\":{\"name\":\"고한읍\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-02T02:28:39.582Z\",\"boostedAt\":\"2026-12-11T11:42:00.385Z\",\"region\":{\"name\":\"문화동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-11T12:29:12.582Z\",\"boostedAt\":\"2026-12-11T12:29:12.579Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-11T16:55:46.053Z\",\"boostedAt\":\"2026-12-11T16:55:46.052Z\",\"region\":{\"name\":\"고한읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-11T12:29:12.582Z\",\"boostedAt\":\"2026-12-11T12:29:12.579Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-11T02:58:15.772Z\",\"boostedAt\":\"2026-12-11T02:58:15.771Z\",\"region\":{\"name\":\"둔내면\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
           "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":271,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"레노버 팝니다.\",\"description\":\"사진 참조",
@@ -137,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1335,
-    "globalUniqueListings": 521,
-    "duplicateListingsRemoved": 814,
-    "detailQueueStart": 1,
-    "freshDetailTasks": 1,
+    "searchUniqueListings": 1309,
+    "globalUniqueListings": 493,
+    "duplicateListingsRemoved": 816,
+    "detailQueueStart": 0,
+    "freshDetailTasks": 0,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 1,
-    "detailSucceeded": 1,
+    "detailRequestsExecuted": 0,
+    "detailSucceeded": 0,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 521,
+    "postedAtResolvedFromSearch": 493,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 81782,
+    "scanDurationMs": 81158,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 288,
-        "durationMs": 13038
+        "uniqueListings": 287,
+        "durationMs": 12916
       },
       {
         "city": "의왕시",
@@ -182,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 387,
-        "durationMs": 25632
+        "uniqueListings": 386,
+        "durationMs": 26161
       },
       {
         "city": "안양시",
@@ -200,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 400,
-        "durationMs": 35430
+        "uniqueListings": 375,
+        "durationMs": 35372
       },
       {
         "city": "과천시",
@@ -212,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 260,
-        "durationMs": 6645
+        "uniqueListings": 261,
+        "durationMs": 6460
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 81788
+    "durationMs": 81165
   },
   "candidates": []
 }
