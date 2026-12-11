@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T12:40:32.239391Z",
+  "updatedAt": "2026-12-11T12:55:24.750028Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23476,6 +23476,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/dell-g5-15-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-rtx2070-r5i96vo22v7b/",
       "firstAlertedAt": "2026-12-11T12:24:55.780695Z",
       "lastCandidateAt": "2026-12-11T12:40:32.239391Z"
+    },
+    "8uuppm95xibx": {
+      "id": "8uuppm95xibx",
+      "title": "맥북 m5 pro 15코어 24gb 2tb 팝니다 새제품",
+      "price": 3900000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양동",
+      "cpuHint": "m5 pro",
+      "gpuHint": "m5 pro",
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 24,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "24gb",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-11T12:51:02.789Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-m5-pro-15%EC%BD%94%EC%96%B4-24gb-2tb-%ED%8C%9D%EB%8B%88%EB%8B%A4-%EC%83%88%EC%A0%9C%ED%92%88-8uuppm95xibx/",
+      "firstAlertedAt": "2026-12-11T12:55:24.750028Z",
+      "lastCandidateAt": "2026-12-11T12:55:24.750028Z"
     }
   }
 }
