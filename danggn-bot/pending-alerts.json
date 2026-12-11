@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T11:51:41.325538Z",
+  "updatedAt": "2026-12-11T12:24:55.780695Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -22905,9 +22905,9 @@
     "13vekmawqn4m": {
       "id": "13vekmawqn4m",
       "title": "맥북 에어 M4 16g 256g 13인치 스타라이트",
-      "price": 1450000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 1350000,
+      "previousPrice": 1450000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "안양동",
       "cpuHint": null,
@@ -22925,7 +22925,7 @@
       "postedAt": "2026-12-10T11:57:52.908Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-m4-16g-256g-13%EC%9D%B8%EC%B9%98-%EC%8A%A4%ED%83%80%EB%9D%BC%EC%9D%B4%ED%8A%B8-13vekmawqn4m/",
       "firstAlertedAt": "2026-12-10T12:23:06.169025Z",
-      "lastCandidateAt": "2026-12-10T12:23:06.169025Z"
+      "lastCandidateAt": "2026-12-11T12:24:55.780695Z"
     },
     "8om1qqo9na1j": {
       "id": "8om1qqo9na1j",
@@ -23451,6 +23451,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/hp-%EC%8A%A4%ED%8E%99%ED%84%B0-x360-%EC%BB%A8%EB%B2%84%ED%84%B0%EB%B8%94-13-ac0xx-%EA%B7%B8%EB%A0%88%EC%9D%B4-uh53dycs3ydq/",
       "firstAlertedAt": "2026-12-11T11:33:00.685148Z",
       "lastCandidateAt": "2026-12-11T11:33:00.685148Z"
+    },
+    "r5i96vo22v7b": {
+      "id": "r5i96vo22v7b",
+      "title": "Dell G5 15 게이밍 노트북 i7 RTX2070",
+      "price": 800000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양동",
+      "cpuHint": "i7-8750H",
+      "gpuHint": "RTX2070",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB RAM",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-11T12:23:43.746Z",
+      "url": "https://www.daangn.com/kr/buy-sell/dell-g5-15-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-rtx2070-r5i96vo22v7b/",
+      "firstAlertedAt": "2026-12-11T12:24:55.780695Z",
+      "lastCandidateAt": "2026-12-11T12:24:55.780695Z"
     }
   }
 }
