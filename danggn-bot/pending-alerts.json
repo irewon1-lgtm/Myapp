@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T02:36:50.248523Z",
+  "updatedAt": "2026-12-12T02:52:38.218551Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23626,6 +23626,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-13%EC%9D%B8%EC%B9%98-m5-%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%B8%94%EB%A3%A8-4fwa2e3vg17v/",
       "firstAlertedAt": "2026-12-12T01:04:05.463148Z",
       "lastCandidateAt": "2026-12-12T01:04:05.463148Z"
+    },
+    "d1dwkp44rxt6": {
+      "id": "d1dwkp44rxt6",
+      "title": "씽크패드 T14S gen5 노트북",
+      "price": 1100000,
+      "previousPrice": 1200000,
+      "changeType": "price_drop",
+      "city": "안양시",
+      "location": "관양1동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16G Memory",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-04-30T22:47:09.814Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-t14s-gen5-%EB%85%B8%ED%8A%B8%EB%B6%81-d1dwkp44rxt6/",
+      "firstAlertedAt": "2026-12-12T02:52:38.218551Z",
+      "lastCandidateAt": "2026-12-12T02:52:38.218551Z"
     }
   }
 }
