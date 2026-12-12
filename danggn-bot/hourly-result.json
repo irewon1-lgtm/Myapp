@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T07:33:32.241Z",
+  "generatedAt": "2026-12-12T07:51:42.054Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,7 +16,9 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": []
+    "warnings": [
+      "군포시: detail failed kyky8hywyc3j: Error: HTTP 404 Not Found"
+    ]
   },
   "rules": {
     "newnessField": "postedAt",
@@ -55,81 +57,85 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-m5-13-%EC%8B%A4%EB%B2%84-%ED%92%80%EB%B0%95%EC%8A%A4-j3p1bivppxot/",
-            "href": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-m5-13-%EC%8B%A4%EB%B2%84-%ED%92%80%EB%B0%95%EC%8A%A4-j3p1bivppxot/",
-            "title": "애플 맥북 에어 M5 13 실버 풀박스",
-            "content": "애플 맥북 에어 M5 16GB 512GB 모델입니다.\n프로로 넘어가게 되어 판매합니다.\n\n외관 스티커 붙이고 써 깔끔하고 사이클 67, 성능 최대치 99%입니다. 키보드 f키가 살짝 까져 있어 싸게 내놓습니다.\n\n 직거래는 인덕원역 근방에서 합니다. 연락주세요!",
-            "price": "1500000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/a6f4d41e-4a4e-4d7e-93ca-0960396e49ed.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-15%EC%9D%B8%EC%B9%98-5ievqtkcd8zr/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-15%EC%9D%B8%EC%B9%98-5ievqtkcd8zr/",
+            "title": "삼성 노트북 화이트 15인치",
+            "content": "노트북은 정상적으로 잘 작동합니다.\n램: 8GB\n저장장치: SSD 128GB\n충전기도 함께 드립니다.\n빠르게 거래하실 수 있다면 가격을 조금 깎아드릴 수 있습니다.",
+            "price": "105000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797061485252487c4b582735f5a220584bfa6267aa69c9db79c80e738a4725a6c447f753ea590.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-12T07:27:11.312Z",
-            "boostedAt": "2026-12-12T07:27:11.310Z",
+            "createdAt": "2026-12-12T07:46:12.307Z",
+            "boostedAt": "2026-12-12T07:46:12.300Z",
             "region": {
-              "name": "관양1동"
+              "name": "산본1동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.4013688,
-                "longitude": 126.9767728
+                "latitude": 37.3745726,
+                "longitude": 126.9412338
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%8A%AC%EB%A6%BC%ED%98%95-%EA%B3%A0%EA%B8%89%ED%98%95-%EB%85%B8%ED%8A%B8%EB%B6%81-9iuaysjrs3gp/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%8A%AC%EB%A6%BC%ED%98%95-%EA%B3%A0%EA%B8%89%ED%98%95-%EB%85%B8%ED%8A%B8%EB%B6%81-9iuaysjrs3gp/",
-            "title": "삼성 슬림형 고급형 노트북",
-            "content": "깨끗하게 사용했습니다 \n갑자스런 회사정리로 인해서 싸게 팝니다\n3년전구매\n실제 사용은 많지않아서 속도빠릅니다\n밧데리 2시간이상 갑니다\n업무용으로 사용했습니다\n직접보시면 마음에드시리라\n생각됩니다 \n\n\n삼성 노트북 화이트 색상이에요.\nIntel Pentium CPU와 4GB RAM을 탑재하고 있어요.\n119GB SSD가 포함된 모델이에요.\n가벼운 웹 서핑이나 문서 작업용으로 적합해요.",
-            "price": "180000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/6379a844-89bc-42bf-82d3-c379f6892ff7.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-12T07:30:16.823Z",
-            "boostedAt": "2026-12-12T07:30:16.814Z",
-            "region": {
-              "name": "학성동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.355866,
-                "longitude": 127.9373664
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%AA%A8%ED%83%80%EC%9D%BC-m141-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-huv2wg8kmc6y/",
-            "href": "/kr/buy-sell/%EB%AA%A8%ED%83%80%EC%9D%BC-m141-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-huv2wg8kmc6y/",
-            "title": "모타일 M141 노트북 블랙",
-            "content": "AMD Ryzen 3 3200U 프로세서와 8GB RAM을 탑재한 노트북이에요. 119GB 용량의 저장 공간을 갖추고 있어요. 노트북 본체와 전용 어댑터가 함께 구성되어 있어요. 가벼운 사무용이나 학습용으로 활용하기 좋아요.\n\n램 업그레이드 8GB\n인텔 AX200업그레이드\nC타입 충전 변환선",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%9D%BC%EA%B4%84-%EB%98%90%EB%8A%94-%EB%94%B0%EB%A1%9C-%ED%8C%90%EB%A7%A4-jqp4kg9r3crs/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%9D%BC%EA%B4%84-%EB%98%90%EB%8A%94-%EB%94%B0%EB%A1%9C-%ED%8C%90%EB%A7%A4-jqp4kg9r3crs/",
+            "title": "삼성 노트북 일괄 또는 따로 판매",
+            "content": "컴퓨터 2개 일괄 또는 개별 처분합니다 깨끗하게 싹 정리하여 일체의 데이터 없이 사용만 하시면 됩니다 외관은 사용감은 있으나 파손이나 찌그러짐 없습니다\n\n화이트노트북+그레이노트북 일괄 20만원\n+유선마우스\n충전기는 없음\n\n따로 구매시에는 \n화이트노트북 11만원\n그레이노트북 9만원\n\n1. 화이트 노트북\n노트북 본체+유선마우스\n충전기 없음 \n정상 작동됨 기본 프로그램 설치되어 있음\n모델번호는 사진 참고\n\n2. 그레이 노트북\n노트북 본체\n충전기 마우스 없응\n정상 작동됨 기본 프로그램 설치되어 있음\n모델번호는 사진 참고\n",
             "price": "200000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17970594380631fbeebcbafef2cc119075c823340af95d5ab10e222ada22beee3cef20eca2be30.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/46355f8c-e28e-44c3-9f97-b6037ba1454d.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-12T07:11:18.253Z",
-            "boostedAt": "2026-12-12T07:11:18.252Z",
+            "createdAt": "2026-12-12T07:47:20.825Z",
+            "boostedAt": "2026-12-12T07:47:20.825Z",
             "region": {
-              "name": "군내면"
+              "name": "양재2동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.8836664,
-                "longitude": 127.2037309
+                "latitude": 37.4766719,
+                "longitude": 127.0393569
+              },
+              {
+                "latitude": 37.4754647,
+                "longitude": 127.0586491
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-nt301v5a-i5-2520m-4gb-ssd120gb-15-6%EC%9D%B8%EC%B9%98-7tfh6jzooo8m/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-nt301v5a-i5-2520m-4gb-ssd120gb-15-6%EC%9D%B8%EC%B9%98-7tfh6jzooo8m/",
+            "title": "삼성노트북 NT301V5A i5-2520m 4GB SSD120GB 15.6인치",
+            "content": "삼성노트북 NT301V5A 인텔 코어 i5-2520M 프로세서가 탑재된 삼성 노트북이에요. 4GB 램과 120GB 용량의 저장 공간을 갖추고 있어요. 깔끔한 블랙 색상으로 사무용이나 학습용 인터넷 유튜브용으로 활용하기 좋아요.\n\n배터리 방전으로 충전기로 사용하세요\n\n원도우10,MS오피스,한글설치됨\n\n구성품:본체,충전기\n\n마음에 드실거예요",
+            "price": "60000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/ecf32063-f2de-414a-b597-98e06bdb9c3a.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-12T07:45:17.280Z",
+            "boostedAt": "2026-12-12T07:45:17.275Z",
+            "region": {
+              "name": "소초면"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.4123646,
+                "longitude": 127.9549592
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-12T07:27:11.312Z\",\"boostedAt\":\"2026-12-12T07:27:11.310Z\",\"region\":{\"name\":\"관양1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-12T07:30:16.823Z\",\"boostedAt\":\"2026-12-12T07:30:16.814Z\",\"region\":{\"name\":\"학성동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-12T07:46:12.307Z\",\"boostedAt\":\"2026-12-12T07:46:12.300Z\",\"region\":{\"name\":\"산본1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-12T07:47:20.825Z\",\"boostedAt\":\"2026-12-12T07:47:20.825Z\",\"region\":{\"name\":\"양재2동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-12T07:45:17.280Z\",\"boostedAt\":\"2026-12-12T07:45:17.275Z\",\"region\":{\"name\":\"소초면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-12T07:11:18.253Z\",\"boostedAt\":\"2026-12-12T07:11:18.252Z\",\"region\":{\"name\":\"군내면\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-12T06:43:58.892Z\",\"boostedAt\":\"2026-12-12T06:43:58.889Z\",\"region\":{\"name\":\"정량동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-07T03:28:57.164Z\",\"boostedAt\":\"2026-12-12T06:28:06.730Z\",\"region\":{\"name\":\"문수동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-12T07:42:00.246Z\",\"boostedAt\":\"2026-12-12T07:42:00.242Z\",\"region\":{\"name\":\"갈산1동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":266,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"애플 맥북 에어 M5 13 실버 풀박스\",\"descri",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":265,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 화이트 15인치\",\"description\"",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +143,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1336,
-    "globalUniqueListings": 513,
-    "duplicateListingsRemoved": 823,
-    "detailQueueStart": 4,
-    "freshDetailTasks": 4,
+    "searchUniqueListings": 1330,
+    "globalUniqueListings": 514,
+    "duplicateListingsRemoved": 816,
+    "detailQueueStart": 11,
+    "freshDetailTasks": 11,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 4,
-    "detailSucceeded": 4,
-    "detailFailed": 0,
-    "detail404": 0,
+    "detailRequestsExecuted": 11,
+    "detailSucceeded": 10,
+    "detailFailed": 1,
+    "detail404": 1,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 513,
+    "postedAtResolvedFromSearch": 514,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 1,
-    "scanDurationMs": 85477,
+    "candidateCount": 0,
+    "scanDurationMs": 93089,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +172,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 290,
-        "durationMs": 12899
+        "uniqueListings": 286,
+        "durationMs": 12778
       },
       {
         "city": "의왕시",
@@ -183,7 +189,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 405,
-        "durationMs": 25915
+        "durationMs": 25685
       },
       {
         "city": "안양시",
@@ -201,7 +207,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 376,
-        "durationMs": 35826
+        "durationMs": 35183
       },
       {
         "city": "과천시",
@@ -212,53 +218,17 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 265,
-        "durationMs": 6800
+        "uniqueListings": 263,
+        "durationMs": 6925
       }
     ],
-    "finalCandidateCount": 1,
+    "finalCandidateCount": 0,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 85483
+    "durationMs": 93094
   },
-  "candidates": [
-    {
-      "id": "j3p1bivppxot",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 1500000,
-      "priceDropPercent": null,
-      "city": "안양시",
-      "location": "관양1동",
-      "regionPath": "경기도 안양시 동안구 관양1동",
-      "title": "애플 맥북 에어 M5 13 실버 풀박스",
-      "modelHint": "애플 맥북 에어 M5 13 실버 풀박스",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": null,
-      "ambiguousMemoryGB": 16,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": null,
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "16GB",
-      "storageGB": null,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-12T07:27:11.312Z",
-      "boostedAt": "2026-12-12T07:27:11.310Z",
-      "status": "Ongoing",
-      "description": "애플 맥북 에어 M5 16GB 512GB 모델입니다.\n프로로 넘어가게 되어 판매합니다.\n\n외관 스티커 붙이고 써 깔끔하고 사이클 67, 성능 최대치 99%입니다. 키보드 f키가 살짝 까져 있어 싸게 내놓습니다.\n\n 직거래는 인덕원역 근방에서 합니다. 연락주세요!",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-m5-13-%EC%8B%A4%EB%B2%84-%ED%92%80%EB%B0%95%EC%8A%A4-j3p1bivppxot/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    }
-  ]
+  "candidates": []
 }
