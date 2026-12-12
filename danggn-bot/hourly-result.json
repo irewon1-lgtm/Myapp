@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T17:30:49.726Z",
+  "generatedAt": "2026-12-12T17:51:30.693Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/asus-%EB%B9%84%EB%B3%B4%EB%B6%81-%EB%85%B8%ED%8A%B8%EB%B6%81-ya9ta4eimhd8/",
+            "href": "/kr/buy-sell/asus-%EB%B9%84%EB%B3%B4%EB%B6%81-%EB%85%B8%ED%8A%B8%EB%B6%81-ya9ta4eimhd8/",
+            "title": "ASUS 비보북  노트북",
+            "content": "깔끔한 블루 색상의 ASUS 비보북 모델이에요. 노트북 본체와 함께 구성되어 있어요. 가벼운 작업이나 학습용으로 활용하기 적합해요. 세련된 디자인을 선호하는 분들에게 추천해요. 고장난부분 없습니다",
+            "price": "130000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797097453102192e8f3073243c9109953e2e5c65347837783f3aad2ef4bcdfd470274411cfc70.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-12T17:46:03.158Z",
+            "boostedAt": "2026-12-12T17:46:03.156Z",
+            "region": {
+              "name": "사창동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 36.6304027,
+                "longitude": 127.4562514
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BCpc-15-6%EC%9D%B8%EC%B9%98-i5-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%9C%88%EB%8F%84%EC%9A%B010-%EC%A0%95%ED%92%88-%EC%B6%A9%EC%A0%84%EA%B8%B0-%ED%8F%AC%ED%95%A8-4qdo1y1wgtk8/",
             "href": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BCpc-15-6%EC%9D%B8%EC%B9%98-i5-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%9C%88%EB%8F%84%EC%9A%B010-%EC%A0%95%ED%92%88-%EC%B6%A9%EC%A0%84%EA%B8%B0-%ED%8F%AC%ED%95%A8-4qdo1y1wgtk8/",
             "title": "LG 울트라PC 15.6인치 i5 노트북 윈도우10 정품 (충전기 포함)",
@@ -97,39 +119,17 @@
                 "longitude": 128.6279191
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-15%EC%9D%B8%EC%B9%98-%ED%8C%9D%EB%8B%88%EB%8B%A4-i5-%EC%82%AC%EB%AC%B4%EC%9A%A9-%EC%97%91%EC%85%80-%ED%95%9C%EA%B8%80-wzk5tsn4c9i8/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-15%EC%9D%B8%EC%B9%98-%ED%8C%9D%EB%8B%88%EB%8B%A4-i5-%EC%82%AC%EB%AC%B4%EC%9A%A9-%EC%97%91%EC%85%80-%ED%95%9C%EA%B8%80-wzk5tsn4c9i8/",
-            "title": "삼성 노트북 15인치 팝니다 i5 사무용 엑셀 한글",
-            "content": "CPU i5 램은 8GB, 하드 SSD 128GB \n15.6인치\n상태는 사용감있지만 대체로 깔끔한편이고 모서리 크랙있지만 액정깨짐없고 액정보호필를붙여져있고 이상없이 모두 정상작동합니다\n\n윈도우11로 초기화된 상태라서 바로 쓰면 됩니다 \n오피스 등 한글 워드 엑셀 파워포인트 포토샵 일러스트 등 있어용",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/85465ebfbe40ef74b83923b908922ebd488efe7a675b47c62b4840484f982337_0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-12T16:55:49.162Z",
-            "boostedAt": "2026-12-12T16:55:49.161Z",
-            "region": {
-              "name": "진미동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 36.0914589,
-                "longitude": 128.424254
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-12T17:46:03.158Z\",\"boostedAt\":\"2026-12-12T17:46:03.156Z\",\"region\":{\"name\":\"사창동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-12T16:44:27.653Z\",\"boostedAt\":\"2026-12-12T16:44:27.652Z\",\"region\":{\"name\":\"둔촌동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-10-27T00:38:02.187Z\",\"boostedAt\":\"2026-12-12T16:10:30.228Z\",\"region\":{\"name\":\"신암1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-12T16:55:49.162Z\",\"boostedAt\":\"2026-12-12T16:55:49.161Z\",\"region\":{\"name\":\"진미동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-12T14:16:58.249Z\",\"boostedAt\":\"2026-12-12T14:16:58.224Z\",\"region\":{\"name\":\"거북섬동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-10T03:02:49.658Z\",\"boostedAt\":\"2026-12-12T16:45:17.506Z\",\"region\":{\"name\":\"봉덕1동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-12T14:28:41.253Z\",\"boostedAt\":\"2026-12-12T14:28:41.251Z\",\"region\":{\"name\":\"양정동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 울트라PC 15.6인치 i5 노트북 윈도우10 정",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"ASUS 비보북  노트북\",\"description\":\"",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,9 +137,9 @@
         ]
       }
     },
-    "searchUniqueListings": 1293,
-    "globalUniqueListings": 493,
-    "duplicateListingsRemoved": 800,
+    "searchUniqueListings": 1318,
+    "globalUniqueListings": 495,
+    "duplicateListingsRemoved": 823,
     "detailQueueStart": 1,
     "freshDetailTasks": 1,
     "backlogDetailTasks": 0,
@@ -151,10 +151,10 @@
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 493,
+    "postedAtResolvedFromSearch": 495,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 82673,
+    "scanDurationMs": 81225,
     "cities": [
       {
         "city": "군포시",
@@ -167,7 +167,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 289,
-        "durationMs": 12353
+        "durationMs": 12771
       },
       {
         "city": "의왕시",
@@ -182,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 393,
-        "durationMs": 26161
+        "uniqueListings": 394,
+        "durationMs": 25804
       },
       {
         "city": "안양시",
@@ -200,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 370,
-        "durationMs": 35822
+        "uniqueListings": 371,
+        "durationMs": 35467
       },
       {
         "city": "과천시",
@@ -212,8 +212,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 241,
-        "durationMs": 6871
+        "uniqueListings": 264,
+        "durationMs": 6325
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 82681
+    "durationMs": 81233
   },
   "candidates": []
 }
