@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T12:53:01.336867Z",
+  "updatedAt": "2026-12-12T13:16:26.128883Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23901,6 +23901,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-m5%EC%B9%A9-16gb%EB%A9%94%EB%AA%A8%EB%A6%AC-512gb-42mebg21w4ba/",
       "firstAlertedAt": "2026-12-12T11:51:17.137314Z",
       "lastCandidateAt": "2026-12-12T11:51:17.137314Z"
+    },
+    "vutrqe8dtkho": {
+      "id": "vutrqe8dtkho",
+      "title": "HP 빅터스 16 4060 32GB / 512GB",
+      "price": 1100000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "내손1동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "32GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-12T12:57:22.324Z",
+      "url": "https://www.daangn.com/kr/buy-sell/hp-%EB%B9%85%ED%84%B0%EC%8A%A4-16-4060-32gb-512gb-vutrqe8dtkho/",
+      "firstAlertedAt": "2026-12-12T13:16:26.128883Z",
+      "lastCandidateAt": "2026-12-12T13:16:26.128883Z"
     }
   }
 }
