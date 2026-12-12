@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T00:33:12.104Z",
+  "generatedAt": "2026-12-12T00:40:41.545Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,32 +55,6 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%816-nt740vjk-%EB%85%B8%ED%8A%B8%EB%B6%81-xw9okmu9xhc3/",
-            "href": "/kr/buy-sell/%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%816-nt740vjk-%EB%85%B8%ED%8A%B8%EB%B6%81-xw9okmu9xhc3/",
-            "title": "(미개봉)삼성 갤럭시북6 NT740VJK 노트북",
-            "content": "삼성 갤럭시북6 모델이에요. 노트북 본체와 박스 구성품이 포함되어 있어요. 깔끔한 디자인의 최신 노트북을 찾으시는 분들에게 잘 어울려요.\n(미개봉)(미개봉)(미개봉)(미개봉)(미개봉)",
-            "price": "1200000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/eff6cded-bf20-4ec4-8ec8-931216c7877b.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-11T00:15:07.522Z",
-            "boostedAt": "2026-12-12T00:17:52.151Z",
-            "region": {
-              "name": "구운동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.2759924,
-                "longitude": 126.9704253
-              },
-              {
-                "latitude": 37.2759814,
-                "longitude": 126.9704963
-              }
-            ]
-          },
-          {
             "id": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%82%BC%EC%84%B1-%EC%85%80%EB%9F%AC%EB%A1%A0-6305-8gb-ram-240gb-ssd-15-6%EC%9D%B8%EC%B9%98-trqcq6wtc1d6/",
             "href": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%82%BC%EC%84%B1-%EC%85%80%EB%9F%AC%EB%A1%A0-6305-8gb-ram-240gb-ssd-15-6%EC%9D%B8%EC%B9%98-trqcq6wtc1d6/",
             "title": "(노트북) 삼성 셀러론 6305, 8GB RAM, 240GB SSD, 15.6인치",
@@ -123,17 +97,39 @@
                 "longitude": 128.3399827
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-14s-dk012au-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%9E%A8-12gb-xvhq72mm8rtb/",
+            "href": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-14s-dk012au-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%9E%A8-12gb-xvhq72mm8rtb/",
+            "title": "노트북 14s-dk012AU 화이트(램 12GB)",
+            "content": "노트북 14s-dk012AU 화이트\n실사용 1년 남짓 (생활기스 외 A급)\n\n그래픽과 CPU: 4코어 Ryzen 5 3500U(2.1~3.7GHz)에 Vega 8 그래픽을 쓰고, 사무용으로는 충분합니다.\n\n \nCPU : AMD Ryzen 5 3500U \nRAM : DDR4 12GB (8+4)\nSSD : 256GB \n화면 : 14인치 풀HD\n무게 : 1.4kg\n그래픽 : 베가 8\n밧데리 : 98% 성능\n윈도우11\nMS오피스2021, 한글2022 포함\n배터리 99%성능\n\n속도, 멀티태스킹, 오피스 포함 되어 있어서 \n값어치 충분 합니다.\n키보드 하자 전혀 없습니다.",
+            "price": "200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/8bf0ec43-1387-4d42-b494-4b5933216ab1.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-12T00:36:04.553Z",
+            "boostedAt": "2026-12-12T00:36:04.551Z",
+            "region": {
+              "name": "상계동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.668843,
+                "longitude": 127.082624
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-11T00:15:07.522Z\",\"boostedAt\":\"2026-12-12T00:17:52.151Z\",\"region\":{\"name\":\"구운동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-12T00:23:59.079Z\",\"boostedAt\":\"2026-12-12T00:23:59.069Z\",\"region\":{\"name\":\"목4동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-12T00:05:35.203Z\",\"boostedAt\":\"2026-12-12T00:05:35.202Z\",\"region\":{\"name\":\"북삼읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-12T00:36:04.553Z\",\"boostedAt\":\"2026-12-12T00:36:04.551Z\",\"region\":{\"name\":\"상계동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-12T00:22:05.856Z\",\"boostedAt\":\"2026-12-12T00:22:05.853Z\",\"region\":{\"name\":\"광명1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-11T23:44:14.363Z\",\"boostedAt\":\"2026-12-11T23:44:14.361Z\",\"region\":{\"name\":\"회현동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-11-26T06:54:54.945Z\",\"boostedAt\":\"2026-12-12T00:07:44.938Z\",\"region\":{\"name\":\"성연면\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":270,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"(미개봉)삼성 갤럭시북6 NT740VJK 노트북\",\"d",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":271,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"(노트북) 삼성 셀러론 6305, 8GB RAM, 24",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -141,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1327,
-    "globalUniqueListings": 509,
-    "duplicateListingsRemoved": 818,
-    "detailQueueStart": 26,
-    "freshDetailTasks": 26,
+    "searchUniqueListings": 1303,
+    "globalUniqueListings": 500,
+    "duplicateListingsRemoved": 803,
+    "detailQueueStart": 5,
+    "freshDetailTasks": 5,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 26,
-    "detailSucceeded": 26,
+    "detailRequestsExecuted": 5,
+    "detailSucceeded": 5,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 509,
+    "postedAtResolvedFromSearch": 500,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 3,
-    "scanDurationMs": 111609,
+    "candidateCount": 0,
+    "scanDurationMs": 84676,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 294,
-        "durationMs": 12778
+        "uniqueListings": 293,
+        "durationMs": 12140
       },
       {
         "city": "의왕시",
@@ -186,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 381,
-        "durationMs": 26284
+        "uniqueListings": 397,
+        "durationMs": 25721
       },
       {
         "city": "안양시",
@@ -204,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 389,
-        "durationMs": 35193
+        "uniqueListings": 370,
+        "durationMs": 35096
       },
       {
         "city": "과천시",
@@ -216,123 +212,17 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 263,
-        "durationMs": 6455
+        "uniqueListings": 243,
+        "durationMs": 6546
       }
     ],
-    "finalCandidateCount": 3,
+    "finalCandidateCount": 0,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 111616
+    "durationMs": 84683
   },
-  "candidates": [
-    {
-      "id": "95y71dbxh35x",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 1100000,
-      "priceDropPercent": null,
-      "city": "군포시",
-      "location": "오금동",
-      "regionPath": "경기도 군포시 오금동",
-      "title": "맥북에어 m3 13인치 16메모리 512GB 고급형 배터리100",
-      "modelHint": "맥북에어 m3 13인치 16메모리 512GB 고급형 배터리100",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": 16,
-      "ambiguousMemoryGB": null,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "16메모리",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": null,
-      "storageGB": null,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-11T23:58:29.581Z",
-      "boostedAt": "2026-12-11T23:58:29.580Z",
-      "status": "Ongoing",
-      "description": "1호선 금정역쪽 거래합니다 \n110만 급처해요\n\n박스만없습니다 \n삼성정품충전기랑 애플정품케이블 드립니다\n찍힘기스 없어요, 투명케이스는 사용감있어요\n배터리100% 사이클40회, 보증만료\n실사용 극히 적어요^^\n기존 8메모리256인데\n<16메모리 512저장용량 입니다>\n파우치 드려요",
-      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m3-13%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC-512gb-%EA%B3%A0%EA%B8%89%ED%98%95-%EB%B0%B0%ED%84%B0%EB%A6%AC100-95y71dbxh35x/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    },
-    {
-      "id": "drewiseb7zjm",
-      "changeType": "price_drop",
-      "previousPrice": 4800000,
-      "price": 4700000,
-      "priceDropPercent": 2.1,
-      "city": "안양시",
-      "location": "평촌동",
-      "regionPath": "경기도 안양시 동안구 평촌동",
-      "title": "애플 맥북 프로 16 M5 Pro 스페이스 블랙 48GB 1TB",
-      "modelHint": "애플 맥북 프로 16 M5 Pro 스페이스 블랙 48GB 1TB",
-      "cpuHint": "M5 Pro",
-      "cpuBaselinePass": null,
-      "gpuHint": "M5 Pro",
-      "vramGB": null,
-      "ramGB": 48,
-      "ambiguousMemoryGB": 48,
-      "hardwareReviewStatus": "PASS_RAM",
-      "ramEvidence": "RAM 48GB",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "48GB",
-      "storageGB": 1024,
-      "llmCapability": "WORK_DEV_RAM32",
-      "llmReason": "RAM 32GB 이상 확정 후보",
-      "specConfidence": "confirmed",
-      "postedAt": "2026-12-10T16:49:11.853Z",
-      "boostedAt": "2026-12-11T23:57:59.367Z",
-      "status": "Ongoing",
-      "description": "[미개봉] 맥북프로 16 M5 Pro (18C CPU 20C GPU)/48GB/1TB - 스페이스 블랙 [Z1MZ0006F]\n\n맥북프로 / 16인치 / M5 Pro칩 / 18C CPU, 20C GPU, 16C Neural Engine / RAM 48GB / SSD 1TB / 41cm Liquid Retina XDR 디스플레이 / 3456 x 2234 기본 해상도(254ppi) / Thunderbolt 5(USB-C) 포트 3개 / SDXC 카드 슬롯 / HDMI 포트 / 3.5mm 헤드폰 잭 / MagSafe 3 포트 / 백라이트 Magic Keyboard / 100V~240V AC / 2.14kg / 스페이스 블랙\n\n직거래만 가능.",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16-m5-pro-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-48gb-1tb-drewiseb7zjm/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    },
-    {
-      "id": "v3kzhus1kh8a",
-      "changeType": "price_drop",
-      "previousPrice": 4200000,
-      "price": 4100000,
-      "priceDropPercent": 2.4,
-      "city": "안양시",
-      "location": "평촌동",
-      "regionPath": "경기도 안양시 동안구 평촌동",
-      "title": "(미개봉)애플 맥북 프로 14 M5 Pro 15C,48gb,1tb",
-      "modelHint": "(미개봉)애플 맥북 프로 14 M5 Pro 15C,48gb,1tb",
-      "cpuHint": "M5 Pro",
-      "cpuBaselinePass": null,
-      "gpuHint": "M5 Pro",
-      "vramGB": null,
-      "ramGB": null,
-      "ambiguousMemoryGB": 48,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": null,
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": ",48gb",
-      "storageGB": null,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-10T16:57:28.725Z",
-      "boostedAt": "2026-12-11T23:57:10.771Z",
-      "status": "Ongoing",
-      "description": "[Apple] 2026 맥북프로 14 M5 Pro (15C CPU 16C GPU)/48GB/1TB - 스페이스 블랙 [Z1ML, MGDR4KH/A] [Z1ML001Y3, CTO 완제품]\n\n미개봉상태로 직거래만 가능합니다.",
-      "url": "https://www.daangn.com/kr/buy-sell/%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-14-m5-pro-15c-48gb-1tb-v3kzhus1kh8a/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    }
-  ]
+  "candidates": []
 }
