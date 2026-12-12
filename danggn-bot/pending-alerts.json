@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T03:52:46.874269Z",
+  "updatedAt": "2026-12-12T04:19:53.253971Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23651,6 +23651,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-t14s-gen5-%EB%85%B8%ED%8A%B8%EB%B6%81-d1dwkp44rxt6/",
       "firstAlertedAt": "2026-12-12T02:52:38.218551Z",
       "lastCandidateAt": "2026-12-12T02:52:38.218551Z"
+    },
+    "3fubtwef9geg": {
+      "id": "3fubtwef9geg",
+      "title": "HP 엔비 x360 컨버터블 2024년형 1TB 32GB RAM",
+      "price": 800000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "호계동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 32,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "32GB RAM",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "32GB",
+      "storageGB": null,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-12T04:03:42.289Z",
+      "url": "https://www.daangn.com/kr/buy-sell/hp-%EC%97%94%EB%B9%84-x360-%EC%BB%A8%EB%B2%84%ED%84%B0%EB%B8%94-2024%EB%85%84%ED%98%95-1tb-32gb-ram-3fubtwef9geg/",
+      "firstAlertedAt": "2026-12-12T04:19:53.253971Z",
+      "lastCandidateAt": "2026-12-12T04:19:53.253971Z"
+    },
+    "gvcyp9bydu4y": {
+      "id": "gvcyp9bydu4y",
+      "title": "맥북프로 16인치 M3 Pro",
+      "price": 2500000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "호계1동",
+      "cpuHint": "M3 Pro",
+      "gpuHint": "M3 Pro",
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 36,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "36gb",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-12T04:05:30.737Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-m3-pro-gvcyp9bydu4y/",
+      "firstAlertedAt": "2026-12-12T04:19:53.253971Z",
+      "lastCandidateAt": "2026-12-12T04:19:53.253971Z"
     }
   }
 }
