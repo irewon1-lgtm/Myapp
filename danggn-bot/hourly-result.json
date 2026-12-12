@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T01:34:40.476Z",
+  "generatedAt": "2026-12-12T01:52:52.280Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,12 +55,38 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%88%AC%EB%B6%80-%ED%94%84%EB%A1%9C-kmes1k983gg1/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%88%AC%EB%B6%80-%ED%94%84%EB%A1%9C-kmes1k983gg1/",
+            "title": "삼성 노투ㅂㅜㄱ 프로",
+            "content": "자세한 내용은 마지막 사진을 클릭해 주세요",
+            "price": "350000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/0196a5eb-faa6-4a92-9772-6977c7046c7a.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-12T01:45:36.706Z",
+            "boostedAt": "2026-12-12T01:45:36.706Z",
+            "region": {
+              "name": "구룡면"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 36.2657588,
+                "longitude": 126.8278852
+              },
+              {
+                "latitude": 36.0196149,
+                "longitude": 126.7101108
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%9D%B8%ED%85%94%EC%BD%94%EC%96%B4-i5-6200u-9euhrw74fz2j/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%9D%B8%ED%85%94%EC%BD%94%EC%96%B4-i5-6200u-9euhrw74fz2j/",
             "title": "삼성 노트북.인텔코어 i5-6200u.",
             "content": "인텔 코어 i5-6200U. 2.30Ghz.\nRam8.0GB.\nWindow10Pro.2018.\n사용기간1주일.거의 미사용.\n(올림픽준비 사무납품용 잔여pc)",
             "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/233e1af0-ef9d-4d30-9903-2af0ade1c115.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/0ce99e2a-850b-497e-9762-4c31872f2796.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
             "createdAt": "2026-12-12T01:30:17.523Z",
@@ -77,59 +103,37 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-11%EC%9D%B8%EC%B9%98-2015-ewdcjjx5xood/",
-            "href": "/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-11%EC%9D%B8%EC%B9%98-2015-ewdcjjx5xood/",
-            "title": "맥북에어 11인치 2015",
-            "content": "맥북에어 11인치 2015 판매합니다.\n사과에 불 들어오는 11인치 마지막 모델로 의미있는 제품이라 소장하려고 보관만 하다 잘 사용하실분이 쓰시는 것이 좋을것 같아 판매합니다.\n물건을 과하게 아끼는 성격이라 찍힘없이 상태 좋습니다.\n충전기도 실내에서만 사용했어서 깨끗하고 초기 비닐도 아직 붙어있습니다.\n\n모든 부품 정상작동하며 OS Big Sur로 초기화해서 드리겠습니다.\n\nSSD : 121GB \nRAM : 4GB\nCycle : 331\n\n네고는 정중히 사양합니다.\n거래는 길음역근처에서 가능합니다.",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797038789337a9819305e23d4081c10349353fe8349d9377bb6aec914a329a665f52f6e766fc0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-gram-14%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81%ED%8C%90%EB%A7%A4-1ik7nkpa6wbe/",
+            "href": "/kr/buy-sell/lg-gram-14%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81%ED%8C%90%EB%A7%A4-1ik7nkpa6wbe/",
+            "title": "LG Gram 14인치 노트북판매",
+            "content": "모델 14U40V-GR5CK\n프로세서. 인텔코어 5\n메모리. 8GB\n저장용량. 256GB\n운영체제. Windows 11 home 기본탑재\n디스플레이. 14형(35.5cm) WUXGA(1920x1200) IPS 패널\n무게및 배터리. 1.29kg/61.2Wh\n색상. 타이탄실버\n\n12/6일 구입한 새제품입니다. 포장은 뜯었으나 다시 재포장된 상태이고. 초기셋팅이 한번 되었습니다.",
+            "price": "900000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/179703944271945b58f56db1a9159a5f062499329735df84e4b97ca85b968da142ba25cef37f70.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-12T01:29:05.591Z",
-            "boostedAt": "2026-12-12T01:29:05.586Z",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-12T01:37:38.175Z",
+            "boostedAt": "2026-12-12T01:37:38.166Z",
             "region": {
-              "name": "길음제1동"
+              "name": "삼동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.6038003,
-                "longitude": 127.0234376
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt270e5j-k33d-%ED%99%94%EC%9D%B4%ED%8A%B8-z2bg11gsq5m6/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt270e5j-k33d-%ED%99%94%EC%9D%B4%ED%8A%B8-z2bg11gsq5m6/",
-            "title": "삼성 노트북 NT270E5J-K33D 화이트",
-            "content": "삼성 센스 시리즈 화이트 색상 노트북이에요. 인텔 코어 i3 프로세서와 8GB 램이 탑재되어 있어요. 깔끔한 디자인으로 가볍게 사용하기 좋아요.",
-            "price": "120000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/52df7797-05b2-4982-8f46-e7cb0fd88928.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-26T13:18:04.161Z",
-            "boostedAt": "2026-12-12T01:19:54.914Z",
-            "region": {
-              "name": "삼룡동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 36.7868033,
-                "longitude": 127.1673935
+                "latitude": 37.318564,
+                "longitude": 126.9648903
               }
             ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-12T01:45:36.706Z\",\"boostedAt\":\"2026-12-12T01:45:36.706Z\",\"region\":{\"name\":\"구룡면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-12T01:30:17.523Z\",\"boostedAt\":\"2026-12-12T01:30:17.521Z\",\"region\":{\"name\":\"배방읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-12T01:29:05.591Z\",\"boostedAt\":\"2026-12-12T01:29:05.586Z\",\"region\":{\"name\":\"길음제1동\"},\"category\":null,\"contentCo",
-          "createdAt\":\"2026-11-26T13:18:04.161Z\",\"boostedAt\":\"2026-12-12T01:19:54.914Z\",\"region\":{\"name\":\"삼룡동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-12T01:28:13.879Z\",\"boostedAt\":\"2026-12-12T01:28:13.876Z\",\"region\":{\"name\":\"중동\"},\"category\":null,\"contentCoord",
-          "createdAt\":\"2026-12-12T01:30:54.056Z\",\"boostedAt\":\"2026-12-12T01:30:54.056Z\",\"region\":{\"name\":\"금왕읍\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-12T01:37:38.175Z\",\"boostedAt\":\"2026-12-12T01:37:38.166Z\",\"region\":{\"name\":\"삼동\"},\"category\":null,\"contentCoord",
+          "createdAt\":\"2026-12-12T01:12:03.353Z\",\"boostedAt\":\"2026-12-12T01:12:03.352Z\",\"region\":{\"name\":\"중동\"},\"category\":null,\"contentCoord",
+          "createdAt\":\"2026-11-26T13:18:04.161Z\",\"boostedAt\":\"2026-12-12T01:19:54.914Z\",\"region\":{\"name\":\"삼룡동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":267,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북.인텔코어 i5-6200u.\",\"descri",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":267,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노투ㅂㅜㄱ 프로\",\"description\":\"자세",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1345,
-    "globalUniqueListings": 512,
-    "duplicateListingsRemoved": 833,
-    "detailQueueStart": 11,
-    "freshDetailTasks": 11,
+    "searchUniqueListings": 1331,
+    "globalUniqueListings": 509,
+    "duplicateListingsRemoved": 822,
+    "detailQueueStart": 20,
+    "freshDetailTasks": 20,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 11,
-    "detailSucceeded": 11,
+    "detailRequestsExecuted": 20,
+    "detailSucceeded": 20,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 512,
+    "postedAtResolvedFromSearch": 509,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 94118,
+    "candidateCount": 2,
+    "scanDurationMs": 104010,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 293,
-        "durationMs": 12718
+        "uniqueListings": 295,
+        "durationMs": 12472
       },
       {
         "city": "의왕시",
@@ -182,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 399,
-        "durationMs": 26407
+        "uniqueListings": 400,
+        "durationMs": 25537
       },
       {
         "city": "안양시",
@@ -200,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 390,
-        "durationMs": 35486
+        "uniqueListings": 373,
+        "durationMs": 35075
       },
       {
         "city": "과천시",
@@ -213,16 +217,87 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 263,
-        "durationMs": 6820
+        "durationMs": 7107
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 2,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 94122
+    "durationMs": 104017
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "9s9k9pk2zp8u",
+      "changeType": "price_drop",
+      "previousPrice": 1140000,
+      "price": 1100000,
+      "priceDropPercent": 3.5,
+      "city": "안양시",
+      "location": "안양2동",
+      "regionPath": "경기도 안양시 만안구 안양2동",
+      "title": "애플 맥북 프로 14 M1 Pro 16GB 실버 용량 1T",
+      "modelHint": "애플 맥북 프로 14 M1 Pro 16GB 실버 용량 1T",
+      "cpuHint": "M1 Pro",
+      "cpuBaselinePass": null,
+      "gpuHint": "M1 Pro",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-07T07:50:39.018Z",
+      "boostedAt": "2026-12-12T01:49:24.830Z",
+      "status": "Ongoing",
+      "description": "애플 M1 Pro 칩이 탑재된 맥북 프로 14인치 모델이에요. 16GB 메모리와 Liquid Retina XDR 디스플레이를 갖추고 있어요. 제품 박스와 구성품이 함께 포함되어 있어요. 전문적인 작업에도 활용하기 좋은 모델이에요.\n맥북 본체, 박스, 충전기있습니다 \n케이블은 없어요",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-14-m1-pro-16gb-%EC%8B%A4%EB%B2%84-%EC%9A%A9%EB%9F%89-1t-9s9k9pk2zp8u/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "r5i96vo22v7b",
+      "changeType": "price_drop",
+      "previousPrice": 500000,
+      "price": 400000,
+      "priceDropPercent": 20,
+      "city": "안양시",
+      "location": "안양동",
+      "regionPath": "경기도 안양시 동안구 안양동",
+      "title": "Dell G5 15 게이밍 노트북 i7 RTX2070",
+      "modelHint": "Dell G5 15 게이밍 노트북 i7 RTX2070",
+      "cpuHint": "i7-8750H",
+      "cpuBaselinePass": null,
+      "gpuHint": "RTX2070",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB RAM",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-11T12:23:43.746Z",
+      "boostedAt": "2026-12-11T12:23:43.743Z",
+      "status": "Ongoing",
+      "description": "Intel i7-8750H 프로세서와 NVIDIA GeForce RTX 2070 그래픽 카드가 탑재된 모델이에요. 16GB RAM과 1.38TB의 넉넉한 저장 공간을 갖추고 있어요. 고사양 게임이나 작업용으로 활용하기 좋아요.",
+      "url": "https://www.daangn.com/kr/buy-sell/dell-g5-15-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-rtx2070-r5i96vo22v7b/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
