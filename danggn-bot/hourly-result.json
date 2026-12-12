@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T08:35:55.460Z",
+  "generatedAt": "2026-12-12T08:51:28.574Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,28 +55,6 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r5h-%ED%99%94%EC%9D%B4%ED%8A%B8-15-6%EC%9D%B8%EC%B9%98-pdu188ffw2ao/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r5h-%ED%99%94%EC%9D%B4%ED%8A%B8-15-6%EC%9D%B8%EC%B9%98-pdu188ffw2ao/",
-            "title": "삼성 노트북 NT500R5H 화이트 15.6인치",
-            "content": "삼성 NT500R5H 모델 화이트 색상이에요. 노트북 본체와 무선 마우스, 15.6인치 전용 파우치가 함께 구성되어 있어요. 깔끔한 디자인으로 어디서든 사용하기 좋아요. 가벼운 작업용으로 활용하기 적합해요.",
-            "price": "130000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/2f7abff4-8e88-4a58-9f01-646fff2884d6.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-12T08:30:51.847Z",
-            "boostedAt": "2026-12-12T08:30:51.845Z",
-            "region": {
-              "name": "동내면"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.8393411,
-                "longitude": 127.7534749
-              }
-            ]
-          },
-          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%815-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-%EC%B6%A9%EC%A0%84%EA%B8%B0-%ED%8F%AC%ED%95%A8-219dm5qrdj8r/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%815-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-%EC%B6%A9%EC%A0%84%EA%B8%B0-%ED%8F%AC%ED%95%A8-219dm5qrdj8r/",
             "title": "삼성 노트북5 판매합니다 (충전기 포함)",
@@ -95,6 +73,28 @@
               {
                 "latitude": 35.9801974,
                 "longitude": 129.4091385
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r5h-%ED%99%94%EC%9D%B4%ED%8A%B8-15-6%EC%9D%B8%EC%B9%98-pdu188ffw2ao/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r5h-%ED%99%94%EC%9D%B4%ED%8A%B8-15-6%EC%9D%B8%EC%B9%98-pdu188ffw2ao/",
+            "title": "삼성 노트북 NT500R5H 화이트 15.6인치",
+            "content": "삼성 NT500R5H 모델 화이트 색상이에요. 노트북 본체와 무선 마우스, 15.6인치 전용 파우치가 함께 구성되어 있어요. 깔끔한 디자인으로 어디서든 사용하기 좋아요. 가벼운 작업용으로 활용하기 적합해요.",
+            "price": "130000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/2f7abff4-8e88-4a58-9f01-646fff2884d6.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-12T08:30:51.847Z",
+            "boostedAt": "2026-12-12T08:30:51.845Z",
+            "region": {
+              "name": "동내면"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.8393411,
+                "longitude": 127.7534749
               }
             ]
           },
@@ -122,14 +122,14 @@
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-12T08:30:51.847Z\",\"boostedAt\":\"2026-12-12T08:30:51.845Z\",\"region\":{\"name\":\"동내면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-12T08:32:25.468Z\",\"boostedAt\":\"2026-12-12T08:32:25.454Z\",\"region\":{\"name\":\"오천읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-12T08:30:51.847Z\",\"boostedAt\":\"2026-12-12T08:30:51.845Z\",\"region\":{\"name\":\"동내면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-12T07:54:59.126Z\",\"boostedAt\":\"2026-12-12T07:54:59.123Z\",\"region\":{\"name\":\"갈매동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-12T08:33:13.291Z\",\"boostedAt\":\"2026-12-12T08:33:13.290Z\",\"region\":{\"name\":\"동탄5동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-11-28T12:03:44.544Z\",\"boostedAt\":\"2026-12-12T08:21:02.582Z\",\"region\":{\"name\":\"화산동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-12T07:46:12.307Z\",\"boostedAt\":\"2026-12-12T07:46:12.300Z\",\"region\":{\"name\":\"산본1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-11-21T05:20:04.282Z\",\"boostedAt\":\"2026-12-12T08:13:44.684Z\",\"region\":{\"name\":\"방배본동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":266,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 NT500R5H 화이트 15.6인치\",\"d",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":264,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북5 판매합니다 (충전기 포함)\",\"descr",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1295,
-    "globalUniqueListings": 504,
-    "duplicateListingsRemoved": 791,
-    "detailQueueStart": 12,
-    "freshDetailTasks": 12,
+    "searchUniqueListings": 1348,
+    "globalUniqueListings": 530,
+    "duplicateListingsRemoved": 818,
+    "detailQueueStart": 10,
+    "freshDetailTasks": 10,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 12,
-    "detailSucceeded": 12,
+    "detailRequestsExecuted": 10,
+    "detailSucceeded": 10,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 504,
+    "postedAtResolvedFromSearch": 530,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 93836,
+    "scanDurationMs": 90912,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 293,
-        "durationMs": 12224
+        "uniqueListings": 292,
+        "durationMs": 12345
       },
       {
         "city": "의왕시",
@@ -182,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 381,
-        "durationMs": 25850
+        "uniqueListings": 397,
+        "durationMs": 25826
       },
       {
         "city": "안양시",
@@ -200,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 379,
-        "durationMs": 35071
+        "uniqueListings": 395,
+        "durationMs": 35040
       },
       {
         "city": "과천시",
@@ -212,8 +212,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 242,
-        "durationMs": 6604
+        "uniqueListings": 264,
+        "durationMs": 6344
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 93842
+    "durationMs": 90917
   },
   "candidates": []
 }
