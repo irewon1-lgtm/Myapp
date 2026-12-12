@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T23:51:14.679643Z",
+  "updatedAt": "2026-12-12T00:33:12.173668Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23030,9 +23030,9 @@
     "drewiseb7zjm": {
       "id": "drewiseb7zjm",
       "title": "애플 맥북 프로 16 M5 Pro 스페이스 블랙 48GB 1TB",
-      "price": 4800000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 4700000,
+      "previousPrice": 4800000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "평촌동",
       "cpuHint": "M5 Pro",
@@ -23050,14 +23050,14 @@
       "postedAt": "2026-12-10T16:49:11.853Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16-m5-pro-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-48gb-1tb-drewiseb7zjm/",
       "firstAlertedAt": "2026-12-10T17:22:53.538300Z",
-      "lastCandidateAt": "2026-12-10T17:22:53.538300Z"
+      "lastCandidateAt": "2026-12-12T00:33:12.173668Z"
     },
     "v3kzhus1kh8a": {
       "id": "v3kzhus1kh8a",
       "title": "(미개봉)애플 맥북 프로 14 M5 Pro 15C,48gb,1tb",
-      "price": 4200000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 4100000,
+      "previousPrice": 4200000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "평촌동",
       "cpuHint": "M5 Pro",
@@ -23075,7 +23075,7 @@
       "postedAt": "2026-12-10T16:57:28.725Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-14-m5-pro-15c-48gb-1tb-v3kzhus1kh8a/",
       "firstAlertedAt": "2026-12-10T17:22:53.538300Z",
-      "lastCandidateAt": "2026-12-10T17:22:53.538300Z"
+      "lastCandidateAt": "2026-12-12T00:33:12.173668Z"
     },
     "66qmyqn6vvwi": {
       "id": "66qmyqn6vvwi",
@@ -23576,6 +23576,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C16-m5-proled-xdr-48g-1tb-%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%83%88%EC%A0%9C%ED%92%88-njgzqa1kpv65/",
       "firstAlertedAt": "2026-12-11T16:20:13.521401Z",
       "lastCandidateAt": "2026-12-11T16:20:13.521401Z"
+    },
+    "95y71dbxh35x": {
+      "id": "95y71dbxh35x",
+      "title": "맥북에어 m3 13인치 16메모리 512GB 고급형 배터리100",
+      "price": 1100000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "오금동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-11T23:58:29.581Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m3-13%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC-512gb-%EA%B3%A0%EA%B8%89%ED%98%95-%EB%B0%B0%ED%84%B0%EB%A6%AC100-95y71dbxh35x/",
+      "firstAlertedAt": "2026-12-12T00:33:12.173668Z",
+      "lastCandidateAt": "2026-12-12T00:33:12.173668Z"
     }
   }
 }
