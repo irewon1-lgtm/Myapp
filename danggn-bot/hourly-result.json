@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:51:24.902Z",
+  "generatedAt": "2026-12-12T23:15:05.504Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,32 +55,6 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/asus-l200h-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-ux5g2ak7fpm4/",
-            "href": "/kr/buy-sell/asus-l200h-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-ux5g2ak7fpm4/",
-            "title": "ASUS L200H 노트북 블랙",
-            "content": "ASUS L200H 모델 노트북이에요.\n블랙 색상의 깔끔한 디자인이에요.\n가벼운 용도로 사용하기 적합해요.\n컴퓨터 입문용이나 서브용으로 추천드려요.",
-            "price": "40000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/063382f1-3511-4ab9-b8e6-30388f4c359d.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-12T22:14:06.280Z",
-            "boostedAt": "2026-12-12T22:14:06.278Z",
-            "region": {
-              "name": "안양동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4110911,
-                "longitude": 126.9659373
-              },
-              {
-                "latitude": 37.3939017,
-                "longitude": 126.9251229
-              }
-            ]
-          },
-          {
             "id": "/kr/buy-sell/lg-15u34-%EB%85%B8%ED%8A%B8%EB%B6%81-15%EC%9D%B8%EC%B9%98-tsyg5vhspcbr/",
             "href": "/kr/buy-sell/lg-15u34-%EB%85%B8%ED%8A%B8%EB%B6%81-15%EC%9D%B8%EC%B9%98-tsyg5vhspcbr/",
             "title": "LG 15U34 노트북 15인치",
@@ -123,17 +97,39 @@
                 "longitude": 126.7008583
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r5w-%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%8C%9D%EB%8B%88%EB%8B%A4-qykpr1s38nz2/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r5w-%ED%99%94%EC%9D%B4%ED%8A%B8-%ED%8C%9D%EB%8B%88%EB%8B%A4-qykpr1s38nz2/",
+            "title": "삼성 노트북 NT500R5W 화이트 팝니다",
+            "content": "삼성 노트북 NT500R5W  15.6인치 모델이에요.\nIntel Core i3-7100U CPU와 DDR4 8GB RAM, SSD 128gb 을 탑재하고 있어요. \n부팅 및 작업 원활하게 진행됩니다 \n윈도우10 한글과 엑셀 설치되어있어요\n본체와 어댑터 구성입니다\n흠집이나 기스같은거 없이 깨끗이 사용했어요\n깔끔한 화이트 색상이라 어디서든 사용하기 좋아요. ",
+            "price": "180000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/e33f61b4-a97a-4afd-8992-e1260453e45a.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-12T14:28:41.253Z",
+            "boostedAt": "2026-12-12T14:28:41.251Z",
+            "region": {
+              "name": "양정동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.5508954,
+                "longitude": 129.3805918
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-12T22:14:06.280Z\",\"boostedAt\":\"2026-12-12T22:14:06.278Z\",\"region\":{\"name\":\"안양동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-11T02:58:15.772Z\",\"boostedAt\":\"2026-12-11T02:58:15.771Z\",\"region\":{\"name\":\"둔내면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-12T14:16:58.249Z\",\"boostedAt\":\"2026-12-12T14:16:58.224Z\",\"region\":{\"name\":\"거북섬동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-12T18:21:28.307Z\",\"boostedAt\":\"2026-12-12T18:21:28.305Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-12T11:38:31.630Z\",\"boostedAt\":\"2026-12-12T11:38:31.627Z\",\"region\":{\"name\":\"부림동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-12T14:28:41.253Z\",\"boostedAt\":\"2026-12-12T14:28:41.251Z\",\"region\":{\"name\":\"양정동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-12T11:38:31.630Z\",\"boostedAt\":\"2026-12-12T11:38:31.627Z\",\"region\":{\"name\":\"부림동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-12T18:21:28.307Z\",\"boostedAt\":\"2026-12-12T18:21:28.305Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":255,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"ASUS L200H 노트북 블랙\",\"descriptio",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":254,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 15U34 노트북 15인치\",\"descriptio",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -141,9 +137,9 @@
         ]
       }
     },
-    "searchUniqueListings": 1321,
-    "globalUniqueListings": 498,
-    "duplicateListingsRemoved": 823,
+    "searchUniqueListings": 1374,
+    "globalUniqueListings": 548,
+    "duplicateListingsRemoved": 826,
     "detailQueueStart": 0,
     "freshDetailTasks": 0,
     "backlogDetailTasks": 0,
@@ -155,10 +151,10 @@
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 498,
+    "postedAtResolvedFromSearch": 548,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 80823,
+    "scanDurationMs": 80320,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 293,
-        "durationMs": 12682
+        "uniqueListings": 296,
+        "durationMs": 12575
       },
       {
         "city": "의왕시",
@@ -186,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 394,
-        "durationMs": 25996
+        "uniqueListings": 404,
+        "durationMs": 25580
       },
       {
         "city": "안양시",
@@ -204,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 369,
-        "durationMs": 35493
+        "uniqueListings": 409,
+        "durationMs": 35420
       },
       {
         "city": "과천시",
@@ -217,7 +213,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 265,
-        "durationMs": 6410
+        "durationMs": 6522
       }
     ],
     "finalCandidateCount": 0,
@@ -226,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 80831
+    "durationMs": 80327
   },
   "candidates": []
 }
