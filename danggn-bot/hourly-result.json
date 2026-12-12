@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T20:51:20.757Z",
+  "generatedAt": "2026-12-12T21:15:38.796Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -99,28 +99,28 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%816-nt740vjk-%EA%B7%B8%EB%A0%88%EC%9D%B4-kqxnif8j435w/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%816-nt740vjk-%EA%B7%B8%EB%A0%88%EC%9D%B4-kqxnif8j435w/",
-            "title": "삼성 갤럭시북6 NT740VJK 그레이",
-            "content": "인텔 코어 프로세서와 8GB 램이 탑재된 갤럭시북6 모델이에요. 256GB SSD와 35.6cm 디스플레이를 갖추고 있어요. 제품 박스와 구성품이 함께 포함되어 있어요. 가볍고 깔끔한 디자인으로 일상 업무용으로 활용하기 좋아요.",
-            "price": "1300000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/093da179-46f4-4031-a308-f7cc99cf8cb9.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-120s-14iap-%EA%B7%B8%EB%A0%88%EC%9D%B4-pxnfkohvq9xb/",
+            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-120s-14iap-%EA%B7%B8%EB%A0%88%EC%9D%B4-pxnfkohvq9xb/",
+            "title": "레노버 아이디어패드 120S-14IAP 그레이",
+            "content": "레노버 아이디어패드 120S 모델이에요. 깔끔한 그레이 색상에 인텔 프로세서가 탑재되어 있어요. 노트북 본체 구성이에요. 가벼운 용도로 사용하기 적합해요.",
+            "price": "100000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/b94f3e83-5c58-4c68-a36a-1d14619c3bc2.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-12T20:06:10.669Z",
-            "boostedAt": "2026-12-12T20:06:10.669Z",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-07T04:51:27.066Z",
+            "boostedAt": "2026-12-12T20:48:43.958Z",
             "region": {
-              "name": "정자동"
+              "name": "아라동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.2759685,
-                "longitude": 126.9704377
+                "latitude": 33.4494895,
+                "longitude": 126.5605888
               },
               {
-                "latitude": 37.276037,
-                "longitude": 126.9704659
+                "latitude": 33.4494895,
+                "longitude": 126.5605888
               }
             ]
           }
@@ -128,12 +128,12 @@
         "dateFieldSnippets": [
           "createdAt\":\"2026-12-12T20:08:38.206Z\",\"boostedAt\":\"2026-12-12T20:08:38.204Z\",\"region\":{\"name\":\"외동\"},\"category\":null,\"contentCoord",
           "createdAt\":\"2026-12-12T20:39:19.161Z\",\"boostedAt\":\"2026-12-12T20:39:19.159Z\",\"region\":{\"name\":\"용문면\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-12T20:06:10.669Z\",\"boostedAt\":\"2026-12-12T20:06:10.669Z\",\"region\":{\"name\":\"정자동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-10-27T00:38:02.187Z\",\"boostedAt\":\"2026-12-12T16:10:30.228Z\",\"region\":{\"name\":\"신암1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-07T04:51:27.066Z\",\"boostedAt\":\"2026-12-12T20:48:43.958Z\",\"region\":{\"name\":\"아라동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-12T14:16:58.249Z\",\"boostedAt\":\"2026-12-12T14:16:58.224Z\",\"region\":{\"name\":\"거북섬동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-12T18:21:28.307Z\",\"boostedAt\":\"2026-12-12T18:21:28.305Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":258,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 NT370E5L 블랙\",\"descripti",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":256,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 NT370E5L 블랙\",\"descripti",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -141,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1379,
-    "globalUniqueListings": 552,
-    "duplicateListingsRemoved": 827,
-    "detailQueueStart": 3,
-    "freshDetailTasks": 3,
+    "searchUniqueListings": 1299,
+    "globalUniqueListings": 500,
+    "duplicateListingsRemoved": 799,
+    "detailQueueStart": 2,
+    "freshDetailTasks": 2,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 3,
-    "detailSucceeded": 3,
+    "detailRequestsExecuted": 2,
+    "detailSucceeded": 2,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 552,
+    "postedAtResolvedFromSearch": 500,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 84983,
+    "scanDurationMs": 80086,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 294,
-        "durationMs": 12802
+        "uniqueListings": 295,
+        "durationMs": 12033
       },
       {
         "city": "의왕시",
@@ -186,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 399,
-        "durationMs": 26052
+        "uniqueListings": 391,
+        "durationMs": 25223
       },
       {
         "city": "안양시",
@@ -204,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 422,
-        "durationMs": 35548
+        "uniqueListings": 376,
+        "durationMs": 34948
       },
       {
         "city": "과천시",
@@ -216,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 264,
-        "durationMs": 6889
+        "uniqueListings": 237,
+        "durationMs": 6209
       }
     ],
     "finalCandidateCount": 0,
@@ -226,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 84991
+    "durationMs": 80093
   },
   "candidates": []
 }
