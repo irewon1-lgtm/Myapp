@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T11:31:18.220Z",
+  "generatedAt": "2026-12-13T11:51:26.255Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,85 +55,89 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/2017%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-2-2-i7-8gb-128gb-ctdzwrc6yofg/",
-            "href": "/kr/buy-sell/2017%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-2-2-i7-8gb-128gb-ctdzwrc6yofg/",
-            "title": "2017맥북에어 2.2 i7 8gb 128gb",
-            "content": "2017맥북 에어입니다. 케이스 착용하고 사용해서 깨끗한 외관을 보여줍니다. 전체적인 사양은 사진에 나와있고, 배터리 사이클도 적은편입니다",
-            "price": "230000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797161062590bee3ca020e0827189cad290d269788eb67308fc1aa32f7e28b6793e5166a91990.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B0%80%EC%A0%95%EC%9A%A9-%EC%82%AC%EB%AC%B4%EC%9A%A9-%EB%B0%B0%ED%84%B0%EB%A6%ACx-16vugjqwyx6h/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B0%80%EC%A0%95%EC%9A%A9-%EC%82%AC%EB%AC%B4%EC%9A%A9-%EB%B0%B0%ED%84%B0%EB%A6%ACx-16vugjqwyx6h/",
+            "title": "삼성 노트북 가정용&사무용(배터리x)",
+            "content": "CPU : Intel Core i5-3210M\nRAM : 8.00GB\nSSD : 500GB \n\n마이크로오피스 2010, 한글 2014 설치되어 있습니다.\n\n배터리 제거 제품이라 어댑터 연결하고 사용하셔야 합니다.\n\n배터리 구매 부착하여 사용 가능합니다.",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797161963030375a836c0db69d0901874936c10b19a205cc63bb22042a0d437d07502bb84c630.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-13T11:28:55.571Z",
-            "boostedAt": "2026-12-13T11:28:55.571Z",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-13T11:44:01.213Z",
+            "boostedAt": "2026-12-13T11:44:01.212Z",
             "region": {
-              "name": "신봉동"
+              "name": "삼승면"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.3324149,
-                "longitude": 127.0658786
+                "latitude": 36.4262151,
+                "longitude": 127.739508
               },
               {
-                "latitude": 37.4813607,
-                "longitude": 127.0401422
+                "latitude": 35.1609167,
+                "longitude": 129.0287147
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/lg-14%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-qbi1u7dvdnw7/",
-            "href": "/kr/buy-sell/lg-14%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-qbi1u7dvdnw7/",
-            "title": "LG 14그램 화이트 노트북",
-            "content": "깔끔한 화이트 컬러의 LG 14그램 노트북이에요. \n\ni5 프로세서와 8GB RAM을 탑재하여 문서 작업이나 영상 시청에 적합해요. \n\n가벼운 무게로 휴대하기 편리한 모델이에요.\n\n사용감은 있습니다. \n\n충전기, 마우스 드릴게요!\n\n가격은 조절 가능합니다.",
-            "price": "180000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/b906dbea-5966-4f4e-9887-32c6bd27f35f.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-914bd1goqskx/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-914bd1goqskx/",
+            "title": "삼성 노트북 팝니다!",
+            "content": "예전에 구입했던 삼성 노트북 판매합니다!\n\n윈도우 11 프로구요, 8RAN에 237GB입니다!!\n\n아탑타 (충전기)랑 유선 로지텍 마우스 함께 드립니다!!\n\n초경량이어서 엄청 가볍고 야외에서 사용하기 좋은 제품입니다!! 저장 공간이랑 램도 넉넉해서 문서 작성 많이 하시는 분께 추천드려요!! 전체적으로 사양 좋은 제품입니다!\n\n하자\n\n노트북 가운데에 흰 멍이 있는데 잘 안 보여요!! \n(검한 화면에서만 좀 보임!!) \n그리고 오른쪽에 녹색으로 물든 곳이 있는데 이것도 잘 안 보여요!! \n(흰 배경 아니면 잘 안 보임!!)\n마지막으로 노트북 바닥면에 눌림(구김) 있는데 사용할 때는 지장 없고 바닥은 거의 뭐 안 보듯이 해서 괜찮습니다!",
+            "price": "178000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797162137819f75ce98e738363b9335979f43b51b31ac4a256650899ed7613c362e72c94843d0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-13T08:41:20.984Z",
-            "boostedAt": "2026-12-13T08:41:20.981Z",
+            "createdAt": "2026-12-13T11:42:57.618Z",
+            "boostedAt": "2026-12-13T11:42:57.618Z",
             "region": {
-              "name": "반송동"
+              "name": "명천동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.2274919,
-                "longitude": 129.1583645
+                "latitude": 36.3412696,
+                "longitude": 126.6088718
+              },
+              {
+                "latitude": 36.3410102,
+                "longitude": 126.6095902
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/%EA%B8%89%EC%B2%98-lg-%EA%B7%B8%EB%9E%A8-15%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-15zd960-gx30k-%EB%B0%B0%ED%84%B0%EB%A6%AC-11%EC%9B%94-%EA%B5%90%EC%B2%B4-xavwoxde7rfh/",
-            "href": "/kr/buy-sell/%EA%B8%89%EC%B2%98-lg-%EA%B7%B8%EB%9E%A8-15%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-15zd960-gx30k-%EB%B0%B0%ED%84%B0%EB%A6%AC-11%EC%9B%94-%EA%B5%90%EC%B2%B4-xavwoxde7rfh/",
-            "title": "(급처)LG 그램 15인치 노트북 15ZD960-GX30K(배터리 11월 교체)",
-            "content": "LG 그램 15.6인치 초경량 노트북 / RAM 8GB / 고용량 배터리 호환품 교체(26년 11월)\n\n당시 140만원 정도 줬네요. 가벼운게 짱입니다\n\n노트북 업그레이드 예정으로 기존에 사용하던 LG 그램 판매합니다.\n최근 42,700원을 들여 고용량 6,000mAh 신품 호환 배터리로 교체했습니다. 배터리 구매 내역 및 배터리 리포트 인증 가능합니다.\n\n■ 상세 사양\n- 모델명 : LG 그램 15ZD960-GX30K\n- CPU : 인텔 코어 i3-6100U (2.30GHz)\n- RAM : 8GB\n- SSD : 인텔 180GB\n- 그래픽 : Intel HD Graphics 520\n- 화면 : 15.6인치 FHD (1920×1080)\n- 무게 : 약 980g\n- 운영체제 : Windows 10 Pro 64비트\n- 연식 : 2016년형\n\n■ 배터리 상태 (2026.12.12 기준)\n- 고용량 6,000mAh 신품 호환 배터리 교체\n- 배터리 설계 용량 대비 약 120%\n- 최대 충전 용량 : 44,290mWh\n- 충·방전 사이클 : 단 3회\n- 완충 시 평균 예상 사용시간 : 약 3시간 34분\n- 기존 설계 용량 대비 예상 사용시간 약 39분 증가\n※ 윈도우 배터리 리포트 기준이며 실제 사용시간은 사용 환경에 따라 달라질 수 있습니다.\n\n■ 제품 장점\n- 15.6인치 대화면에도 1kg 미만의 초경량 노트북\n- 최근 배터리 교체로 휴대 사용에 유리\n- RAM 8GB 및 SSD 탑재\n- 인터넷 검색, 유튜브, 한글, 엑셀, PPT 등 기본적인 작업에 적합\n학생용, 사무용, 인강용, 휴대용 서브 노트북으로 추천합니다.\n\n■ 구성품\n- 노트북, 충전기 \n\n연식이 있는 중고 제품인 만큼 직거래 시 직접 확인하시고 구매하시면 됩니다.\n\n이게 원도우 미포함버전이라 지금은 미인증 원도우10 깔려있어요. 직접 깔아서 쓰시면되요. \n\n저는 그냥 잘 썼어요\n\n구리 갈매동 직거래 희망합니다.\n할인 이미 했습니다.\n\n편하게 문의 주세요. ^^",
-            "price": "200000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/5368c99f-e3fa-4003-b08d-eda6cfae748d.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EB%8F%84%EC%8B%9C%EB%B0%94-satellite-l650-%EB%85%B8%ED%8A%B8%EB%B6%81-81rg3dzxwm2y/",
+            "href": "/kr/buy-sell/%EB%8F%84%EC%8B%9C%EB%B0%94-satellite-l650-%EB%85%B8%ED%8A%B8%EB%B6%81-81rg3dzxwm2y/",
+            "title": "도시바 Satellite L650 노트북",
+            "content": "도시바(TOSHIBA) Satellite L650 노트북 판매합니다.\n\n📌 제품 사양\n\n- 모델명: PSK2KG-016003\n- CPU: Intel Core i3 M370 (2.40GHz)\n- RAM: 2GB\n- HDD: 640GB\n- 운영체제: Windows 10 Home (64비트)\n- Windows 7에서 Windows 10으로 변경 설치\n- Windows 10 버전: 22H2\n\n📦 구성품\n\n- 노트북 본체\n- 전용 충전기\n- 노트북 휴대용 가방\n\n📌 제품 상태\n\n- 외관은 전체적으로 깨끗하고 상태 좋습니다.\n- 충전기를 연결하면 정상적으로 사용할 수 있습니다.\n- 단, 배터리가 고장 나서 배터리를 분리한 상태로 사용해야 합니다.\n- 배터리 충전 및 단독 사용은 불가능합니다.\n\n노트북, 충전기, 가방까지 모두 함께 드립니다.\n\n구매 전 제품 상태와 사진을 충분히 확인해 주세요.\n\n중고 거래 특성상 구매 후 반품 및 환불은 불가능합니다.\n\n필요하신 분 편하게 연락 주세요. 😊",
+            "price": "50000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/c816520f-f8e2-40db-b61f-4b1b78ecfc27.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-13T08:45:00.160Z",
-            "boostedAt": "2026-12-13T08:45:00.156Z",
+            "createdAt": "2026-12-13T11:47:53.727Z",
+            "boostedAt": "2026-12-13T11:47:53.726Z",
             "region": {
-              "name": "갈매동"
+              "name": "양평읍"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.6328431,
-                "longitude": 127.1207679
+                "latitude": 37.5071936,
+                "longitude": 127.4963918
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-13T11:28:55.571Z\",\"boostedAt\":\"2026-12-13T11:28:55.571Z\",\"region\":{\"name\":\"신봉동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-13T08:41:20.984Z\",\"boostedAt\":\"2026-12-13T08:41:20.981Z\",\"region\":{\"name\":\"반송동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-13T08:45:00.160Z\",\"boostedAt\":\"2026-12-13T08:45:00.156Z\",\"region\":{\"name\":\"갈매동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-06T11:02:04.183Z\",\"boostedAt\":\"2026-12-13T11:06:09.798Z\",\"region\":{\"name\":\"금정동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-11T00:59:40.589Z\",\"boostedAt\":\"2026-12-13T10:58:55.889Z\",\"region\":{\"name\":\"빛가람동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-13T11:44:01.213Z\",\"boostedAt\":\"2026-12-13T11:44:01.212Z\",\"region\":{\"name\":\"삼승면\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-13T11:42:57.618Z\",\"boostedAt\":\"2026-12-13T11:42:57.618Z\",\"region\":{\"name\":\"명천동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-13T11:47:53.727Z\",\"boostedAt\":\"2026-12-13T11:47:53.726Z\",\"region\":{\"name\":\"양평읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-10-10T22:54:33.172Z\",\"boostedAt\":\"2026-12-13T11:49:48.426Z\",\"region\":{\"name\":\"향남읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-13T08:41:20.984Z\",\"boostedAt\":\"2026-12-13T08:41:20.981Z\",\"region\":{\"name\":\"반송동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":263,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"2017맥북에어 2.2 i7 8gb 128gb\",\"de",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":264,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 가정용\\u0026사무용(배터리x)\",\"de",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -141,24 +145,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1338,
-    "globalUniqueListings": 525,
-    "duplicateListingsRemoved": 813,
-    "detailQueueStart": 6,
-    "freshDetailTasks": 6,
+    "searchUniqueListings": 1378,
+    "globalUniqueListings": 553,
+    "duplicateListingsRemoved": 825,
+    "detailQueueStart": 14,
+    "freshDetailTasks": 14,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 6,
-    "detailSucceeded": 6,
+    "detailRequestsExecuted": 14,
+    "detailSucceeded": 14,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 525,
+    "postedAtResolvedFromSearch": 553,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 89113,
+    "scanDurationMs": 97152,
     "cities": [
       {
         "city": "군포시",
@@ -171,7 +175,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 293,
-        "durationMs": 13362
+        "durationMs": 12411
       },
       {
         "city": "의왕시",
@@ -186,8 +190,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 395,
-        "durationMs": 26319
+        "uniqueListings": 403,
+        "durationMs": 26136
       },
       {
         "city": "안양시",
@@ -204,8 +208,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 385,
-        "durationMs": 35724
+        "uniqueListings": 417,
+        "durationMs": 35586
       },
       {
         "city": "과천시",
@@ -217,7 +221,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 265,
-        "durationMs": 6921
+        "durationMs": 6262
       }
     ],
     "finalCandidateCount": 0,
@@ -226,7 +230,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 89120
+    "durationMs": 97160
   },
   "candidates": []
 }
