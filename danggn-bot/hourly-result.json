@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T18:51:03.292Z",
+  "generatedAt": "2026-12-13T19:14:36.748Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,24 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EB%8F%84%EC%8B%9C%EB%B0%94-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-2430m-4gb-ram-%EB%B0%B0%ED%84%B0%EB%A6%AC-%ED%83%88%EA%B1%B0-6x3kcbdz4ivz/",
-            "href": "/kr/buy-sell/%EB%8F%84%EC%8B%9C%EB%B0%94-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-2430m-4gb-ram-%EB%B0%B0%ED%84%B0%EB%A6%AC-%ED%83%88%EA%B1%B0-6x3kcbdz4ivz/",
-            "title": "도시바 노트북 i5-2430M 4GB RAM(배터리 탈거)",
-            "content": "안녕하세요! 도시바 노트북 판매해요. 인텔 코어 i5-2430M 프로세서와 4GB RAM을 탑재, wd 120gssd,  기본적인 작업에 충분한 성능을 제공합니다.유튜브 인강 시청용.  윈도우 10 pro 64bit 설치되어 있어 바로 사용 가능해요. 사진에서 보시는 것처럼 깔끔한 상태입니다. 이 노트북으로 문서 작업이나 웹 서핑을 편리하게 즐겨보세요.\n\n소리가 나왔다 얼마안가 끊기는 문제 있습니다\n\n전원 어댑터 포함 5만원 입니다",
-            "price": "50000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202610/3086322a-5280-461c-ba0e-a98ca62db97b.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/hp-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-2deshij5knf1/",
+            "href": "/kr/buy-sell/hp-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-2deshij5knf1/",
+            "title": "HP 노트북 블랙",
+            "content": "깔끔한 디자인의 HP 노트북이에요. 블랙 색상으로 세련된 느낌을 주며 업무용이나 학습용으로 활용하기 좋아요. 구성품은 본체와 충전기예요. 가벼운 작업 위주로 사용하기에 적합해요.",
+            "price": "60000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/e42cc499-1c86-44c9-9f6f-de447835e8c9.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-10-19T04:30:41.273Z",
-            "boostedAt": "2026-12-13T18:37:38.720Z",
+            "createdAt": "2026-12-11T13:57:40.577Z",
+            "boostedAt": "2026-12-13T18:45:36.407Z",
             "region": {
-              "name": "평리5동"
+              "name": "주안동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.8723646,
-                "longitude": 128.5514106
+                "latitude": 37.626624,
+                "longitude": 126.9268861
+              },
+              {
+                "latitude": 37.459724,
+                "longitude": 126.6875334
               }
             ]
           },
@@ -122,14 +126,14 @@
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-10-19T04:30:41.273Z\",\"boostedAt\":\"2026-12-13T18:37:38.720Z\",\"region\":{\"name\":\"평리5동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-11T13:57:40.577Z\",\"boostedAt\":\"2026-12-13T18:45:36.407Z\",\"region\":{\"name\":\"주안동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-13T08:41:20.984Z\",\"boostedAt\":\"2026-12-13T08:41:20.981Z\",\"region\":{\"name\":\"반송동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-13T15:21:58.578Z\",\"boostedAt\":\"2026-12-13T15:21:58.570Z\",\"region\":{\"name\":\"다산2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-11T12:33:08.507Z\",\"boostedAt\":\"2026-12-13T16:23:13.440Z\",\"region\":{\"name\":\"상계8동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-10-19T04:30:41.273Z\",\"boostedAt\":\"2026-12-13T18:37:38.720Z\",\"region\":{\"name\":\"평리5동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-13T15:25:20.060Z\",\"boostedAt\":\"2026-12-13T15:25:20.058Z\",\"region\":{\"name\":\"나성동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":254,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"도시바 노트북 i5-2430M 4GB RAM(배터리 탈",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":254,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"HP 노트북 블랙\",\"description\":\"깔끔한 ",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,9 +141,9 @@
         ]
       }
     },
-    "searchUniqueListings": 1290,
-    "globalUniqueListings": 541,
-    "duplicateListingsRemoved": 749,
+    "searchUniqueListings": 1343,
+    "globalUniqueListings": 515,
+    "duplicateListingsRemoved": 828,
     "detailQueueStart": 1,
     "freshDetailTasks": 1,
     "backlogDetailTasks": 0,
@@ -151,10 +155,10 @@
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 541,
+    "postedAtResolvedFromSearch": 515,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 81627,
+    "scanDurationMs": 81194,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 299,
-        "durationMs": 12584
+        "uniqueListings": 298,
+        "durationMs": 12542
       },
       {
         "city": "의왕시",
@@ -182,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 401,
-        "durationMs": 25779
+        "uniqueListings": 398,
+        "durationMs": 25946
       },
       {
         "city": "안양시",
@@ -200,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 397,
-        "durationMs": 35614
+        "uniqueListings": 382,
+        "durationMs": 35377
       },
       {
         "city": "과천시",
@@ -212,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 193,
-        "durationMs": 6684
+        "uniqueListings": 265,
+        "durationMs": 6392
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 81635
+    "durationMs": 81200
   },
   "candidates": []
 }
