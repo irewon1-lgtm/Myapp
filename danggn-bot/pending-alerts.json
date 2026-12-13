@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T04:52:27.673955Z",
+  "updatedAt": "2026-12-13T05:17:57.461995Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -24101,6 +24101,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-m2-ram-16gb-hd-512gb-%EB%AF%B8%EB%93%9C%EB%82%98%EC%9D%B4%ED%8A%B8-%EC%83%89%EC%83%81-r1sczo9knbqj/",
       "firstAlertedAt": "2026-12-13T04:52:27.673955Z",
       "lastCandidateAt": "2026-12-13T04:52:27.673955Z"
+    },
+    "2efy4tbh5u3t": {
+      "id": "2efy4tbh5u3t",
+      "title": "맥북프로14 M6 24GB 1TB 12코어CPU 12코어GPU 실버",
+      "price": 3280000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "금정동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 24,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "24GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-13T05:11:48.126Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C14-m6-24gb-1tb-12%EC%BD%94%EC%96%B4cpu-12%EC%BD%94%EC%96%B4gpu-%EC%8B%A4%EB%B2%84-2efy4tbh5u3t/",
+      "firstAlertedAt": "2026-12-13T05:17:57.461995Z",
+      "lastCandidateAt": "2026-12-13T05:17:57.461995Z"
     }
   }
 }
