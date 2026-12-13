@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T16:51:29.167472Z",
+  "updatedAt": "2026-12-13T17:15:41.989194Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -24376,6 +24376,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-15%EC%9D%B8%EC%B9%98-%EB%9E%A8-16g-512g-%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%B8%94%EB%A3%A8-ek3jonjuz7kg/",
       "firstAlertedAt": "2026-12-13T16:18:14.049043Z",
       "lastCandidateAt": "2026-12-13T16:18:14.049043Z"
+    },
+    "c4zmksp341sm": {
+      "id": "c4zmksp341sm",
+      "title": "MSI 게이밍 노트북 GL62 (i5/16GB/GTX1050)",
+      "price": 220000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "범계동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM: 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "/16GB",
+      "storageGB": 128,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-13T16:56:20.372Z",
+      "url": "https://www.daangn.com/kr/buy-sell/msi-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-gl62-i5-16gb-gtx1050-c4zmksp341sm/",
+      "firstAlertedAt": "2026-12-13T17:15:41.989194Z",
+      "lastCandidateAt": "2026-12-13T17:15:41.989194Z"
     }
   }
 }
