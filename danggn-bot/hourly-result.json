@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T17:30:55.069Z",
+  "generatedAt": "2026-12-13T17:51:02.239Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,32 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-v14-arp-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%83%88%EC%A0%9C%ED%92%88-%ED%8C%9D%EB%8B%88%EB%8B%A4-%EB%9E%A8-16%EA%B8%B0%EA%B0%80-chf6tk2re7bk/",
+            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-v14-arp-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%83%88%EC%A0%9C%ED%92%88-%ED%8C%9D%EB%8B%88%EB%8B%A4-%EB%9E%A8-16%EA%B8%B0%EA%B0%80-chf6tk2re7bk/",
+            "title": "​레노버 V14 ARP 노트북 새제품 팝니다 (램 16기가)",
+            "content": "​2주 전에 샀는데 지인한테 노트북을 하나 받게 돼서 한 번도 안 쓰고 팝니다.\n프리도스 모델이라 윈도우도 아직 안 깔린 완전 새거예요.\n​사양은 램 16기가고 C타입 충전 됩니다.\n(상세 스펙은 구매했던 링크 참고해주세요: https://smartstore.naver.com/jicts/products/13686647647)\n​구성품은 본체랑 정품 충전기 있고, 박스는 제가 버려서 없습니다.\n구매한 지 2주밖에 안 돼서 필요하시면 구매 내역 인증해 드릴 수 있어요.\n​73만 원에 올리고 직거래 위주로 생각하고 있습니다. 편하게 채팅 주세요!",
+            "price": "730000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1565e437-c75d-4beb-ad82-cfedddfdb338.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-13T17:37:23.451Z",
+            "boostedAt": "2026-12-13T17:37:23.451Z",
+            "region": {
+              "name": "율천동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.562646,
+                "longitude": 127.0715456
+              },
+              {
+                "latitude": 37.2942308,
+                "longitude": 126.9736033
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r5h-l31j-fvt58j2e17hq/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r5h-l31j-fvt58j2e17hq/",
             "title": "삼성 노트북 NT500R5H-L31J",
@@ -97,39 +123,17 @@
                 "longitude": 126.6640009
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-fwqixfay2wnw/",
-            "href": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-fwqixfay2wnw/",
-            "title": "노트북 팝니다",
-            "content": "750XBE\n제가 전자기기는 잘 몰라서 일단 싸게 올려요!가볍게 쓰실분들 가져가세요!\n지금 거래 가능하신분들 선호해여!급전 필요한거라 \n키보드 하나 빠졌고 액정 조금 금 갔는데 사용하는데 지장 1도 없습니다!",
-            "price": "80000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797181210161fcc726fd09884d5563bcead54073bd04d78ca668f1da931b8bfe38dfee4b8f0b0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-13T17:02:19.258Z",
-            "boostedAt": "2026-12-13T17:02:19.258Z",
-            "region": {
-              "name": "작전1동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.5262848,
-                "longitude": 126.730158
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-13T17:37:23.451Z\",\"boostedAt\":\"2026-12-13T17:37:23.451Z\",\"region\":{\"name\":\"율천동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-13T17:20:12.789Z\",\"boostedAt\":\"2026-12-13T17:20:12.783Z\",\"region\":{\"name\":\"화명동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-13T17:01:37.521Z\",\"boostedAt\":\"2026-12-13T17:01:37.519Z\",\"region\":{\"name\":\"도화2,3동\"},\"category\":null,\"contentC",
-          "createdAt\":\"2026-12-13T17:02:19.258Z\",\"boostedAt\":\"2026-12-13T17:02:19.258Z\",\"region\":{\"name\":\"작전1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-13T16:51:04.828Z\",\"boostedAt\":\"2026-12-13T16:51:04.826Z\",\"region\":{\"name\":\"삼남읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-13T16:58:31.548Z\",\"boostedAt\":\"2026-12-13T16:58:31.547Z\",\"region\":{\"name\":\"반정동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-13T16:58:31.548Z\",\"boostedAt\":\"2026-12-13T16:58:31.547Z\",\"region\":{\"name\":\"반정동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-13T08:41:20.984Z\",\"boostedAt\":\"2026-12-13T08:41:20.981Z\",\"region\":{\"name\":\"반송동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":255,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 NT500R5H-L31J\",\"descrip",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":256,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"​레노버 V14 ARP 노트북 새제품 팝니다 (램 16",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1336,
-    "globalUniqueListings": 510,
-    "duplicateListingsRemoved": 826,
-    "detailQueueStart": 2,
-    "freshDetailTasks": 2,
+    "searchUniqueListings": 1293,
+    "globalUniqueListings": 527,
+    "duplicateListingsRemoved": 766,
+    "detailQueueStart": 4,
+    "freshDetailTasks": 4,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 2,
-    "detailSucceeded": 2,
+    "detailRequestsExecuted": 4,
+    "detailSucceeded": 4,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 510,
+    "postedAtResolvedFromSearch": 527,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 82769,
+    "scanDurationMs": 85212,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 295,
-        "durationMs": 12575
+        "uniqueListings": 297,
+        "durationMs": 12671
       },
       {
         "city": "의왕시",
@@ -182,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 400,
-        "durationMs": 25944
+        "uniqueListings": 402,
+        "durationMs": 25544
       },
       {
         "city": "안양시",
@@ -200,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 376,
-        "durationMs": 35046
+        "uniqueListings": 379,
+        "durationMs": 35395
       },
       {
         "city": "과천시",
@@ -212,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 265,
-        "durationMs": 7146
+        "uniqueListings": 215,
+        "durationMs": 6897
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 82777
+    "durationMs": 85219
   },
   "candidates": []
 }
