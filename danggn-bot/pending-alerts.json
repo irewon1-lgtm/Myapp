@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T07:51:42.188700Z",
+  "updatedAt": "2026-12-13T08:22:08.440013Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -24176,6 +24176,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/asus-rog-strix-scar-18%EC%9D%B8%EC%B9%98-4090-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-v183bvzvx17s/",
       "firstAlertedAt": "2026-12-13T07:18:30.549924Z",
       "lastCandidateAt": "2026-12-13T07:18:30.549924Z"
+    },
+    "3619mp8c2wiu": {
+      "id": "3619mp8c2wiu",
+      "title": "맥북에어 M4 13인치16메모리256GB 급처",
+      "price": 1220000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "오금동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-13T08:04:57.231Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m4-13%EC%9D%B8%EC%B9%9816%EB%A9%94%EB%AA%A8%EB%A6%AC256gb-%EA%B8%89%EC%B2%98-3619mp8c2wiu/",
+      "firstAlertedAt": "2026-12-13T08:22:08.440013Z",
+      "lastCandidateAt": "2026-12-13T08:22:08.440013Z"
     }
   }
 }
