@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T14:31:44.095Z",
+  "generatedAt": "2026-12-13T14:51:33.949Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -99,28 +99,24 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-ygam9qftre9v/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-ygam9qftre9v/",
-            "title": "삼성노트북",
-            "content": "삼성 노트북9 metal 13.3인치 판매합니다 💻\n모델명: NT900X3L-L38L\n\n얇고 가벼워서 휴대용으로 사용하기 좋은 삼성 노트북입니다.(정품 케이스 있음)\n인터넷, 문서작업, 유튜브 등 기본적인 용도로 사용하기 좋습니다.\n정상 작동하며 충전기 함께 드려요 사용감은 좀 있고 사진원하심 연락 주세요.\n직거래 선호합니다.",
-            "price": "154000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/17948430873839e7318b9ef6c2e7c826bf242d04904d5cf1895b53e1b19bf7df5f5fe8792c7350.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-yn7gj7t8ae5w/",
+            "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-yn7gj7t8ae5w/",
+            "title": "LG 그램 노트북 화이트",
+            "content": "간단한 사무작업 혹은 매장에서 노래틀어놓는 용으로는 최고입니다.\n참고로 S키 패드가 빠져있는데 물리버튼은 정상작동하나 만약 수리를 원하실 경우 센터에서 만원대로 수리 가능한 것으로 알고 있습니다.\n(현재 판매가격은 감안한 가격입니다)\n\n네고 불가능하오니 문의 사절합니다.",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/179662865693565a61d4ae5d182136a28cec10a65a67ca0f907737282e3808def248052b6c45c0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-11T10:01:22.750Z",
-            "boostedAt": "2026-12-13T13:51:29.509Z",
+            "createdAt": "2026-12-07T07:34:36.767Z",
+            "boostedAt": "2026-12-13T14:02:26.673Z",
             "region": {
-              "name": "송도동"
+              "name": "신정동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.6414282,
-                "longitude": 126.6182976
-              },
-              {
-                "latitude": 37.3901069,
-                "longitude": 126.6458832
+                "latitude": 35.5363826,
+                "longitude": 129.3059157
               }
             ]
           }
@@ -128,12 +124,12 @@
         "dateFieldSnippets": [
           "createdAt\":\"2026-12-13T14:09:11.073Z\",\"boostedAt\":\"2026-12-13T14:09:11.072Z\",\"region\":{\"name\":\"평촌동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-13T14:02:38.283Z\",\"boostedAt\":\"2026-12-13T14:02:38.282Z\",\"region\":{\"name\":\"대곶면\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-11T10:01:22.750Z\",\"boostedAt\":\"2026-12-13T13:51:29.509Z\",\"region\":{\"name\":\"송도동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-13T13:33:44.441Z\",\"boostedAt\":\"2026-12-13T13:33:44.441Z\",\"region\":{\"name\":\"노량진제2동\"},\"category\":null,\"contentC",
-          "createdAt\":\"2026-12-13T14:16:03.319Z\",\"boostedAt\":\"2026-12-13T14:16:03.319Z\",\"region\":{\"name\":\"잠원동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-07T07:34:36.767Z\",\"boostedAt\":\"2026-12-13T14:02:26.673Z\",\"region\":{\"name\":\"신정동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-13T08:41:20.984Z\",\"boostedAt\":\"2026-12-13T08:41:20.981Z\",\"region\":{\"name\":\"반송동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-11-11T10:01:22.750Z\",\"boostedAt\":\"2026-12-13T13:51:29.509Z\",\"region\":{\"name\":\"송도동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":265,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 그램 / 삼성 노트북 2대 일괄 판매\",\"desc",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":263,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 그램 / 삼성 노트북 2대 일괄 판매\",\"desc",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -141,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1323,
-    "globalUniqueListings": 505,
-    "duplicateListingsRemoved": 818,
-    "detailQueueStart": 4,
-    "freshDetailTasks": 4,
+    "searchUniqueListings": 1319,
+    "globalUniqueListings": 508,
+    "duplicateListingsRemoved": 811,
+    "detailQueueStart": 2,
+    "freshDetailTasks": 2,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 4,
-    "detailSucceeded": 4,
+    "detailRequestsExecuted": 2,
+    "detailSucceeded": 2,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 505,
+    "postedAtResolvedFromSearch": 508,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 83867,
+    "scanDurationMs": 81303,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 292,
-        "durationMs": 12211
+        "uniqueListings": 288,
+        "durationMs": 12219
       },
       {
         "city": "의왕시",
@@ -186,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 395,
-        "durationMs": 25702
+        "uniqueListings": 394,
+        "durationMs": 25720
       },
       {
         "city": "안양시",
@@ -204,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 371,
-        "durationMs": 35081
+        "uniqueListings": 373,
+        "durationMs": 35184
       },
       {
         "city": "과천시",
@@ -216,8 +212,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 265,
-        "durationMs": 6388
+        "uniqueListings": 264,
+        "durationMs": 6234
       }
     ],
     "finalCandidateCount": 0,
@@ -226,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 83874
+    "durationMs": 81308
   },
   "candidates": []
 }
