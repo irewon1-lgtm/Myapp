@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T05:51:45.826216Z",
+  "updatedAt": "2026-12-13T06:26:48.550418Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23755,9 +23755,9 @@
     "x7nwjb6w28a1": {
       "id": "x7nwjb6w28a1",
       "title": "[32gb/2tb] 레노버 씽크패드X13",
-      "price": 800000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 770000,
+      "previousPrice": 800000,
+      "changeType": "price_drop",
       "city": "과천시",
       "location": "과천동",
       "cpuHint": null,
@@ -23775,7 +23775,7 @@
       "postedAt": "2026-12-12T05:41:47.442Z",
       "url": "https://www.daangn.com/kr/buy-sell/32gb-2tb-%EB%A0%88%EB%85%B8%EB%B2%84-%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9Cx13-x7nwjb6w28a1/",
       "firstAlertedAt": "2026-12-12T05:51:41.733857Z",
-      "lastCandidateAt": "2026-12-12T05:51:41.733857Z"
+      "lastCandidateAt": "2026-12-13T06:26:48.550418Z"
     },
     "wc7rnwpxhstp": {
       "id": "wc7rnwpxhstp",
@@ -24126,6 +24126,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C14-m6-24gb-1tb-12%EC%BD%94%EC%96%B4cpu-12%EC%BD%94%EC%96%B4gpu-%EC%8B%A4%EB%B2%84-2efy4tbh5u3t/",
       "firstAlertedAt": "2026-12-13T05:17:57.461995Z",
       "lastCandidateAt": "2026-12-13T05:17:57.461995Z"
+    },
+    "15jo4j5ujaer": {
+      "id": "15jo4j5ujaer",
+      "title": "ASUS TUF F16 게이밍 노트북 (i7-13650HX / RTX4060 / 32GB / 1.5TB)",
+      "price": 1330000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "호계2동",
+      "cpuHint": "i7-13650HX",
+      "gpuHint": "RTX4060",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 램",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "32GB",
+      "storageGB": 1536,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-13T06:14:20.484Z",
+      "url": "https://www.daangn.com/kr/buy-sell/asus-tuf-f16-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-13650hx-rtx4060-32gb-1-5tb-15jo4j5ujaer/",
+      "firstAlertedAt": "2026-12-13T06:26:48.550418Z",
+      "lastCandidateAt": "2026-12-13T06:26:48.550418Z"
     }
   }
 }
