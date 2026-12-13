@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T19:51:09.754Z",
+  "generatedAt": "2026-12-13T20:17:36.148Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -103,24 +103,24 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-%EC%84%BC%EC%8A%A4510-eozkhr1o6uyh/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-%EC%84%BC%EC%8A%A4510-eozkhr1o6uyh/",
-            "title": "삼성 노트북 블랙(센스510)",
-            "content": "삼성 노트북 모델이에요. Intel T4200 프로세서와 2GB 램, 하드 80GB, DVD 탑재되어 있어요.\n 블랙 색상의 깔끔한 디자인이에요. 가벼운 사무용이나 학습용으로 활용하기 좋아요.\n오래된  노트북이나  외관 상태 좋아요\n아답터는 없어요",
-            "price": "15000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/be9b0d32-438a-4e8c-b9ae-77525db3eb86.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-i5-8gb-ram-nez9i76seuru/",
+            "href": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-i5-8gb-ram-nez9i76seuru/",
+            "title": "LG 노트북 실버 i5 8GB RAM",
+            "content": "LG 노트북 실버 색상이에요. Intel Core i5 프로세서와 8GB RAM이 탑재되어 있어요. 윈도우 11 Pro가 설치되어 있어 바로 사용하기 좋아요. 가벼운 사무용이나 영상 시청용으로 추천해요.",
+            "price": "70000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/a2cf0fd8-c0e5-4a5e-b6be-519fbb7c1230.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-13T15:25:20.060Z",
-            "boostedAt": "2026-12-13T15:25:20.058Z",
+            "createdAt": "2026-12-13T14:02:38.283Z",
+            "boostedAt": "2026-12-13T14:02:38.282Z",
             "region": {
-              "name": "나성동"
+              "name": "대곶면"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 36.4875616,
-                "longitude": 127.2663348
+                "latitude": 37.6504481,
+                "longitude": 126.5673991
               }
             ]
           }
@@ -128,9 +128,9 @@
         "dateFieldSnippets": [
           "createdAt\":\"2026-12-13T08:41:20.984Z\",\"boostedAt\":\"2026-12-13T08:41:20.981Z\",\"region\":{\"name\":\"반송동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-11T13:57:40.577Z\",\"boostedAt\":\"2026-12-13T18:45:36.407Z\",\"region\":{\"name\":\"주안동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-13T14:02:38.283Z\",\"boostedAt\":\"2026-12-13T14:02:38.282Z\",\"region\":{\"name\":\"대곶면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-13T15:25:20.060Z\",\"boostedAt\":\"2026-12-13T15:25:20.058Z\",\"region\":{\"name\":\"나성동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-07T22:07:49.882Z\",\"boostedAt\":\"2026-12-13T19:25:33.747Z\",\"region\":{\"name\":\"갈산동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-13T14:02:38.283Z\",\"boostedAt\":\"2026-12-13T14:02:38.282Z\",\"region\":{\"name\":\"대곶면\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-11T12:33:08.507Z\",\"boostedAt\":\"2026-12-13T16:23:13.440Z\",\"region\":{\"name\":\"상계8동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
           "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":255,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 14그램 화이트 노트북\",\"description\"",
@@ -141,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1369,
-    "globalUniqueListings": 544,
-    "duplicateListingsRemoved": 825,
-    "detailQueueStart": 0,
-    "freshDetailTasks": 0,
+    "searchUniqueListings": 1333,
+    "globalUniqueListings": 505,
+    "duplicateListingsRemoved": 828,
+    "detailQueueStart": 4,
+    "freshDetailTasks": 4,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 0,
-    "detailSucceeded": 0,
+    "detailRequestsExecuted": 4,
+    "detailSucceeded": 4,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 544,
+    "postedAtResolvedFromSearch": 505,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 80363,
+    "scanDurationMs": 85073,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 296,
-        "durationMs": 12442
+        "uniqueListings": 298,
+        "durationMs": 12720
       },
       {
         "city": "의왕시",
@@ -186,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 397,
-        "durationMs": 25852
+        "uniqueListings": 395,
+        "durationMs": 25934
       },
       {
         "city": "안양시",
@@ -204,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 411,
-        "durationMs": 35417
+        "uniqueListings": 375,
+        "durationMs": 35634
       },
       {
         "city": "과천시",
@@ -217,7 +217,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 265,
-        "durationMs": 6429
+        "durationMs": 6343
       }
     ],
     "finalCandidateCount": 0,
@@ -226,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 80370
+    "durationMs": 85079
   },
   "candidates": []
 }
