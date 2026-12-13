@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T09:51:34.061Z",
+  "generatedAt": "2026-12-13T10:16:56.044Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,7 +16,9 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": []
+    "warnings": [
+      "의왕시: detail failed ya19yxzks3jv: Error: HTTP 404 Not Found"
+    ]
   },
   "rules": {
     "newnessField": "postedAt",
@@ -55,46 +57,24 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-i3-fzbwg8vrtzjb/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-i3-fzbwg8vrtzjb/",
-            "title": "삼성 노트북 화이트 i3",
-            "content": "모델명: :NT450R5E-K38S\n\n깔끔한 화이트 색상의 삼성 노트북이에요. 인텔 프로세서가 탑재되어 있으며 사진에서 확인 가능한 구성이에요. 가벼운 작업이나 학습용으로 활용하기 좋아요.\n바닥면에 검정색 묻은 때 조금있어요",
-            "price": "120000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/d1819ca7-80dd-49a1-a3f0-03a9b356b308.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-17%EC%9D%B8%EC%B9%98-%EB%85%B8%EB%B6%81-%EC%BC%80%EC%9D%B4%EC%8A%A4-%ED%8F%AC%ED%95%A8-8newrqbg584d/",
+            "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-17%EC%9D%B8%EC%B9%98-%EB%85%B8%EB%B6%81-%EC%BC%80%EC%9D%B4%EC%8A%A4-%ED%8F%AC%ED%95%A8-8newrqbg584d/",
+            "title": "LG 그램 17인치 노북 케이스 포함",
+            "content": "LG 그램 17인치 노북 판매합니다.\n\n- 모델명: 17ZD90P-GX5SK\n- 제조연도: 2021년\n- CPU: 인텔 i5-1135G7\n- RAM: 16GB\n- 그래픽: Intel Iris Xe\n- SSD: 1TB\n\n인터넷, 문서작업, 엑셀, 유튜브, 인강 등 사무용으로 사용하기 좋습니다.\n\n가벼운 LG 그램이라 휴대하기 편합니다.\n\n윈도우 11pro 정품 인증 X",
+            "price": "750000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/54926889-156c-4e39-a817-5485d654d01f.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-13T09:44:43.652Z",
-            "boostedAt": "2026-12-13T09:44:43.648Z",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-13T10:06:10.935Z",
+            "boostedAt": "2026-12-13T10:06:10.928Z",
             "region": {
-              "name": "곤지암읍"
+              "name": "사창동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.3595192,
-                "longitude": 127.3735578
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i3-5005u-8gb-%EB%B8%94%EB%A3%A8-w5pcmh3oqixd/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i3-5005u-8gb-%EB%B8%94%EB%A3%A8-w5pcmh3oqixd/",
-            "title": "삼성 노트북 i3 5005U 8GB 블루",
-            "content": "인텔 i3 5005u 프로세서와 8GB 램을 탑재한 삼성 노트북이에요. 깔끔한 블루 색상 모델이며 기본 구성품을 포함하고 있어요. 가벼운 사무용이나 학습용으로 활용하기 좋아요.\n충전기 무선마우스 드려요",
-            "price": "120000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/89eef9b2-0d3d-4f20-816f-53e95d9b23c1.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-13T09:48:20.681Z",
-            "boostedAt": "2026-12-13T09:48:20.677Z",
-            "region": {
-              "name": "장수동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4507535,
-                "longitude": 126.7522167
+                "latitude": 36.6391772,
+                "longitude": 127.4619766
               }
             ]
           },
@@ -119,17 +99,39 @@
                 "longitude": 129.1583645
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-i7-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-d2utwc2n4qdi/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-i7-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-d2utwc2n4qdi/",
+            "title": "삼성 i7 노트북 실버",
+            "content": "인텔 코어 i7-2620M 프로세서가 탑재된 삼성 노트북이에요. 16GB RAM과 689GB 저장 공간을 갖추고 있어요. 사무용이나 영상 시청용으로 활용하기 좋아요.\n모니터 포함 밧데리 양호",
+            "price": "200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/4515d3ea-d27a-47fe-8f25-6c68100e6de2.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-13T09:50:23.793Z",
+            "boostedAt": "2026-12-13T09:50:23.792Z",
+            "region": {
+              "name": "선단동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.8512267,
+                "longitude": 127.1618402
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-13T09:44:43.652Z\",\"boostedAt\":\"2026-12-13T09:44:43.648Z\",\"region\":{\"name\":\"곤지암읍\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-13T09:48:20.681Z\",\"boostedAt\":\"2026-12-13T09:48:20.677Z\",\"region\":{\"name\":\"장수동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-13T10:06:10.935Z\",\"boostedAt\":\"2026-12-13T10:06:10.928Z\",\"region\":{\"name\":\"사창동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-13T08:41:20.984Z\",\"boostedAt\":\"2026-12-13T08:41:20.981Z\",\"region\":{\"name\":\"반송동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-13T09:50:23.793Z\",\"boostedAt\":\"2026-12-13T09:50:23.792Z\",\"region\":{\"name\":\"선단동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-11-17T01:16:14.580Z\",\"boostedAt\":\"2026-12-13T09:33:36.789Z\",\"region\":{\"name\":\"계림1동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-13T08:45:00.160Z\",\"boostedAt\":\"2026-12-13T08:45:00.156Z\",\"region\":{\"name\":\"갈매동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":266,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 화이트 i3\",\"description\":\"",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 그램 17인치 노북 케이스 포함\",\"descrip",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +139,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1309,
-    "globalUniqueListings": 502,
-    "duplicateListingsRemoved": 807,
-    "detailQueueStart": 9,
-    "freshDetailTasks": 9,
+    "searchUniqueListings": 1319,
+    "globalUniqueListings": 511,
+    "duplicateListingsRemoved": 808,
+    "detailQueueStart": 17,
+    "freshDetailTasks": 17,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 9,
-    "detailSucceeded": 9,
-    "detailFailed": 0,
-    "detail404": 0,
+    "detailRequestsExecuted": 17,
+    "detailSucceeded": 16,
+    "detailFailed": 1,
+    "detail404": 1,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 502,
+    "postedAtResolvedFromSearch": 511,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 2,
-    "scanDurationMs": 92242,
+    "candidateCount": 1,
+    "scanDurationMs": 102716,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +168,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 293,
-        "durationMs": 12823
+        "uniqueListings": 292,
+        "durationMs": 12805
       },
       {
         "city": "의왕시",
@@ -182,8 +184,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 386,
-        "durationMs": 25993
+        "uniqueListings": 383,
+        "durationMs": 27127
       },
       {
         "city": "안양시",
@@ -200,8 +202,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 366,
-        "durationMs": 35636
+        "uniqueListings": 379,
+        "durationMs": 35516
       },
       {
         "city": "과천시",
@@ -212,31 +214,31 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 264,
-        "durationMs": 7074
+        "uniqueListings": 265,
+        "durationMs": 7014
       }
     ],
-    "finalCandidateCount": 2,
+    "finalCandidateCount": 1,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 92248
+    "durationMs": 102721
   },
   "candidates": [
     {
-      "id": "r7n9rh8jvp27",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 200000,
-      "priceDropPercent": null,
-      "city": "군포시",
-      "location": "군포2동",
-      "regionPath": "경기도 군포시 군포2동",
-      "title": "HP 스펙터 x360 컨버터블 13 i7 16GB",
-      "modelHint": "HP 스펙터 x360 컨버터블 13 i7 16GB",
-      "cpuHint": "i7-7500U",
+      "id": "x693r2xqakd9",
+      "changeType": "price_drop",
+      "previousPrice": 335000,
+      "price": 330000,
+      "priceDropPercent": 1.5,
+      "city": "안양시",
+      "location": "호계동",
+      "regionPath": "경기도 안양시 동안구 호계동",
+      "title": "LG 노트북 i7 8550U 16GB GTX 1050 게이밍노트북",
+      "modelHint": "LG 노트북 i7 8550U 16GB GTX 1050 게이밍노트북",
+      "cpuHint": "i7-8550U",
       "cpuBaselinePass": null,
       "gpuHint": null,
       "vramGB": null,
@@ -246,50 +248,15 @@
       "ramEvidence": "16GB RAM",
       "vramEvidence": null,
       "ambiguousMemoryEvidence": "16GB",
-      "storageGB": null,
+      "storageGB": 256,
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "specConfidence": "needs_review",
-      "postedAt": "2026-12-13T09:39:25.177Z",
-      "boostedAt": "2026-12-13T09:39:25.175Z",
+      "postedAt": "2026-12-03T10:41:39.344Z",
+      "boostedAt": "2026-12-13T09:57:47.985Z",
       "status": "Ongoing",
-      "description": "Intel i7-7500U 프로세서와 16GB RAM을 탑재한 노트북이에요. 저장 공간은 954GB로 넉넉하게 사용 가능해요. 깔끔한 디자인의 컨버터블 모델이라 활용도가 높아요.",
-      "url": "https://www.daangn.com/kr/buy-sell/hp-%EC%8A%A4%ED%8E%99%ED%84%B0-x360-%EC%BB%A8%EB%B2%84%ED%84%B0%EB%B8%94-13-i7-16gb-r7n9rh8jvp27/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    },
-    {
-      "id": "2pdevhv6uevp",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 2350000,
-      "priceDropPercent": null,
-      "city": "안양시",
-      "location": "호계동",
-      "regionPath": "경기도 안양시 동안구 호계동",
-      "title": "(급처)맥북 프로 m5 24gb 14인치 풀박스",
-      "modelHint": "(급처)맥북 프로 m5 24gb 14인치 풀박스",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": 24,
-      "ambiguousMemoryGB": 24,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "메모리 24기가",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "24gb",
-      "storageGB": null,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-13T09:36:42.091Z",
-      "boostedAt": "2026-12-13T09:36:42.089Z",
-      "status": "Ongoing",
-      "description": "2026년 2월 구매, 배터리 효율 95%\n사이클수:58\n하자 일절 없습니다, 구성품 다 있습니다.\n거래는 직거래로만 합니다! (샘마을우방아파트)\n!!!!!!!메모리 24기가 모델입니다!!!!\n\n급처 인지라 먼저 오시는분께 핀매하려고 합니다",
-      "url": "https://www.daangn.com/kr/buy-sell/%EA%B8%89%EC%B2%98-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-m5-24gb-14%EC%9D%B8%EC%B9%98-%ED%92%80%EB%B0%95%EC%8A%A4-2pdevhv6uevp/",
+      "description": "인텔 코어 i7 프로세서와 16GB RAM을 탑재한 LG 노트북이에요. NVIDIA GeForce GTX 1050 그래픽 카드가 포함되어 있어요. 저장 공간은 704GB로 넉넉하게 사용 가능해요. 작업과 게임을 동시에 즐기기에 적합한 사양이에요.\n\n모델명: 15U780 PP7GL\n정식 windows pro 포함\nCPU: i7-8550U \nRAM: 8G X 2EA \n저장소: SSD 256GB + HDD 500G\n그래픽:GTX 1050 4G \n충전기\n\n베터리가 살짝 부풀렀습니다. (감안해서 가격측정했습니다.)",
+      "url": "https://www.daangn.com/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-8550u-16gb-gtx-1050-%EA%B2%8C%EC%9D%B4%EB%B0%8D%EB%85%B8%ED%8A%B8%EB%B6%81-x693r2xqakd9/",
       "favoriteCount": 0,
       "chatCount": 0,
       "sellerName": null,
