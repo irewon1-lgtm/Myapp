@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T13:31:15.451305Z",
+  "updatedAt": "2026-12-13T13:51:19.312342Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23604,10 +23604,10 @@
     },
     "4fwa2e3vg17v": {
       "id": "4fwa2e3vg17v",
-      "title": "애플 맥북 프로 13인치 M5 미개봉 스카이블루",
-      "price": 1850000,
-      "previousPrice": null,
-      "changeType": "new",
+      "title": "애플 맥북 에어 13인치 M5 미개봉 스카이블루",
+      "price": 1800000,
+      "previousPrice": 1850000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "안양동",
       "cpuHint": null,
@@ -23623,9 +23623,9 @@
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "postedAt": "2026-12-12T01:01:48.737Z",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-13%EC%9D%B8%EC%B9%98-m5-%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%B8%94%EB%A3%A8-4fwa2e3vg17v/",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-13%EC%9D%B8%EC%B9%98-m5-%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%8A%A4%EC%B9%B4%EC%9D%B4%EB%B8%94%EB%A3%A8-4fwa2e3vg17v/",
       "firstAlertedAt": "2026-12-12T01:04:05.463148Z",
-      "lastCandidateAt": "2026-12-12T01:04:05.463148Z"
+      "lastCandidateAt": "2026-12-13T13:51:19.312342Z"
     },
     "d1dwkp44rxt6": {
       "id": "d1dwkp44rxt6",
@@ -24326,6 +24326,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8-%EC%84%9C%ED%94%BC%EC%8A%A4-%EB%9E%A9%ED%83%915-13-5%EC%9D%B8%EC%B9%98-i5-1235u-%EB%9E%A8-16gb-256gb-%EB%B8%94%EB%9E%99-%EB%8B%A8%ED%92%88-hxdycwi4vrgv/",
       "firstAlertedAt": "2026-12-13T10:51:48.721345Z",
       "lastCandidateAt": "2026-12-13T10:51:48.721345Z"
+    },
+    "cu3urm6vdbtm": {
+      "id": "cu3urm6vdbtm",
+      "title": "애플 맥북 프로 14 M4 Pro 스페이스 블랙",
+      "price": 2300000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "부림동",
+      "cpuHint": "M4 Pro",
+      "gpuHint": "M4 Pro",
+      "vramGB": null,
+      "ramGB": 24,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "24GB 램",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-13T13:35:08.389Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-14-m4-pro-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-cu3urm6vdbtm/",
+      "firstAlertedAt": "2026-12-13T13:51:19.312342Z",
+      "lastCandidateAt": "2026-12-13T13:51:19.312342Z"
     }
   }
 }
