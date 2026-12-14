@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T07:39:16.440Z",
+  "generatedAt": "2026-12-14T07:44:24.741Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,9 +16,7 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": [
-      "의왕시: detail failed okwp4ahqvtgo: Error: HTTP 404 Not Found"
-    ]
+    "warnings": []
   },
   "rules": {
     "newnessField": "postedAt",
@@ -57,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/asus-n55s-%EC%8B%9C%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-gt555m-m92wtuufd4yf/",
+            "href": "/kr/buy-sell/asus-n55s-%EC%8B%9C%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-gt555m-m92wtuufd4yf/",
+            "title": "ASUS N55S 시리즈 노트북 i5 8GB GT555M",
+            "content": "인텔 i5 프로세서와 8GB 램이 탑재된 ASUS N55S 시리즈 노트북이에요. NVIDIA GeForce GT 555M 그래픽 카드가 포함되어 있어요. 가벼운 작업이나 영상 시청용으로 활용하기 좋아요.ssd128g",
+            "price": "80000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/150adf88-677a-4d0d-bc79-c2aaf289a185.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-11-30T08:17:52.021Z",
+            "boostedAt": "2026-12-14T07:36:39.164Z",
+            "region": {
+              "name": "범물1동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.8226202,
+                "longitude": 128.6428468
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%97%90%EC%9D%B4%EC%84%9C-%ED%94%84%EB%A0%88%EB%8D%B0%ED%84%B0-%ED%97%AC%EB%A6%AC%EC%98%A4%EC%8A%A4-%EB%84%A4%EC%98%A4-16-%EB%B8%94%EB%9E%99-s%EA%B8%89-ugmzyvrmp5wc/",
             "href": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%97%90%EC%9D%B4%EC%84%9C-%ED%94%84%EB%A0%88%EB%8D%B0%ED%84%B0-%ED%97%AC%EB%A6%AC%EC%98%A4%EC%8A%A4-%EB%84%A4%EC%98%A4-16-%EB%B8%94%EB%9E%99-s%EA%B8%89-ugmzyvrmp5wc/",
             "title": "노트북 에이서 프레데터 헬리오스 네오 16 블랙 S급",
@@ -83,59 +103,37 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/asus-n55s-%EC%8B%9C%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-gt555m-m92wtuufd4yf/",
-            "href": "/kr/buy-sell/asus-n55s-%EC%8B%9C%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-gt555m-m92wtuufd4yf/",
-            "title": "ASUS N55S 시리즈 노트북 i5 8GB GT555M",
-            "content": "인텔 i5 프로세서와 8GB 램이 탑재된 ASUS N55S 시리즈 노트북이에요. NVIDIA GeForce GT 555M 그래픽 카드가 포함되어 있어요. 가벼운 작업이나 영상 시청용으로 활용하기 좋아요.ssd128g",
-            "price": "80000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/150adf88-677a-4d0d-bc79-c2aaf289a185.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%86%8C%EB%8B%88-vaio-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%95%91%ED%81%AC-i5-8gb-s7vgi1qx5pqv/",
+            "href": "/kr/buy-sell/%EC%86%8C%EB%8B%88-vaio-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%95%91%ED%81%AC-i5-8gb-s7vgi1qx5pqv/",
+            "title": "소니 VAIO 노트북 핑크 i5 8GB",
+            "content": "소니 VAIO 노트북 핑크 색상이에요. Intel Core i5 CPU와 8GB 메모리를 탑재하고 있어요. 전용 어댑터와 함께 구성되어 있어요. 가벼운 작업용으로 활용하기 좋아요.\n.\n\n📌 사용감있습니다~~잘 작동합니다\n\n✅️ 옷 정리중입니다~~여러가지 물품들 많이 올리고 있습니다 보러오세요~~^^!!!\n\n✅️ 반값택배는 GS25만 가능합니다\n\n✅️ 중고 특성상 약간의 하자가 있을 수 있습니다\n\n✅️ 네고x교환x환불x\n\n✅️ 직거래 장소: 구의동 고슴도치스튜디오 앞",
+            "price": "70000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/0318466c-0060-4bd7-80d2-41ff9b14ed42.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-30T08:17:52.021Z",
-            "boostedAt": "2026-12-14T07:36:39.164Z",
+            "createdAt": "2026-12-14T07:37:39.630Z",
+            "boostedAt": "2026-12-14T07:37:39.626Z",
             "region": {
-              "name": "범물1동"
+              "name": "구의동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.8226202,
-                "longitude": 128.6428468
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-3230m-%ED%99%94%EC%9D%B4%ED%8A%B8-bubyxqxnvgeu/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-3230m-%ED%99%94%EC%9D%B4%ED%8A%B8-bubyxqxnvgeu/",
-            "title": "삼성 노트북 i5-3230M 화이트",
-            "content": "Intel Core i5-3230M CPU와 8GB RAM을 탑재한 삼성 노트북이에요. 2GB 그래픽 카드와 238GB 저장 공간을 갖추고 있어요. 어댑터가 함께 구성되어 있어요. 가벼운 사무용이나 학습용으로 활용하기 좋아요.",
-            "price": "90000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/8a478564-75e2-4294-96e8-19ee2d0b4aff.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-14T07:29:18.955Z",
-            "boostedAt": "2026-12-14T07:29:18.953Z",
-            "region": {
-              "name": "오창읍"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 36.7203792,
-                "longitude": 127.428618
+                "latitude": 37.542875,
+                "longitude": 127.0900235
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-07T07:07:54.744Z\",\"boostedAt\":\"2026-12-14T07:11:21.002Z\",\"region\":{\"name\":\"삼동\"},\"category\":null,\"contentCoord",
           "createdAt\":\"2026-11-30T08:17:52.021Z\",\"boostedAt\":\"2026-12-14T07:36:39.164Z\",\"region\":{\"name\":\"범물1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-14T07:29:18.955Z\",\"boostedAt\":\"2026-12-14T07:29:18.953Z\",\"region\":{\"name\":\"오창읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-07T07:07:54.744Z\",\"boostedAt\":\"2026-12-14T07:11:21.002Z\",\"region\":{\"name\":\"삼동\"},\"category\":null,\"contentCoord",
+          "createdAt\":\"2026-12-14T07:37:39.630Z\",\"boostedAt\":\"2026-12-14T07:37:39.626Z\",\"region\":{\"name\":\"구의동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-06T13:34:12.907Z\",\"boostedAt\":\"2026-12-14T07:11:07.127Z\",\"region\":{\"name\":\"평리2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-14T07:32:57.870Z\",\"boostedAt\":\"2026-12-14T07:32:57.870Z\",\"region\":{\"name\":\"오금동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-09T04:51:07.872Z\",\"boostedAt\":\"2026-12-14T07:16:47.992Z\",\"region\":{\"name\":\"진보면\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":265,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"노트북 에이서 프레데터 헬리오스 네오 16 블랙 S급\"",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":266,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"ASUS N55S 시리즈 노트북 i5 8GB GT555",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -143,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1311,
-    "globalUniqueListings": 523,
-    "duplicateListingsRemoved": 788,
-    "detailQueueStart": 21,
-    "freshDetailTasks": 21,
+    "searchUniqueListings": 1335,
+    "globalUniqueListings": 529,
+    "duplicateListingsRemoved": 806,
+    "detailQueueStart": 5,
+    "freshDetailTasks": 5,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 21,
-    "detailSucceeded": 20,
-    "detailFailed": 1,
-    "detail404": 1,
+    "detailRequestsExecuted": 5,
+    "detailSucceeded": 5,
+    "detailFailed": 0,
+    "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 523,
+    "postedAtResolvedFromSearch": 529,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 2,
-    "scanDurationMs": 106865,
+    "candidateCount": 0,
+    "scanDurationMs": 87293,
     "cities": [
       {
         "city": "군포시",
@@ -172,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 286,
-        "durationMs": 13122
+        "uniqueListings": 287,
+        "durationMs": 13022
       },
       {
         "city": "의왕시",
@@ -188,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 405,
-        "durationMs": 25862
+        "uniqueListings": 394,
+        "durationMs": 26241
       },
       {
         "city": "안양시",
@@ -206,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 381,
-        "durationMs": 35518
+        "uniqueListings": 391,
+        "durationMs": 35473
       },
       {
         "city": "과천시",
@@ -218,88 +216,17 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 239,
-        "durationMs": 7036
+        "uniqueListings": 263,
+        "durationMs": 6692
       }
     ],
-    "finalCandidateCount": 2,
+    "finalCandidateCount": 0,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 106872
+    "durationMs": 87297
   },
-  "candidates": [
-    {
-      "id": "1cma1u8p2ntf",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 1290000,
-      "priceDropPercent": null,
-      "city": "군포시",
-      "location": "오금동",
-      "regionPath": "경기도 군포시 오금동",
-      "title": "맥북에어 M3 15인치 16메모리512GB 배터리100",
-      "modelHint": "맥북에어 M3 15인치 16메모리512GB 배터리100",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": 16,
-      "ambiguousMemoryGB": null,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "16메모리",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": null,
-      "storageGB": null,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-14T07:32:57.870Z",
-      "boostedAt": "2026-12-14T07:32:57.870Z",
-      "status": "Ongoing",
-      "description": "129만원 급처 금정역쪽 거래합니다\n\n거의새거에요 ~\n\n올해 26년2월말 유베이스에서 부분리퍼받았어요\n애케플만료전 받았구요 요즘전체리퍼는 잘 안해주더라구요\n배터리새걸로 바꿔서 100% 사이클4회\n메인보드교체해주는데 전쟁 부품수급부족으로\n256GB인데 512GB로 바꿔서 받았습니다~\n16메모리에 512GB 입니다\n그후 거의 안쓰다가 판매합니다\n풀박스(어댑터 애플듀얼어댑터로 변경)\n구입후 안쓴 가죽파우치랑 투명케이스도 드립니다",
-      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m3-15%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC512gb-%EB%B0%B0%ED%84%B0%EB%A6%AC100-1cma1u8p2ntf/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    },
-    {
-      "id": "6a6y85j8hw84",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 830000,
-      "priceDropPercent": null,
-      "city": "군포시",
-      "location": "재궁동",
-      "regionPath": "경기도 군포시 재궁동",
-      "title": "맥북에어 M2 13인치 16메모리256GB 배터리95",
-      "modelHint": "맥북에어 M2 13인치 16메모리256GB 배터리95",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": 16,
-      "ambiguousMemoryGB": null,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "16메모리",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": null,
-      "storageGB": 256,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-14T07:35:21.090Z",
-      "boostedAt": "2026-12-14T07:35:21.090Z",
-      "status": "Ongoing",
-      "description": "8아닌 16메모리입니다 기변으로 판매\n83만 처분해요 군포 금정역쪽 거래합니다\n\n정면에 칠벗겨짐 스크레치, \n테두리 사진에 나온 자잘한까짐 있습니다\n파손이나 큰파임 없어요^^\n22년출시지만 늦게구매해서 2025년6월말구입\n올해26년6월말 보증만료\n배터리95% 사이클150회미만 최상입니다\n풀박스 구성품 모두 있어요^^",
-      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m2-13%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC256gb-%EB%B0%B0%ED%84%B0%EB%A6%AC95-6a6y85j8hw84/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    }
-  ]
+  "candidates": []
 }
