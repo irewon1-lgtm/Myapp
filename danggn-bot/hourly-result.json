@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T00:44:39.241Z",
+  "generatedAt": "2026-12-14T01:07:45.069Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-u7rv44swdwfq/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-u7rv44swdwfq/",
+            "title": "삼성 갤럭시북 실버 노트북",
+            "content": "깔끔한 실버 색상의 삼성 갤럭시북 Go 모델이에요. \n선은 삼성 핸드폰 충전기 선을 꽂으면 돼요.\n사이즈가 적당하고 슬림한 디자인이 특징인 제품이에요.\n거의 사용하지 않아서 상태 괜찮고 정상작동 합니다.생활기스는 있어요.\n\n문서작업이나 연상시청 데일리로 쓰기 좋아요.\n무게감은 좀 있어요.",
+            "price": "160000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/dd3a0887-cb5a-495c-8649-ab1d4387b9e9.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-14T01:02:03.562Z",
+            "boostedAt": "2026-12-14T01:02:03.557Z",
+            "region": {
+              "name": "선단동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.856823,
+                "longitude": 127.1651055
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%ED%95%9C%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-9se94ths27vd/",
             "href": "/kr/buy-sell/%ED%95%9C%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-9se94ths27vd/",
             "title": "한성 노트북 블랙",
@@ -73,28 +95,6 @@
               {
                 "latitude": 35.3128078,
                 "longitude": 126.9872413
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BCpc-15u34-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-ghrg5sz8betx/",
-            "href": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BCpc-15u34-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-ghrg5sz8betx/",
-            "title": "LG 울트라PC 15U34 화이트 노트북",
-            "content": "LG전자 울트라PC 화이트 모델이에요.\nIntel Pentium CPU와 4GB RAM을 탑재하고 있어요.\n가벼운 문서 작업이나 영상 시청용으로 적합해요.\n인강용이나 사무용으로 활용하기 좋아요.\n충전기 함께 드립니다.\n배터리는 완충 시 2시간 이상 사용 가능합니다.",
-            "price": "130000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/e182a7d1-ac15-4ebd-b20f-1a91f2f39179.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-06T03:35:13.760Z",
-            "boostedAt": "2026-12-14T00:40:28.102Z",
-            "region": {
-              "name": "양촌읍"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.6288946,
-                "longitude": 126.6083839
               }
             ]
           },
@@ -126,14 +126,14 @@
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-14T01:02:03.562Z\",\"boostedAt\":\"2026-12-14T01:02:03.557Z\",\"region\":{\"name\":\"선단동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-14T00:38:28.513Z\",\"boostedAt\":\"2026-12-14T00:38:28.510Z\",\"region\":{\"name\":\"담양읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-06T03:35:13.760Z\",\"boostedAt\":\"2026-12-14T00:40:28.102Z\",\"region\":{\"name\":\"양촌읍\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-10T12:45:03.524Z\",\"boostedAt\":\"2026-12-14T00:01:31.649Z\",\"region\":{\"name\":\"평촌동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-14T00:36:11.430Z\",\"boostedAt\":\"2026-12-14T00:36:11.430Z\",\"region\":{\"name\":\"철산동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-23T11:31:04.565Z\",\"boostedAt\":\"2026-12-14T00:38:51.938Z\",\"region\":{\"name\":\"안양1동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-11T05:27:03.651Z\",\"boostedAt\":\"2026-12-14T00:18:55.896Z\",\"region\":{\"name\":\"영월읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-05T04:36:38.793Z\",\"boostedAt\":\"2026-12-14T00:56:26.406Z\",\"region\":{\"name\":\"상모사곡동\"},\"category\":null,\"contentCo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":259,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"한성 노트북 블랙\",\"description\":\"Inte",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":260,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 갤럭시북 실버 노트북\",\"description\":",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -141,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1342,
-    "globalUniqueListings": 516,
-    "duplicateListingsRemoved": 826,
-    "detailQueueStart": 8,
-    "freshDetailTasks": 8,
+    "searchUniqueListings": 1325,
+    "globalUniqueListings": 500,
+    "duplicateListingsRemoved": 825,
+    "detailQueueStart": 12,
+    "freshDetailTasks": 12,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 8,
-    "detailSucceeded": 8,
+    "detailRequestsExecuted": 12,
+    "detailSucceeded": 12,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 516,
+    "postedAtResolvedFromSearch": 500,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 91011,
+    "candidateCount": 1,
+    "scanDurationMs": 93589,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 294,
-        "durationMs": 12731
+        "uniqueListings": 296,
+        "durationMs": 12641
       },
       {
         "city": "의왕시",
@@ -186,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 403,
-        "durationMs": 26197
+        "uniqueListings": 338,
+        "durationMs": 25662
       },
       {
         "city": "안양시",
@@ -204,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 381,
-        "durationMs": 35689
+        "uniqueListings": 427,
+        "durationMs": 34941
       },
       {
         "city": "과천시",
@@ -217,16 +217,52 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 264,
-        "durationMs": 7222
+        "durationMs": 6337
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 1,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 91019
+    "durationMs": 93593
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "y57fcyktnu52",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 1200000,
+      "priceDropPercent": null,
+      "city": "군포시",
+      "location": "오금동",
+      "regionPath": "경기도 군포시 오금동",
+      "title": "맥북에어 M4 13인치 16메모리256GB 풀박스",
+      "modelHint": "맥북에어 M4 13인치 16메모리256GB 풀박스",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-14T01:05:05.874Z",
+      "boostedAt": "2026-12-14T01:05:05.874Z",
+      "status": "Ongoing",
+      "description": "120만 거래합니다 거래위치 금정역쪽에서 합니다\n\n보증얼마전에 만료\n배터리90% 아주 준수합니다\n\n보조배터리 때문에 옆부분 찍힘이랑 스크레치 두곳만 있어요\n나머지부분 하자없습니다^^\n\n맥북거치대랑 따로산 충전기 그리고 박스 드립니다",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m4-13%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC256gb-%ED%92%80%EB%B0%95%EC%8A%A4-y57fcyktnu52/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
