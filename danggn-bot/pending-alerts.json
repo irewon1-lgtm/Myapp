@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T04:55:43.395647Z",
+  "updatedAt": "2026-12-14T05:21:44.681697Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23729,10 +23729,10 @@
     },
     "rmice2263pxh": {
       "id": "rmice2263pxh",
-      "title": "M1 max 32gb Gpu 40코어 풀칩 512gb",
-      "price": 1800000,
-      "previousPrice": null,
-      "changeType": "new",
+      "title": "M1 max 14인치 32gb Gpu 40코어 풀칩 512gb",
+      "price": 1750000,
+      "previousPrice": 1800000,
+      "changeType": "price_drop",
       "city": "의왕시",
       "location": "청계동",
       "cpuHint": "M1 max",
@@ -23748,9 +23748,9 @@
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "postedAt": "2026-12-12T05:13:18.520Z",
-      "url": "https://www.daangn.com/kr/buy-sell/m1-max-32gb-gpu-40%EC%BD%94%EC%96%B4-%ED%92%80%EC%B9%A9-512gb-rmice2263pxh/",
+      "url": "https://www.daangn.com/kr/buy-sell/m1-max-14%EC%9D%B8%EC%B9%98-32gb-gpu-40%EC%BD%94%EC%96%B4-%ED%92%80%EC%B9%A9-512gb-rmice2263pxh/",
       "firstAlertedAt": "2026-12-12T05:18:27.449393Z",
-      "lastCandidateAt": "2026-12-12T05:18:27.449393Z"
+      "lastCandidateAt": "2026-12-14T05:21:44.681697Z"
     },
     "x7nwjb6w28a1": {
       "id": "x7nwjb6w28a1",
@@ -24476,6 +24476,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-m5-14%EC%9D%B8%EC%B9%98-%ED%8C%9D%EB%8B%88%EB%8B%A4-we4qayx41wvu/",
       "firstAlertedAt": "2026-12-14T03:55:41.741164Z",
       "lastCandidateAt": "2026-12-14T03:55:41.741164Z"
+    },
+    "zf7o39cdmndm": {
+      "id": "zf7o39cdmndm",
+      "title": "삼성 갤럭시북2 노트북 팝니다.",
+      "price": 430000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "부림동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 램",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-14T05:06:40.237Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%812-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-zf7o39cdmndm/",
+      "firstAlertedAt": "2026-12-14T05:21:44.681697Z",
+      "lastCandidateAt": "2026-12-14T05:21:44.681697Z"
     }
   }
 }
