@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T09:38:50.537534Z",
+  "updatedAt": "2026-12-14T09:52:54.599507Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -24676,6 +24676,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%AF%B8%EA%B0%9C%EB%B4%89-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C14-m6-ssd1tb-ram16-mhwt4kh-a-z2bhbs9x82yn/",
       "firstAlertedAt": "2026-12-14T08:40:43.222110Z",
       "lastCandidateAt": "2026-12-14T08:40:43.222110Z"
+    },
+    "f7q39x72g5wf": {
+      "id": "f7q39x72g5wf",
+      "title": "삼성 갤럭시북5 NT750XHD-KC51G 램16GB/ssd 512GB",
+      "price": 1400000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "비산1동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-14T09:41:51.815Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815-nt750xhd-kc51g-%EB%9E%A816gb-ssd-512gb-f7q39x72g5wf/",
+      "firstAlertedAt": "2026-12-14T09:52:54.599507Z",
+      "lastCandidateAt": "2026-12-14T09:52:54.599507Z"
+    },
+    "wpdtj8hebayy": {
+      "id": "wpdtj8hebayy",
+      "title": "삼성 크롬북 실버",
+      "price": 50000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "학의동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "32GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-14T09:39:52.044Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%ED%81%AC%EB%A1%AC%EB%B6%81-%EC%8B%A4%EB%B2%84-wpdtj8hebayy/",
+      "firstAlertedAt": "2026-12-14T09:52:54.599507Z",
+      "lastCandidateAt": "2026-12-14T09:52:54.599507Z"
     }
   }
 }
