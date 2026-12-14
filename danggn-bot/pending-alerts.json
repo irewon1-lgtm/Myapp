@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T09:52:54.599507Z",
+  "updatedAt": "2026-12-14T10:19:37.181881Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -23280,9 +23280,9 @@
     "nw2ytjgp7cf5": {
       "id": "nw2ytjgp7cf5",
       "title": "레노버 P53 워크스테이션 노트북 팝니다..",
-      "price": 550000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 500000,
+      "previousPrice": 550000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "호계동",
       "cpuHint": "i7-9850H",
@@ -23300,7 +23300,7 @@
       "postedAt": "2026-12-11T06:08:34.934Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-p53-%EC%9B%8C%ED%81%AC%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%85%98-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-nw2ytjgp7cf5/",
       "firstAlertedAt": "2026-12-11T06:38:59.506116Z",
-      "lastCandidateAt": "2026-12-11T06:38:59.506116Z"
+      "lastCandidateAt": "2026-12-14T10:19:37.181881Z"
     },
     "8twit5n17jeg": {
       "id": "8twit5n17jeg",
@@ -24726,6 +24726,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%ED%81%AC%EB%A1%AC%EB%B6%81-%EC%8B%A4%EB%B2%84-wpdtj8hebayy/",
       "firstAlertedAt": "2026-12-14T09:52:54.599507Z",
       "lastCandidateAt": "2026-12-14T09:52:54.599507Z"
+    },
+    "y8dqvjj2gjs5": {
+      "id": "y8dqvjj2gjs5",
+      "title": "삼성 갤럭시북4 NT750XGR-A51AG 그레이",
+      "price": 1150000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "부곡동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB RAM",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-14T10:05:16.843Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%814-nt750xgr-a51ag-%EA%B7%B8%EB%A0%88%EC%9D%B4-y8dqvjj2gjs5/",
+      "firstAlertedAt": "2026-12-14T10:19:37.181881Z",
+      "lastCandidateAt": "2026-12-14T10:19:37.181881Z"
+    },
+    "kc8mxq1s2ro7": {
+      "id": "kc8mxq1s2ro7",
+      "title": "급쳐) 애플 맥북프로 16인치 2019 i7 32GB 실버",
+      "price": 400000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "오전동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 32,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "32GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "32GB",
+      "storageGB": null,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-14T10:08:10.863Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EA%B8%89%EC%B3%90-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-2019-i7-32gb-%EC%8B%A4%EB%B2%84-kc8mxq1s2ro7/",
+      "firstAlertedAt": "2026-12-14T10:19:37.181881Z",
+      "lastCandidateAt": "2026-12-14T10:19:37.181881Z"
     }
   }
 }
