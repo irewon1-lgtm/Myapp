@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T12:26:46.841799Z",
+  "updatedAt": "2026-12-14T12:43:23.940711Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -24826,6 +24826,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/asus-ga502ia-%ED%8C%9D%EB%8B%88%EB%8B%A4-rmqcncp1ogxd/",
       "firstAlertedAt": "2026-12-14T11:18:32.289458Z",
       "lastCandidateAt": "2026-12-14T11:18:32.289458Z"
+    },
+    "pynm7oa37bwo": {
+      "id": "pynm7oa37bwo",
+      "title": "애플 맥북 에어 13인치 실버 16GB 256GB",
+      "price": 700000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "산본동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 램",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-14T12:29:17.874Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-13%EC%9D%B8%EC%B9%98-%EC%8B%A4%EB%B2%84-16gb-256gb-pynm7oa37bwo/",
+      "firstAlertedAt": "2026-12-14T12:43:23.940711Z",
+      "lastCandidateAt": "2026-12-14T12:43:23.940711Z"
     }
   }
 }
