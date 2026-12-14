@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T01:26:58.245Z",
+  "generatedAt": "2026-12-14T01:41:16.433Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -99,24 +99,28 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%ED%95%9C%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-9se94ths27vd/",
-            "href": "/kr/buy-sell/%ED%95%9C%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-9se94ths27vd/",
-            "title": "한성 노트북 블랙",
-            "content": "Intel Core i7 -2670QM\nNVIDIA GeForce GTX 560M \nRAM 8GB\nSSD 120GB (PH4-CE120)\nOS windows 10 64비트\n\n사용상 별다른 문제 없습니다\n\n외관 생활기스 살짝있습니다\n\n배터리불량으로 어댑터 연결후 사용해야합니다\n\n고사양 작업시 팬소음이 조금 있습니다\n\n어댑터 같이 드립니다",
-            "price": "65000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797207942081fa7994b7d38c677eef0495fc811ef900e66fef508096f2e30c03e3e21b0a1cf20.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-nt550xda-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-%ED%95%98%EB%93%9Cx-xdh4qu15t12u/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-nt550xda-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-%ED%95%98%EB%93%9Cx-xdh4qu15t12u/",
+            "title": "삼성 NT550XDA 노트북 팝니다.( 하드X )",
+            "content": "삼성 NT550XDA 모델 노트북 판매합니다. 인텔 셀러론 6305 프로세서와 8GB 램이 탑재된 삼성 노트북이에요. 깔끔한 그레이 색상이라 디자인이 세련되고 보기 좋습니다. 외관 상태도 전반적으로 깨끗하게 관리되어 있습니다. 추가 문의 없으시면 바로 안전결제 해주시면 됩니다!\n\n배터리 방전 추정\n하드 탈거 X\n메모리 8G\n\nSSD만 장착하시고 배터리는 3~5만원 안에 해결 가능하실겁니다. \n업그레이드만 잘 하셔서 휘뚜루마뚜루 쓰실분 찾습니다.\n\n구성품 \n노트북 & 어댑터",
+            "price": "130000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/88f43c11-8490-4077-9dcd-7747f371a6a2.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-14T00:38:28.513Z",
-            "boostedAt": "2026-12-14T00:38:28.510Z",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-14T01:25:00.208Z",
+            "boostedAt": "2026-12-14T01:25:00.208Z",
             "region": {
-              "name": "담양읍"
+              "name": "산본동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.3128078,
-                "longitude": 126.9872413
+                "latitude": 37.3899695,
+                "longitude": 126.9595182
+              },
+              {
+                "latitude": 37.3514245,
+                "longitude": 126.9268597
               }
             ]
           }
@@ -124,12 +128,12 @@
         "dateFieldSnippets": [
           "createdAt\":\"2026-12-14T01:20:38.347Z\",\"boostedAt\":\"2026-12-14T01:20:38.344Z\",\"region\":{\"name\":\"약목면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-14T01:02:03.562Z\",\"boostedAt\":\"2026-12-14T01:02:03.557Z\",\"region\":{\"name\":\"선단동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-14T00:38:28.513Z\",\"boostedAt\":\"2026-12-14T00:38:28.510Z\",\"region\":{\"name\":\"담양읍\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-14T01:25:00.208Z\",\"boostedAt\":\"2026-12-14T01:25:00.208Z\",\"region\":{\"name\":\"산본동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-14T01:08:11.635Z\",\"boostedAt\":\"2026-12-14T01:08:11.632Z\",\"region\":{\"name\":\"화봉동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-14T00:38:28.513Z\",\"boostedAt\":\"2026-12-14T00:38:28.510Z\",\"region\":{\"name\":\"담양읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-14T01:38:35.011Z\",\"boostedAt\":\"2026-12-14T01:38:35.007Z\",\"region\":{\"name\":\"전동3가\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":263,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 노트북 15인치 사무용\",\"description\"",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 노트북 15인치 사무용\",\"description\"",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1302,
-    "globalUniqueListings": 500,
-    "duplicateListingsRemoved": 802,
-    "detailQueueStart": 9,
-    "freshDetailTasks": 9,
+    "searchUniqueListings": 1282,
+    "globalUniqueListings": 511,
+    "duplicateListingsRemoved": 771,
+    "detailQueueStart": 4,
+    "freshDetailTasks": 4,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 9,
-    "detailSucceeded": 9,
+    "detailRequestsExecuted": 4,
+    "detailSucceeded": 4,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 500,
+    "postedAtResolvedFromSearch": 511,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 1,
-    "scanDurationMs": 91265,
+    "candidateCount": 0,
+    "scanDurationMs": 83252,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 294,
-        "durationMs": 12836
+        "uniqueListings": 291,
+        "durationMs": 12287
       },
       {
         "city": "의왕시",
@@ -182,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 397,
-        "durationMs": 26185
+        "uniqueListings": 351,
+        "durationMs": 25546
       },
       {
         "city": "안양시",
@@ -200,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 372,
-        "durationMs": 35382
+        "uniqueListings": 376,
+        "durationMs": 34910
       },
       {
         "city": "과천시",
@@ -212,53 +216,17 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 239,
-        "durationMs": 6786
+        "uniqueListings": 264,
+        "durationMs": 6364
       }
     ],
-    "finalCandidateCount": 1,
+    "finalCandidateCount": 0,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 91271
+    "durationMs": 83258
   },
-  "candidates": [
-    {
-      "id": "y8ies5phxn91",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 1600000,
-      "priceDropPercent": null,
-      "city": "안양시",
-      "location": "인덕원동",
-      "regionPath": "경기도 안양시 동안구 인덕원동",
-      "title": "애플 맥북프로 14 M4 실버 16GB 512GB MW2W3KH/A (새상품급)",
-      "modelHint": "애플 맥북프로 14 M4 실버 16GB 512GB MW2W3KH/A (새상품급)",
-      "cpuHint": null,
-      "cpuBaselinePass": null,
-      "gpuHint": null,
-      "vramGB": null,
-      "ramGB": 16,
-      "ambiguousMemoryGB": 16,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "16GB RAM",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "16GB",
-      "storageGB": 512,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-14T01:24:45.445Z",
-      "boostedAt": "2026-12-14T01:24:45.445Z",
-      "status": "Ongoing",
-      "description": "2026/04/09수령\n\n애플 맥북 프로 14 M4 모델 [MW2W3KH/A]\n\n10코어 CPU, 10코어 GPU, 16GB RAM, 512GB SSD\n배터리효율 100%, 충전싸이클 11회\n\n박스제외 충전기 구성품이 함께 포함되어 있어요\n엘라고 케이스도 껴져있습니다\n\n얼마 사용안해 새상품급입니다(하자없음!!)\n\n연락주세요!",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-14-m4-%EC%8B%A4%EB%B2%84-16gb-512gb-mw2w3kh-a-%EC%83%88%EC%83%81%ED%92%88%EA%B8%89-y8ies5phxn91/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    }
-  ]
+  "candidates": []
 }
