@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T07:11:16.054Z",
+  "generatedAt": "2026-12-14T07:39:16.440Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,7 +16,9 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": []
+    "warnings": [
+      "의왕시: detail failed okwp4ahqvtgo: Error: HTTP 404 Not Found"
+    ]
   },
   "rules": {
     "newnessField": "postedAt",
@@ -55,81 +57,85 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EB%8F%84%EC%8B%9C%EB%B0%94-portege-r830-%EB%B8%94%EB%9E%99-%EB%85%B8%ED%8A%B8%EB%B6%81-gd8pi1zyhasy/",
-            "href": "/kr/buy-sell/%EB%8F%84%EC%8B%9C%EB%B0%94-portege-r830-%EB%B8%94%EB%9E%99-%EB%85%B8%ED%8A%B8%EB%B6%81-gd8pi1zyhasy/",
-            "title": "도시바 Portege R830 블랙 노트북",
-            "content": "도시바 Portege R830 모델이에요. \n인텔 코어 i5 프로세서와 4GB 램을 탑재하고 있어요. \n120GB SSD저장 공간을 갖추고 있어 가볍게 사용하기 좋아요. \n간단한 사무용이나 학습용으로 활용하기 적합해요.\n윈도우10이 설치되었습니다.\n화면이상없고, DVD 장치, SD카드 슬롯 있고, HDMI 연결 됩니다. RGB도 되구요.\n전원 어댑터있고, 배터리 상태도 괜찮습니다.",
-            "price": "50000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/4bc7ce3e-34dd-479d-8e65-63855ba5c78a.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%97%90%EC%9D%B4%EC%84%9C-%ED%94%84%EB%A0%88%EB%8D%B0%ED%84%B0-%ED%97%AC%EB%A6%AC%EC%98%A4%EC%8A%A4-%EB%84%A4%EC%98%A4-16-%EB%B8%94%EB%9E%99-s%EA%B8%89-ugmzyvrmp5wc/",
+            "href": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%97%90%EC%9D%B4%EC%84%9C-%ED%94%84%EB%A0%88%EB%8D%B0%ED%84%B0-%ED%97%AC%EB%A6%AC%EC%98%A4%EC%8A%A4-%EB%84%A4%EC%98%A4-16-%EB%B8%94%EB%9E%99-s%EA%B8%89-ugmzyvrmp5wc/",
+            "title": "노트북 에이서 프레데터 헬리오스 네오 16 블랙 S급",
+            "content": "26년 6월25일 쿠팡에서 구매했습니다.(영수증있음)\n\n프레데터 헬리오스도 종류가(스팩) 여러가지 입니다.\n\n모델넘버 확인하세요.\n제꺼는 PHN16-73-90EL 입니다.\n\n제품마다 천차만별 다르니 검색할때 꼭 확인하세요.\n\n박스까지 그대로 있는 풀박스 입니다.\n\n노트북은 AS가 생명입니다.\n기간 넉넉합니다.제품등록해서 2년으로 알고 있습니다.\n\n제품은 워낙 유명해서 인터넷 및 사진과 아래사항 확인 하시면 됩니다.\n\n나이들어 지방생활에 심심하기도하고 해서 욕심내서 집이랑 회사 왔다갔다 쓰려고 구매했는데 한번도 가지고 다닌적 없네요 ㅎㅎ 그래서 정품 충전기도 10만원 이상하는데 하나더 구매해서 2개 있습니다.\n\n개임은 스타만 했습니다 ㅡㅡ;;\n\n프리도스 제품이며 윈도우 설치해서 정품인증받아 사용중입니다.\n\n판매이유는 \n\n첫째가 올해 졸업하는데 아이패드 사달라네요.\n\n또 곧 지방생활 끝내고 올라가면 더 쓸일 없을듯 한구요.\n\n문의사항 있으시면 연락주세요.\n\n가격 제안 및 이유있는 네고 받습니다. \n\n거래는 직거래 선호하고\n\n평일은 보은\n금요일 포함 주말은 의왕역 근처\n\n가능합니다.\n\n인텔 코어 울트라 9 270 최상위 프로세서\nRTX 5070 그래픽을 탑재한 게이밍 노트북이에요. \n16인치 WQXGA 240Hz \n1TB Gen4\nDDR 6400 32G",
+            "price": "2320000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1796626345830ea33eb2f59fb69a681d1e5f79468ad67c0aff6f75da3867e9bc00b21be9d89450.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-07T07:07:54.744Z",
+            "boostedAt": "2026-12-14T07:11:21.002Z",
+            "region": {
+              "name": "삼동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.319617,
+                "longitude": 126.9635359
+              },
+              {
+                "latitude": 36.4840413,
+                "longitude": 127.725682
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/asus-n55s-%EC%8B%9C%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-gt555m-m92wtuufd4yf/",
+            "href": "/kr/buy-sell/asus-n55s-%EC%8B%9C%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-gt555m-m92wtuufd4yf/",
+            "title": "ASUS N55S 시리즈 노트북 i5 8GB GT555M",
+            "content": "인텔 i5 프로세서와 8GB 램이 탑재된 ASUS N55S 시리즈 노트북이에요. NVIDIA GeForce GT 555M 그래픽 카드가 포함되어 있어요. 가벼운 작업이나 영상 시청용으로 활용하기 좋아요.ssd128g",
+            "price": "80000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/150adf88-677a-4d0d-bc79-c2aaf289a185.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-14T07:00:51.193Z",
-            "boostedAt": "2026-12-14T07:00:51.192Z",
+            "createdAt": "2026-11-30T08:17:52.021Z",
+            "boostedAt": "2026-12-14T07:36:39.164Z",
             "region": {
-              "name": "중리동"
+              "name": "범물1동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.8588719,
-                "longitude": 128.5413077
+                "latitude": 35.8226202,
+                "longitude": 128.6428468
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/hp-%ED%95%98%EC%9D%B4%ED%8D%BC%EC%97%91%EC%8A%A4-%EC%98%A4%EB%A9%98-16-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-5060-%EB%9D%BC%EC%9D%B4%EC%A0%A0-ai-24gb-512gb-jyatu7e7fm8h/",
-            "href": "/kr/buy-sell/hp-%ED%95%98%EC%9D%B4%ED%8D%BC%EC%97%91%EC%8A%A4-%EC%98%A4%EB%A9%98-16-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-5060-%EB%9D%BC%EC%9D%B4%EC%A0%A0-ai-24gb-512gb-jyatu7e7fm8h/",
-            "title": "HP 하이퍼엑스 오멘 16 게이밍 노트북 (RTX 5060 / 라이젠 AI / 24GB / 512GB)",
-            "content": ":\n2026년 10월 7일에 구매한 HP 2026 하이퍼엑스 오멘 16 (16-ap1075AX) 모델 판매합니다.\n데스크탑을 새로 맞추게 되어 내놓습니다.\n실사용 시간 200시간 미만으로 상태 매우 깨끗하며, 구매 당시 구성품 및 박스 모두 그대로 보관 중입니다.\n\n[주요 사양]\n * 모델명: HP 하이퍼엑스 오멘 16 (16-ap1075AX / Shadow Black)\n * CPU: AMD 라이젠 AI 400 시리즈 (NPU 50 TOPS)\n * GPU: RTX 5060\n * 램 / 저장장치: 24GB / 512GB\n * 디스플레이: 16인치 WQXGA(2560x1600) / 240Hz 주사율 / 500nits 밝기\n * 기타: 8K 폴링레이트 키보드, Wi-Fi 7 무선랜 지원\n * OS: Free DOS (윈도우 미설치 모델이나 제가 11로 설치해뒀어요)\n\n[거래 안내]\n * 구매일자: 2026년 10월 7일 수령 (구매내역 인증 가능)\n * 구성품: 본체, 정품 충전기, 오리지널 박스 풀구성\n * 거래방식: 안양 직거래 우선 (직접 상태 확인 후 거래 원합니다)\n관심 있으신 분은 편하게 채팅 주세요!\n",
-            "price": "1500000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/552bfff8-e077-4671-b14e-d73e98a6ced3.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-3230m-%ED%99%94%EC%9D%B4%ED%8A%B8-bubyxqxnvgeu/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-3230m-%ED%99%94%EC%9D%B4%ED%8A%B8-bubyxqxnvgeu/",
+            "title": "삼성 노트북 i5-3230M 화이트",
+            "content": "Intel Core i5-3230M CPU와 8GB RAM을 탑재한 삼성 노트북이에요. 2GB 그래픽 카드와 238GB 저장 공간을 갖추고 있어요. 어댑터가 함께 구성되어 있어요. 가벼운 사무용이나 학습용으로 활용하기 좋아요.",
+            "price": "90000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/8a478564-75e2-4294-96e8-19ee2d0b4aff.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-06T09:13:20.519Z",
-            "boostedAt": "2026-12-14T06:30:32.255Z",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-14T07:29:18.955Z",
+            "boostedAt": "2026-12-14T07:29:18.953Z",
             "region": {
-              "name": "안양동"
+              "name": "오창읍"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.4033145,
-                "longitude": 126.9203354
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/lg%EA%B7%B8%EB%9E%A8-10%EC%84%B8%EB%8C%80-i7-16gb-%ED%8C%9D%EB%8B%88%EB%8B%A4-yafecp3coj8v/",
-            "href": "/kr/buy-sell/lg%EA%B7%B8%EB%9E%A8-10%EC%84%B8%EB%8C%80-i7-16gb-%ED%8C%9D%EB%8B%88%EB%8B%A4-yafecp3coj8v/",
-            "title": "LG그램 10세대 i7 16GB  팝니다.",
-            "content": "모델 : 17Z90N\n연식 : 2020.04\nCPU : i7-1065G7\nRAM : 16GB(8+8)\nSSD : 256GB+256GB\nOS : 윈도우11pro 정품 \n어댑터 : LG정품\nUSB-C PD 충전 가능\n\n생활 스크래치나 테두리 칠 까짐 외 상태 좋습니다.\n액정도 깨끗합니다.\n윈도우11프로 클린설치 되어있습니다.\n\n\n",
-            "price": "570000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/f7edf354-b2e3-4989-8bdd-a8280f14f34d.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-11-20T01:25:19.750Z",
-            "boostedAt": "2026-12-14T06:38:38.369Z",
-            "region": {
-              "name": "안양6동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.3931162,
-                "longitude": 126.9297483
+                "latitude": 36.7203792,
+                "longitude": 127.428618
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-14T07:00:51.193Z\",\"boostedAt\":\"2026-12-14T07:00:51.192Z\",\"region\":{\"name\":\"중리동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-06T09:13:20.519Z\",\"boostedAt\":\"2026-12-14T06:30:32.255Z\",\"region\":{\"name\":\"안양동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-20T01:25:19.750Z\",\"boostedAt\":\"2026-12-14T06:38:38.369Z\",\"region\":{\"name\":\"안양6동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-11T07:38:12.488Z\",\"boostedAt\":\"2026-12-14T06:59:01.500Z\",\"region\":{\"name\":\"성현동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-10-27T08:45:38.969Z\",\"boostedAt\":\"2026-12-14T06:53:04.769Z\",\"region\":{\"name\":\"해양동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-07T07:07:54.744Z\",\"boostedAt\":\"2026-12-14T07:11:21.002Z\",\"region\":{\"name\":\"삼동\"},\"category\":null,\"contentCoord",
+          "createdAt\":\"2026-11-30T08:17:52.021Z\",\"boostedAt\":\"2026-12-14T07:36:39.164Z\",\"region\":{\"name\":\"범물1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-14T07:29:18.955Z\",\"boostedAt\":\"2026-12-14T07:29:18.953Z\",\"region\":{\"name\":\"오창읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-06T13:34:12.907Z\",\"boostedAt\":\"2026-12-14T07:11:07.127Z\",\"region\":{\"name\":\"평리2동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-14T07:32:57.870Z\",\"boostedAt\":\"2026-12-14T07:32:57.870Z\",\"region\":{\"name\":\"오금동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":268,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"도시바 Portege R830 블랙 노트북\",\"desc",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":265,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"노트북 에이서 프레데터 헬리오스 네오 16 블랙 S급\"",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +143,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1310,
-    "globalUniqueListings": 525,
-    "duplicateListingsRemoved": 785,
-    "detailQueueStart": 19,
-    "freshDetailTasks": 19,
+    "searchUniqueListings": 1311,
+    "globalUniqueListings": 523,
+    "duplicateListingsRemoved": 788,
+    "detailQueueStart": 21,
+    "freshDetailTasks": 21,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 19,
-    "detailSucceeded": 19,
-    "detailFailed": 0,
-    "detail404": 0,
+    "detailRequestsExecuted": 21,
+    "detailSucceeded": 20,
+    "detailFailed": 1,
+    "detail404": 1,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 525,
+    "postedAtResolvedFromSearch": 523,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 112462,
+    "candidateCount": 2,
+    "scanDurationMs": 106865,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +172,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 288,
-        "durationMs": 21641
+        "uniqueListings": 286,
+        "durationMs": 13122
       },
       {
         "city": "의왕시",
@@ -183,7 +189,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 405,
-        "durationMs": 25738
+        "durationMs": 25862
       },
       {
         "city": "안양시",
@@ -200,8 +206,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 379,
-        "durationMs": 35412
+        "uniqueListings": 381,
+        "durationMs": 35518
       },
       {
         "city": "과천시",
@@ -212,17 +218,88 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 238,
-        "durationMs": 7028
+        "uniqueListings": 239,
+        "durationMs": 7036
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 2,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 112467
+    "durationMs": 106872
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "1cma1u8p2ntf",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 1290000,
+      "priceDropPercent": null,
+      "city": "군포시",
+      "location": "오금동",
+      "regionPath": "경기도 군포시 오금동",
+      "title": "맥북에어 M3 15인치 16메모리512GB 배터리100",
+      "modelHint": "맥북에어 M3 15인치 16메모리512GB 배터리100",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-14T07:32:57.870Z",
+      "boostedAt": "2026-12-14T07:32:57.870Z",
+      "status": "Ongoing",
+      "description": "129만원 급처 금정역쪽 거래합니다\n\n거의새거에요 ~\n\n올해 26년2월말 유베이스에서 부분리퍼받았어요\n애케플만료전 받았구요 요즘전체리퍼는 잘 안해주더라구요\n배터리새걸로 바꿔서 100% 사이클4회\n메인보드교체해주는데 전쟁 부품수급부족으로\n256GB인데 512GB로 바꿔서 받았습니다~\n16메모리에 512GB 입니다\n그후 거의 안쓰다가 판매합니다\n풀박스(어댑터 애플듀얼어댑터로 변경)\n구입후 안쓴 가죽파우치랑 투명케이스도 드립니다",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m3-15%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC512gb-%EB%B0%B0%ED%84%B0%EB%A6%AC100-1cma1u8p2ntf/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "6a6y85j8hw84",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 830000,
+      "priceDropPercent": null,
+      "city": "군포시",
+      "location": "재궁동",
+      "regionPath": "경기도 군포시 재궁동",
+      "title": "맥북에어 M2 13인치 16메모리256GB 배터리95",
+      "modelHint": "맥북에어 M2 13인치 16메모리256GB 배터리95",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-14T07:35:21.090Z",
+      "boostedAt": "2026-12-14T07:35:21.090Z",
+      "status": "Ongoing",
+      "description": "8아닌 16메모리입니다 기변으로 판매\n83만 처분해요 군포 금정역쪽 거래합니다\n\n정면에 칠벗겨짐 스크레치, \n테두리 사진에 나온 자잘한까짐 있습니다\n파손이나 큰파임 없어요^^\n22년출시지만 늦게구매해서 2025년6월말구입\n올해26년6월말 보증만료\n배터리95% 사이클150회미만 최상입니다\n풀박스 구성품 모두 있어요^^",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m2-13%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC256gb-%EB%B0%B0%ED%84%B0%EB%A6%AC95-6a6y85j8hw84/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
