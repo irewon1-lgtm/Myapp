@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T01:41:16.433Z",
+  "generatedAt": "2026-12-14T01:54:56.185Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -99,28 +99,24 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-nt550xda-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-%ED%95%98%EB%93%9Cx-xdh4qu15t12u/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-nt550xda-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-%ED%95%98%EB%93%9Cx-xdh4qu15t12u/",
-            "title": "삼성 NT550XDA 노트북 팝니다.( 하드X )",
-            "content": "삼성 NT550XDA 모델 노트북 판매합니다. 인텔 셀러론 6305 프로세서와 8GB 램이 탑재된 삼성 노트북이에요. 깔끔한 그레이 색상이라 디자인이 세련되고 보기 좋습니다. 외관 상태도 전반적으로 깨끗하게 관리되어 있습니다. 추가 문의 없으시면 바로 안전결제 해주시면 됩니다!\n\n배터리 방전 추정\n하드 탈거 X\n메모리 8G\n\nSSD만 장착하시고 배터리는 3~5만원 안에 해결 가능하실겁니다. \n업그레이드만 잘 하셔서 휘뚜루마뚜루 쓰실분 찾습니다.\n\n구성품 \n노트북 & 어댑터",
-            "price": "130000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/88f43c11-8490-4077-9dcd-7747f371a6a2.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/a%EA%B8%89-%EA%B9%A8%EB%81%97%ED%95%9C-%EA%B0%80%EC%84%B1%EB%B9%84-%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-i5-vqs2x8mtg192/",
+            "href": "/kr/buy-sell/a%EA%B8%89-%EA%B9%A8%EB%81%97%ED%95%9C-%EA%B0%80%EC%84%B1%EB%B9%84-%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-i5-vqs2x8mtg192/",
+            "title": "A급 깨끗한 가성비 삼성노트북 i5",
+            "content": "가성비좋은 15.6인치 삼성노트북\ni5 5200u 8램128ssd hd5500\n윈도우11에 한글오피스 액셀등설치\n빠릿하고 큰화면에 눈의피로도적음\n노트북+충전기 드려요 \n",
+            "price": "200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/0ed8cb19-83b9-43a5-ae35-4b72ff9bf798.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-14T01:25:00.208Z",
-            "boostedAt": "2026-12-14T01:25:00.208Z",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-14T01:48:55.126Z",
+            "boostedAt": "2026-12-14T01:48:55.123Z",
             "region": {
-              "name": "산본동"
+              "name": "우산동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.3899695,
-                "longitude": 126.9595182
-              },
-              {
-                "latitude": 37.3514245,
-                "longitude": 126.9268597
+                "latitude": 35.1631628,
+                "longitude": 126.8088244
               }
             ]
           }
@@ -128,12 +124,12 @@
         "dateFieldSnippets": [
           "createdAt\":\"2026-12-14T01:20:38.347Z\",\"boostedAt\":\"2026-12-14T01:20:38.344Z\",\"region\":{\"name\":\"약목면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-14T01:02:03.562Z\",\"boostedAt\":\"2026-12-14T01:02:03.557Z\",\"region\":{\"name\":\"선단동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-14T01:25:00.208Z\",\"boostedAt\":\"2026-12-14T01:25:00.208Z\",\"region\":{\"name\":\"산본동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-14T01:48:55.126Z\",\"boostedAt\":\"2026-12-14T01:48:55.123Z\",\"region\":{\"name\":\"우산동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-14T00:38:28.513Z\",\"boostedAt\":\"2026-12-14T00:38:28.510Z\",\"region\":{\"name\":\"담양읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-14T01:38:35.011Z\",\"boostedAt\":\"2026-12-14T01:38:35.007Z\",\"region\":{\"name\":\"전동3가\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-14T01:25:00.208Z\",\"boostedAt\":\"2026-12-14T01:25:00.208Z\",\"region\":{\"name\":\"산본동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 노트북 15인치 사무용\",\"description\"",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":259,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 노트북 15인치 사무용\",\"description\"",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -141,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1282,
-    "globalUniqueListings": 511,
-    "duplicateListingsRemoved": 771,
-    "detailQueueStart": 4,
-    "freshDetailTasks": 4,
+    "searchUniqueListings": 1274,
+    "globalUniqueListings": 489,
+    "duplicateListingsRemoved": 785,
+    "detailQueueStart": 3,
+    "freshDetailTasks": 3,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 4,
-    "detailSucceeded": 4,
+    "detailRequestsExecuted": 3,
+    "detailSucceeded": 3,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 511,
+    "postedAtResolvedFromSearch": 489,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 83252,
+    "scanDurationMs": 83132,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 291,
-        "durationMs": 12287
+        "uniqueListings": 292,
+        "durationMs": 12606
       },
       {
         "city": "의왕시",
@@ -186,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 351,
-        "durationMs": 25546
+        "uniqueListings": 395,
+        "durationMs": 25764
       },
       {
         "city": "안양시",
@@ -204,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 376,
-        "durationMs": 34910
+        "uniqueListings": 351,
+        "durationMs": 35178
       },
       {
         "city": "과천시",
@@ -216,8 +212,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 264,
-        "durationMs": 6364
+        "uniqueListings": 236,
+        "durationMs": 6745
       }
     ],
     "finalCandidateCount": 0,
@@ -226,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 83258
+    "durationMs": 83137
   },
   "candidates": []
 }
