@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T10:52:02.026Z",
+  "generatedAt": "2026-12-14T11:18:32.228Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -81,28 +81,6 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-13z980-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-mbjxuuvjnn3j/",
-            "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-13z980-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-mbjxuuvjnn3j/",
-            "title": "LG 그램 13Z980 화이트 노트북",
-            "content": "LG 그램 13Z980 모델 화이트 색상입니다.\n생활 기스 있고요 공장 초기화 완료했습니다.",
-            "price": "200000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/94f1d85e432acb7025290d51aea8845fe0c5fe9cf3be42cd1e3464858ff838bb_0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-14T10:48:30.815Z",
-            "boostedAt": "2026-12-14T10:48:30.814Z",
-            "region": {
-              "name": "용산동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.8585896,
-                "longitude": 128.5304723
-              }
-            ]
-          },
-          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-3sepep73whzk/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-3sepep73whzk/",
             "title": "삼성 노트북 화이트",
@@ -123,17 +101,39 @@
                 "longitude": 128.5748254
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/hp-%EC%97%98%EB%A6%AC%ED%8A%B8%EB%B6%81-i7-32g-512g-%EB%93%9C%EB%9E%98%EA%B3%A4%ED%94%8C%EB%9D%BC%EC%9D%B4g2-%ED%84%B0%EC%B9%98%ED%8C%A8%EB%84%90-p6nsz4se8bqf/",
+            "href": "/kr/buy-sell/hp-%EC%97%98%EB%A6%AC%ED%8A%B8%EB%B6%81-i7-32g-512g-%EB%93%9C%EB%9E%98%EA%B3%A4%ED%94%8C%EB%9D%BC%EC%9D%B4g2-%ED%84%B0%EC%B9%98%ED%8C%A8%EB%84%90-p6nsz4se8bqf/",
+            "title": "HP 엘리트북 i7/32G/512G 드래곤플라이G2 터치패널",
+            "content": "인텔 11세대 i7 프로세서와 32GB 램을 탑재한 고성능 노트북이에요. 512GB SSD가 장착되어 있어 저장 공간도 넉넉해요. 업무용이나 학습용으로 활용하기에 아주 적합한 사양이에요. 깔끔한 디자인을 선호하시는 분들께 추천해요.\n\n터치패널로 사용하기 쉽고 360도 회전하여 태블릿 용도로도 사용가능합니다.\n\n데스크탑을 주로 사용하게 되어 판매합니다",
+            "price": "490000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/4dc53c24-89f4-4ffe-93e8-7097719a9eb1.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-06T11:32:07.255Z",
+            "boostedAt": "2026-12-14T11:08:14.385Z",
+            "region": {
+              "name": "비산3동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.4028111,
+                "longitude": 126.9431697
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
           "createdAt\":\"2026-11-08T04:59:28.040Z\",\"boostedAt\":\"2026-12-14T10:49:11.341Z\",\"region\":{\"name\":\"비산동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-14T10:48:30.815Z\",\"boostedAt\":\"2026-12-14T10:48:30.814Z\",\"region\":{\"name\":\"용산동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-14T10:42:27.561Z\",\"boostedAt\":\"2026-12-14T10:42:27.557Z\",\"region\":{\"name\":\"원대동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-06T11:32:07.255Z\",\"boostedAt\":\"2026-12-14T11:08:14.385Z\",\"region\":{\"name\":\"비산3동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-04T14:28:37.564Z\",\"boostedAt\":\"2026-12-14T10:45:28.157Z\",\"region\":{\"name\":\"삼동\"},\"category\":null,\"contentCoord",
-          "createdAt\":\"2026-12-14T10:46:12.952Z\",\"boostedAt\":\"2026-12-14T10:46:12.943Z\",\"region\":{\"name\":\"신림동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-14T10:48:30.815Z\",\"boostedAt\":\"2026-12-14T10:48:30.814Z\",\"region\":{\"name\":\"용산동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":265,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"인텔 셀러론 B800 도시바 C650 노트북 일본자판\"",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":266,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"인텔 셀러론 B800 도시바 C650 노트북 일본자판\"",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -142,23 +142,23 @@
       }
     },
     "searchUniqueListings": 1320,
-    "globalUniqueListings": 523,
-    "duplicateListingsRemoved": 797,
-    "detailQueueStart": 12,
-    "freshDetailTasks": 12,
+    "globalUniqueListings": 511,
+    "duplicateListingsRemoved": 809,
+    "detailQueueStart": 8,
+    "freshDetailTasks": 8,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 12,
-    "detailSucceeded": 12,
+    "detailRequestsExecuted": 8,
+    "detailSucceeded": 8,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 523,
+    "postedAtResolvedFromSearch": 511,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 2,
-    "scanDurationMs": 95824,
+    "scanDurationMs": 90561,
     "cities": [
       {
         "city": "군포시",
@@ -171,7 +171,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 287,
-        "durationMs": 12835
+        "durationMs": 12787
       },
       {
         "city": "의왕시",
@@ -186,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 407,
-        "durationMs": 26179
+        "uniqueListings": 400,
+        "durationMs": 26097
       },
       {
         "city": "안양시",
@@ -204,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 386,
-        "durationMs": 35613
+        "uniqueListings": 369,
+        "durationMs": 35635
       },
       {
         "city": "과천시",
@@ -216,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 240,
-        "durationMs": 6926
+        "uniqueListings": 264,
+        "durationMs": 6752
       }
     ],
     "finalCandidateCount": 2,
@@ -226,39 +226,39 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 95830
+    "durationMs": 90567
   },
   "candidates": [
     {
-      "id": "2ugrscvcgn82",
-      "changeType": "price_drop",
-      "previousPrice": 150000,
-      "price": 120000,
-      "priceDropPercent": 20,
-      "city": "안양시",
-      "location": "비산동",
-      "regionPath": "경기도 안양시 동안구 비산동",
-      "title": "HP노트북 i5-5200U EliteBook 840 G2",
-      "modelHint": "HP노트북 i5-5200U EliteBook 840 G2",
+      "id": "rmqcncp1ogxd",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 500000,
+      "priceDropPercent": null,
+      "city": "과천시",
+      "location": "문원동",
+      "regionPath": "경기도 과천시 문원동",
+      "title": "ASUS GA502IA 팝니다.",
+      "modelHint": "ASUS GA502IA 팝니다.",
       "cpuHint": null,
       "cpuBaselinePass": null,
-      "gpuHint": "Radeon R7 M260X",
+      "gpuHint": null,
       "vramGB": null,
       "ramGB": null,
       "ambiguousMemoryGB": 16,
       "hardwareReviewStatus": "CHECK_MEMORY_GPU",
       "ramEvidence": null,
       "vramEvidence": null,
-      "ambiguousMemoryEvidence": "16GB",
-      "storageGB": 128,
+      "ambiguousMemoryEvidence": "16gb",
+      "storageGB": null,
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "specConfidence": "needs_review",
-      "postedAt": "2026-11-12T03:36:06.301Z",
-      "boostedAt": "2026-12-14T10:49:04.589Z",
+      "postedAt": "2026-12-14T11:04:41.983Z",
+      "boostedAt": "2026-12-14T11:04:41.982Z",
       "status": "Ongoing",
-      "description": "AI시세는 질문 의도나 질문자의 입장에 따라 답변이  현저히 다르므로 매우 의미없습니다\n각 중고앱 매물 시세 참고바랍니다\n네고 요청에는 답변드리지 않으니 양해바랍니다\n\n자판 C가 지워진것 외에 전반적으로 양호합니다\n케이스 훼손된곳 없어요\n\n내구성 우수하기로 유명한 모델입니다\n\n배터리 상태 매우 양호(사진 참고)하여 이동시에도 유용합니다\n\n포인팅 스틱 마우스 장착된 스팩이고\n터치패드까지 함께 사용하여 편해요\n\nWin11 os\n자세한 스팩은 사진 참고바랍니다\n구성품은 노트북과 정품어댑터입니다 \n\n*AI 상세설명*\n\n1. 모델명 및 출시가격\n​모델명: HP EliteBook 840 G2\n​출시 연도: 2015년\n​출시 당시 가격: 약 150만 원 ~ 180만 원대 (기업용 프리미엄 라인업으로 구성 옵션 및 환율에 따라 약 1,500유로 / 1,600달러 선에 출시)\n\n구분 상세 사양\n운영체제 (OS) Windows 11 Pro (정품 인증 완료)\n프로세서 (CPU) Intel Core i5-5200U (5세대 브로드웰, 2코어 4스레드, 기본 2.20GHz / 최대 2.70GHz)\n메모리 (RAM) 8GB DDR3 (듀얼 슬롯 지원, 최대 16GB 확장 가능)\n그래픽 (GPU) 외장: AMD Radeon R7 M260X (1GB)\n내장: Intel HD Graphics 5500\n저장장치 (SSD) 총 160GB 구성 (삼성 128GB SSD + LITEON 32GB M.2 캐시 SSD)\n디스플레이 14인치 안티글레어(빛반사 방지) LED\n무게 / 두께 약 1.58kg / 21mm (슬림 비즈니스 울트라북 규격)\n\n3. 제품 장점\n​비즈니스 라인업 특유의 내구성: HP의 최상위 기업용 라인업(EliteBook)으로 미국 국방성 내구성 테스트(MIL-STD 810G)를 통과한 튼튼한 설계와 생활 방수(배수구 포함) 백라이트 키보드를 갖추고 있습니다.\n\n​우수한 확장성과 유지보수: 하판의 레버를 당기면 드라이버 없이도 커버가 열려 배터리 교체, RAM 증설, SSD 교체가 매우 간편합니다.\n​풍부한 입출력 포트: 별도의 변환 젠더(허브) 없이도 USB 3.0 포트 4개, 유선 랜(RJ-45), 디스플레이포트(DP), VGA 포트, SD카드 리더기를 바로 사용할 수 있습니다.\n\n​외장 그래픽 탑재 옵션: 일반 내장 그래픽 모델과 달리 AMD Radeon R7 M260X 외장 그래픽이 포함된 상위 구성 모델입니다.\n\n​4. 현재 기준 체감 성능\n​사무 및 학습용 (원활): 한글(HWP), MS 오피스(엑셀·파워포인트·워드), 웹서핑, 유튜브 1080p 영상 시청, 온라인 강의 등 일반적인 문서 작업과 멀티태스킹은 쾌적하게 구동됩니다.\n\n게임 및 고사양 작업 (제한적): 최신 3D 게임이나 고화질 영상 편집, 무거운 디자인 작업에는 적합하지 않습니다. (스타크래프트 리마스터, 롤 등 저사양 캐주얼 게임읃 옵션 타협 후 구동 가능합니다.)",
-      "url": "https://www.daangn.com/kr/buy-sell/hp%EB%85%B8%ED%8A%B8%EB%B6%81-i5-5200u-elitebook-840-g2-2ugrscvcgn82/",
+      "description": "4800hs 2060 16gb 1tb 조합입니다.\n\n아마도 램이랑 SSD만 빼다 파셔도 30은 건지실듯.\n\n분해하기 귀찮아서 그냥 팝니다.\n\n하자: 예전에 SSD교체한답시고 나사 풀어서 잘못 결착해서 봉긋 솟아오른 부위가 4곳 있습니다.\n\n시세보다 싸게팝니다.",
+      "url": "https://www.daangn.com/kr/buy-sell/asus-ga502ia-%ED%8C%9D%EB%8B%88%EB%8B%A4-rmqcncp1ogxd/",
       "favoriteCount": 0,
       "chatCount": 0,
       "sellerName": null,
@@ -268,8 +268,8 @@
       "id": "exbfm5t2ssbd",
       "changeType": "price_drop",
       "previousPrice": 1290000,
-      "price": 1290000,
-      "priceDropPercent": 0,
+      "price": 1280000,
+      "priceDropPercent": 0.8,
       "city": "의왕시",
       "location": "삼동",
       "regionPath": "경기도 의왕시 삼동",
@@ -290,7 +290,7 @@
       "llmReason": "RAM 32GB 이상 확정 후보",
       "specConfidence": "confirmed",
       "postedAt": "2026-12-04T14:28:37.564Z",
-      "boostedAt": "2026-12-11T11:45:21.979Z",
+      "boostedAt": "2026-12-14T10:45:28.157Z",
       "status": "Ongoing",
       "description": "HP빅터스15인치 게이밍 노트북 \n15-fb2061AX 라이젠5 8000\n윈도우11홈 정품\n설치된 RAM 32GB \n저장소 1TB \n그레픽-지포스RTX4060\n실사용 1년미만 몇개월정도사용   데스크탑이 있어서 노트북은 거의 사용 잘 안하고 보관만했고 사용하더라도 아주잠깐씩  정도만해서  상태는 아주 좋습니다 \n제가 컴퓨터를 잘 모르니 상품 검색 확인하시고  필요하신분 거래 주세요  \n노트북박스포함 따로구매한 가방(노트북거치됨)도 같이드릴게요, 구매때받은 마우스패드(미사용) 드림\n거리만 가차우시면 차량으로 배달가능\n직거래입니다 \n장소는 협의후...",
       "url": "https://www.daangn.com/kr/buy-sell/hp%EB%B9%85%ED%84%B0%EC%8A%A415%EC%9D%B8%EC%B9%98-%EC%9C%88%EB%8F%84%EC%9A%B011%ED%99%88-32gb-1tb-rtx4060%EA%B2%8C%EC%9D%B4%EB%B0%8D%EB%85%B8%ED%8A%B8%EB%B6%81-exbfm5t2ssbd/",
