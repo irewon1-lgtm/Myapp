@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T22:17:25.583Z",
+  "generatedAt": "2026-12-15T22:33:23.152Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -103,28 +103,24 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r4p-%ED%99%94%EC%9D%B4%ED%8A%B8-grptswm4r613/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt500r4p-%ED%99%94%EC%9D%B4%ED%8A%B8-grptswm4r613/",
-            "title": "삼성 노트북 NT500R4P 화이트",
-            "content": "인텔 셀러론 CPU와 4GB RAM\n삼성 노트북이에요. 120GB 저장 공간을 갖추고 있어 가벼운 용도로 사용하기 좋아요. \n깔끔한 화이트 색상\n윈도우 및 오피스 설치완료",
-            "price": "80000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1796911932764718f68358e04afc95ec9a97f5b96950c50c83f894e31701e9518442d5b55ead70.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-%EC%83%89%EC%83%81-52bikda7g87f/",
+            "href": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-%EC%83%89%EC%83%81-52bikda7g87f/",
+            "title": "LG 노트북 블랙 색상",
+            "content": "LG 브랜드의 깔끔한 블랙 색상 노트북이에요. 전용 노트북 가방과 충전 어댑터가 함께 구성되어 있어요. 가볍게 휴대하며 사용하기 좋은 구성이에요.\n상태 기스하나없이 잘관리됐습니다.",
+            "price": "50000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/4e34d04d-174f-4848-89a9-0561bcef6a0a.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-10T14:15:39.598Z",
-            "boostedAt": "2026-12-15T22:04:58.751Z",
+            "createdAt": "2026-12-13T05:12:08.802Z",
+            "boostedAt": "2026-12-15T21:12:46.196Z",
             "region": {
-              "name": "삼평동"
+              "name": "향촌동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.4071281,
-                "longitude": 127.1154673
-              },
-              {
-                "latitude": 37.4145543,
-                "longitude": 127.112679
+                "latitude": 34.933719,
+                "longitude": 128.0992428
               }
             ]
           }
@@ -132,12 +128,12 @@
         "dateFieldSnippets": [
           "createdAt\":\"2026-10-11T08:48:39.468Z\",\"boostedAt\":\"2026-12-15T22:04:03.775Z\",\"region\":{\"name\":\"옥계동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-15T20:23:42.344Z\",\"boostedAt\":\"2026-12-15T20:23:42.344Z\",\"region\":{\"name\":\"원평2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-10T14:15:39.598Z\",\"boostedAt\":\"2026-12-15T22:04:58.751Z\",\"region\":{\"name\":\"삼평동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-13T05:12:08.802Z\",\"boostedAt\":\"2026-12-15T21:12:46.196Z\",\"region\":{\"name\":\"향촌동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-15T22:14:01.717Z\",\"boostedAt\":\"2026-12-15T22:14:01.715Z\",\"region\":{\"name\":\"성산제2동\"},\"category\":null,\"contentCo"
+          "createdAt\":\"2026-12-10T14:15:39.598Z\",\"boostedAt\":\"2026-12-15T22:04:58.751Z\",\"region\":{\"name\":\"삼평동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-07T05:26:24.939Z\",\"boostedAt\":\"2026-12-15T20:43:08.930Z\",\"region\":{\"name\":\"화봉동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":260,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 NT700G7C-S81US\",\"descri",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 NT700G7C-S81US\",\"descri",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -145,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1356,
-    "globalUniqueListings": 529,
-    "duplicateListingsRemoved": 827,
-    "detailQueueStart": 6,
-    "freshDetailTasks": 6,
+    "searchUniqueListings": 1313,
+    "globalUniqueListings": 498,
+    "duplicateListingsRemoved": 815,
+    "detailQueueStart": 0,
+    "freshDetailTasks": 0,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 6,
-    "detailSucceeded": 6,
+    "detailRequestsExecuted": 0,
+    "detailSucceeded": 0,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 529,
+    "postedAtResolvedFromSearch": 498,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 87978,
+    "scanDurationMs": 79687,
     "cities": [
       {
         "city": "군포시",
@@ -174,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 289,
-        "durationMs": 12779
+        "uniqueListings": 288,
+        "durationMs": 12528
       },
       {
         "city": "의왕시",
@@ -190,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 400,
-        "durationMs": 25911
+        "uniqueListings": 396,
+        "durationMs": 25609
       },
       {
         "city": "안양시",
@@ -208,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 404,
-        "durationMs": 35653
+        "uniqueListings": 366,
+        "durationMs": 35146
       },
       {
         "city": "과천시",
@@ -221,7 +217,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 263,
-        "durationMs": 6812
+        "durationMs": 6187
       }
     ],
     "finalCandidateCount": 0,
@@ -230,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 87983
+    "durationMs": 79693
   },
   "candidates": []
 }
