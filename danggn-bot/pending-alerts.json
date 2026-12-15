@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T05:52:45.281208Z",
+  "updatedAt": "2026-12-15T06:29:47.579693Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -25080,9 +25080,9 @@
     "rg22wu7ugkuw": {
       "id": "rg22wu7ugkuw",
       "title": "맥북프로 M2 13인치, 메모리16기가, 배터리100%",
-      "price": 930000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 899000,
+      "previousPrice": 930000,
+      "changeType": "price_drop",
       "city": "군포시",
       "location": "부곡동",
       "cpuHint": null,
@@ -25100,7 +25100,7 @@
       "postedAt": "2026-12-15T03:37:56.094Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-m2-13%EC%9D%B8%EC%B9%98-%EB%A9%94%EB%AA%A8%EB%A6%AC16%EA%B8%B0%EA%B0%80-%EB%B0%B0%ED%84%B0%EB%A6%AC100-rg22wu7ugkuw/",
       "firstAlertedAt": "2026-12-15T03:54:03.405476Z",
-      "lastCandidateAt": "2026-12-15T03:54:03.405476Z"
+      "lastCandidateAt": "2026-12-15T06:29:47.579693Z"
     },
     "e6z9jifxn4uh": {
       "id": "e6z9jifxn4uh",
@@ -25201,6 +25201,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-x1-carbon-i5-8gb-128gb-y76dcb5kup98/",
       "firstAlertedAt": "2026-12-15T05:20:25.187206Z",
       "lastCandidateAt": "2026-12-15T05:20:25.187206Z"
+    },
+    "fhupwnerw4tb": {
+      "id": "fhupwnerw4tb",
+      "title": "레노버 LOQ 15ARP9 4060노트북 판매합니다",
+      "price": 2100000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "군포1동",
+      "cpuHint": null,
+      "gpuHint": "RTX 4060",
+      "vramGB": null,
+      "ramGB": 64,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "RAM : 64",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "32G",
+      "storageGB": 512,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-15T06:17:37.983Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-loq-15arp9-4060%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-fhupwnerw4tb/",
+      "firstAlertedAt": "2026-12-15T06:29:47.579693Z",
+      "lastCandidateAt": "2026-12-15T06:29:47.579693Z"
     }
   }
 }
