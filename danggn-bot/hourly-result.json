@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T18:38:33.218Z",
+  "generatedAt": "2026-12-15T18:54:17.246Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%ED%8C%9D%EB%8B%88%EB%8B%A4-husv7v1hue84/",
+            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%ED%8C%9D%EB%8B%88%EB%8B%A4-husv7v1hue84/",
+            "title": "레노버 팝니다.",
+            "content": "사진 참조",
+            "price": "1200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/fedf951f-1d0d-4b17-8ce3-75f905440acd.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-15T18:46:48.251Z",
+            "boostedAt": "2026-12-15T18:46:48.249Z",
+            "region": {
+              "name": "평리2동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.8731808,
+                "longitude": 128.5554841
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/lg-17u70p-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B7%B8%EB%A0%88%EC%9D%B4-8trvuyvxdedm/",
             "href": "/kr/buy-sell/lg-17u70p-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B7%B8%EB%A0%88%EC%9D%B4-8trvuyvxdedm/",
             "title": "LG 17U70P 그램 노트북 그레이",
@@ -73,28 +95,6 @@
               {
                 "latitude": 37.4005165,
                 "longitude": 126.9113458
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%A3%BC%EC%97%B0%ED%83%9C%ED%81%AC-%EC%BA%90%EB%A6%AC%EB%B6%81-%ED%84%B0%EC%B9%98-%EA%B0%80%EB%8A%A5-%EB%85%B8%ED%8A%B8%EB%B6%81-9mc889h42ty2/",
-            "href": "/kr/buy-sell/%EC%A3%BC%EC%97%B0%ED%83%9C%ED%81%AC-%EC%BA%90%EB%A6%AC%EB%B6%81-%ED%84%B0%EC%B9%98-%EA%B0%80%EB%8A%A5-%EB%85%B8%ED%8A%B8%EB%B6%81-9mc889h42ty2/",
-            "title": "주연태크 캐리북 터치 가능 노트북",
-            "content": "연락주세요~ \n사무용으로 잘쓰던 제품입니다.",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202412/1b02043e98574a71dccb7d6fff9cf36b3c6c4893d06d8f7de4a94324f4bdf01d_0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2024-12-09T17:15:11.835Z",
-            "boostedAt": "2026-12-15T18:21:13.229Z",
-            "region": {
-              "name": "학익2동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4473351,
-                "longitude": 126.6640963
               }
             ]
           },
@@ -122,14 +122,14 @@
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-15T18:46:48.251Z\",\"boostedAt\":\"2026-12-15T18:46:48.249Z\",\"region\":{\"name\":\"평리2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-15T17:59:23.151Z\",\"boostedAt\":\"2026-12-15T17:59:23.150Z\",\"region\":{\"name\":\"안양동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2024-12-09T17:15:11.835Z\",\"boostedAt\":\"2026-12-15T18:21:13.229Z\",\"region\":{\"name\":\"학익2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-15T15:36:52.952Z\",\"boostedAt\":\"2026-12-15T15:36:52.950Z\",\"region\":{\"name\":\"거창읍\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-11-29T09:26:29.533Z\",\"boostedAt\":\"2026-12-15T12:10:35.627Z\",\"region\":{\"name\":\"안양동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-15T17:54:21.385Z\",\"boostedAt\":\"2026-12-15T17:54:21.384Z\",\"region\":{\"name\":\"서현1동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-15T10:35:07.348Z\",\"boostedAt\":\"2026-12-15T10:35:07.346Z\",\"region\":{\"name\":\"진미동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":257,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 17U70P 그램 노트북 그레이\",\"descrip",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":257,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"레노버 팝니다.\",\"description\":\"사진 참조",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,9 +137,9 @@
         ]
       }
     },
-    "searchUniqueListings": 1340,
-    "globalUniqueListings": 508,
-    "duplicateListingsRemoved": 832,
+    "searchUniqueListings": 1342,
+    "globalUniqueListings": 526,
+    "duplicateListingsRemoved": 816,
     "detailQueueStart": 1,
     "freshDetailTasks": 1,
     "backlogDetailTasks": 0,
@@ -151,10 +151,10 @@
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 508,
+    "postedAtResolvedFromSearch": 526,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 81097,
+    "scanDurationMs": 82203,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 291,
-        "durationMs": 12686
+        "uniqueListings": 289,
+        "durationMs": 12850
       },
       {
         "city": "의왕시",
@@ -182,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 405,
-        "durationMs": 26084
+        "uniqueListings": 404,
+        "durationMs": 25839
       },
       {
         "city": "안양시",
@@ -200,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 381,
-        "durationMs": 35233
+        "uniqueListings": 387,
+        "durationMs": 35461
       },
       {
         "city": "과천시",
@@ -212,8 +212,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 263,
-        "durationMs": 6556
+        "uniqueListings": 262,
+        "durationMs": 7014
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 81104
+    "durationMs": 82209
   },
   "candidates": []
 }
