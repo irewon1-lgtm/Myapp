@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T23:32:07.027Z",
+  "generatedAt": "2026-12-15T23:51:26.703Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,89 +55,85 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/amd-%EB%9D%BC%EC%9D%B4%EC%A0%A0-%EB%A0%88%EB%85%B8%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-a%EA%B8%89-%EC%83%81%ED%83%9C-akscrggmumnn/",
-            "href": "/kr/buy-sell/amd-%EB%9D%BC%EC%9D%B4%EC%A0%A0-%EB%A0%88%EB%85%B8%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-a%EA%B8%89-%EC%83%81%ED%83%9C-akscrggmumnn/",
-            "title": "AMD 라이젠 레노버 노트북 A급 상태",
-            "content": "AMD 라이젠 3 3250U 프로세서가 탑재된 레노버 노트북이에요. 12GB 램과 128GB SSD 2Gb의 내장그래픽 카드를 갖추고 있어요. 깔끔한 디자인으로 사무용이나 학습용으로 활용하기 좋아요. 클렘숼모드로 모니터에만 화면나오게 하고 사용했습니다. 상태 A급 입니다.",
-            "price": "170000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/ac861485-64fa-4a99-8773-9dc22f42f6ba.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-15T23:18:31.217Z",
-            "boostedAt": "2026-12-15T23:18:31.217Z",
-            "region": {
-              "name": "해룡면"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 34.9298543,
-                "longitude": 127.5477695
-              },
-              {
-                "latitude": 34.9412897,
-                "longitude": 127.760742
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-900x4c-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-t2wq6233tf8u/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-900x4c-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-t2wq6233tf8u/",
-            "title": "삼성 900X4C 노트북 판매합니다.",
-            "content": "삼성 900X4C-A69 모델입니다. \n인텔 코어 i5 프로세서 \n8GB RAM을 탑재\nSSD 삼성128GB \n배터리도 1~2시간이상 사용가능합니다.\n무선인터넷도 5G 지원으로 유튜브나 동영상 시청도 원활 합니다.\n원도우11과 한글, MS오피스가 설치되어있어서 바로 사용가능합니다.\n키보드가 여러개가 눌러지지않아서 블루투스 키보드 함께드립니다. 터치패드는 정상 작동합니다.\n본체와 충전기, 그리고 블루투스 키보드까지 함께 드립니다.",
-            "price": "80000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/dc8b4719-4f2b-4393-8a3c-c0d45b6178bb.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-16T13:12:12.604Z",
-            "boostedAt": "2026-12-15T23:30:07.314Z",
-            "region": {
-              "name": "고덕제2동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.5781642,
-                "longitude": 127.2221763
-              },
-              {
-                "latitude": 37.5656096,
-                "longitude": 127.1608758
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/asus-tuf-fa401u-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-227fuov35je6/",
-            "href": "/kr/buy-sell/asus-tuf-fa401u-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-227fuov35je6/",
-            "title": "ASUS TUF FA401U 게이밍 노트북",
-            "content": "ASUS TUF 시리즈 게이밍 노트북이에요.\n정품 윈도우 11 Pro가 포함되어 있어요.\n2024년 제조된 제품으로 구성품은 충전기예요.\n고성능 작업과 게임을 즐기기에 적합해요.",
-            "price": "1300000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/5ea5755c-2b84-43a3-84e3-ec60f35aee11.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/msi-%ED%81%AC%EB%A1%9C%EC%8A%A4%ED%97%A4%EC%96%B4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%9D%BC%EC%9D%B4%EC%A0%A09-rtx-5070-ram-32gb-ssd-1tb-%EB%8C%80%ED%99%94%EB%A9%B4-18%EC%9D%B8%EC%B9%98-91j3puu3kq9a/",
+            "href": "/kr/buy-sell/msi-%ED%81%AC%EB%A1%9C%EC%8A%A4%ED%97%A4%EC%96%B4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%9D%BC%EC%9D%B4%EC%A0%A09-rtx-5070-ram-32gb-ssd-1tb-%EB%8C%80%ED%99%94%EB%A9%B4-18%EC%9D%B8%EC%B9%98-91j3puu3kq9a/",
+            "title": "MSI 크로스헤어 게이밍 노트북/라이젠9/RTX 5070/RAM 32GB/SSD 1TB/대화면 18인치",
+            "content": "MSI 퍼포먼스급 크로스헤어게이밍 노트북 판매\n\n- CPU: AMD 라이젠 9 7945HX\n- 그래픽: NVIDIA 지포스 RTX 5070 Laptop\n- 메모리: DDR5 32GB\n- 저장장치: SSD 1TB\n- 화면: 18인치 대화면 QHD+ 240hz\n- 원도우 PRO 설치\n- 26.2월구매\n\n직거래는 시흥 은계지구 입니다.\n노트북을 잘사용하지 않아 판매합니다.\n상단커버에 생활기스가 있습니다.(사진참고)\n그외는 상태 좋습니다.\n\n직거래는 경기도 시흥입니다.",
+            "price": "2200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/dc5a425f-43e4-461a-8f17-6688a5455c26.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-15T22:43:13.719Z",
-            "boostedAt": "2026-12-15T22:43:13.716Z",
+            "createdAt": "2026-11-28T13:55:35.388Z",
+            "boostedAt": "2026-12-15T23:15:49.994Z",
             "region": {
-              "name": "부림동"
+              "name": "반월동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.3941358,
-                "longitude": 126.9636291
+                "latitude": 37.4482805,
+                "longitude": 126.7334811
+              },
+              {
+                "latitude": 37.3094243,
+                "longitude": 126.8943802
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%ED%95%9C%EC%84%B1-%EB%B3%B4%EC%8A%A4%EB%AA%AC%EC%8A%A4%ED%84%B0-%EB%85%B8%ED%8A%B8%EB%B6%81-xh57-i5-6400-8gb-256gb-zq2db8i4o2j1/",
+            "href": "/kr/buy-sell/%ED%95%9C%EC%84%B1-%EB%B3%B4%EC%8A%A4%EB%AA%AC%EC%8A%A4%ED%84%B0-%EB%85%B8%ED%8A%B8%EB%B6%81-xh57-i5-6400-8gb-256gb-zq2db8i4o2j1/",
+            "title": "한성 보스몬스터 노트북 XH57 i5-6400 8GB 256GB",
+            "content": "인텔 i5-6400 CPU와 8GB RAM이 탑재된 보스몬스터 노트북이에요. NVIDIA GeForce GTX 1050 그래픽카드가 포함되어 있어요. 저장 공간은 256GB로 구성되어 있어요. 가벼운 작업이나 영상 시청용으로 활용하기 좋아요.\n\ni5 6400\nssd 256 \n으로 가성비 좋은 모델이라고 생각합니다\n최근 거래가 반영 하여 가격 책정 하였습니다\nMX-6 써멀 제도포 하였고 내부 청소 해서 몇년간 문제 없습니다\n다른제품 구매 예정 이라 잘사용 하던것 판매 합니다\n윈도우는 초기화 하였으니 다시 설치 바람니다\n\n하자.\n새월의 흔적 및 사용감은 있습니다\n배터리방전으로 제거 하였습니다\n충전기 플라스틱 금이 조금 있습니다\n",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/d3d0415d-ac67-4b34-9f87-7b6b86b9ceca.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-15T23:38:59.970Z",
+            "boostedAt": "2026-12-15T23:38:59.968Z",
+            "region": {
+              "name": "불당동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 36.8059154,
+                "longitude": 127.1116235
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BCpc-13u53-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-u2ezi4v9jarw/",
+            "href": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BCpc-13u53-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-u2ezi4v9jarw/",
+            "title": "LG 울트라PC 13U53 실버 노트북",
+            "content": "LG 울트라PC 13인치 모델이에요. 실버 색상의 깔끔한 디자인이며 다양한 포트가 있어 활용도가 높아요. 가벼운 사무용이나 학습용으로 사용하기 적합해요.\n\n사양 사진 참조바랍니다 ",
+            "price": "200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/8e3842b6-d415-45f5-be69-1fa5cb149aa2.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-08T10:01:37.394Z",
+            "boostedAt": "2026-12-15T23:40:03.568Z",
+            "region": {
+              "name": "수청동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.1684624,
+                "longitude": 127.067629
               }
             ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-11-28T13:55:35.388Z\",\"boostedAt\":\"2026-12-15T23:15:49.994Z\",\"region\":{\"name\":\"반월동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-15T23:38:59.970Z\",\"boostedAt\":\"2026-12-15T23:38:59.968Z\",\"region\":{\"name\":\"불당동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-08T10:01:37.394Z\",\"boostedAt\":\"2026-12-15T23:40:03.568Z\",\"region\":{\"name\":\"수청동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-15T23:18:31.217Z\",\"boostedAt\":\"2026-12-15T23:18:31.217Z\",\"region\":{\"name\":\"해룡면\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-16T13:12:12.604Z\",\"boostedAt\":\"2026-12-15T23:30:07.314Z\",\"region\":{\"name\":\"고덕제2동\"},\"category\":null,\"contentCo",
-          "createdAt\":\"2026-12-15T22:43:13.719Z\",\"boostedAt\":\"2026-12-15T22:43:13.716Z\",\"region\":{\"name\":\"부림동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-13T03:32:21.631Z\",\"boostedAt\":\"2026-12-15T22:49:47.022Z\",\"region\":{\"name\":\"신림동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-15T23:03:59.194Z\",\"boostedAt\":\"2026-12-15T23:03:59.191Z\",\"region\":{\"name\":\"개금동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-15T23:35:49.766Z\",\"boostedAt\":\"2026-12-15T23:35:49.765Z\",\"region\":{\"name\":\"주안2동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"AMD 라이젠 레노버 노트북 A급 상태\",\"descri",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"MSI 크로스헤어 게이밍 노트북/라이젠9/RTX 507",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -145,9 +141,9 @@
         ]
       }
     },
-    "searchUniqueListings": 1313,
-    "globalUniqueListings": 518,
-    "duplicateListingsRemoved": 795,
+    "searchUniqueListings": 1326,
+    "globalUniqueListings": 510,
+    "duplicateListingsRemoved": 816,
     "detailQueueStart": 2,
     "freshDetailTasks": 2,
     "backlogDetailTasks": 0,
@@ -159,10 +155,10 @@
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 518,
+    "postedAtResolvedFromSearch": 510,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 83881,
+    "scanDurationMs": 81591,
     "cities": [
       {
         "city": "군포시",
@@ -174,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 290,
-        "durationMs": 12777
+        "uniqueListings": 286,
+        "durationMs": 12486
       },
       {
         "city": "의왕시",
@@ -190,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 398,
-        "durationMs": 26151
+        "uniqueListings": 404,
+        "durationMs": 25616
       },
       {
         "city": "안양시",
@@ -208,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 384,
-        "durationMs": 35809
+        "uniqueListings": 372,
+        "durationMs": 35153
       },
       {
         "city": "과천시",
@@ -220,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 241,
-        "durationMs": 6979
+        "uniqueListings": 264,
+        "durationMs": 6549
       }
     ],
     "finalCandidateCount": 0,
@@ -230,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 83888
+    "durationMs": 81596
   },
   "candidates": []
 }
