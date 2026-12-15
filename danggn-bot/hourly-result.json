@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:36:07.176Z",
+  "generatedAt": "2026-12-15T07:52:41.399Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%84%BC%EC%8A%A4-r20-%EB%B8%94%EB%9E%99-%EB%85%B8%ED%8A%B8%EB%B6%81-kprk37v9er7y/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%84%BC%EC%8A%A4-r20-%EB%B8%94%EB%9E%99-%EB%85%B8%ED%8A%B8%EB%B6%81-kprk37v9er7y/",
+            "title": "삼성 센스 R20 블랙 노트북",
+            "content": "삼성 센스 R20 모델 블랙 색상이에요. 인텔 프로세서와 ATI 그래픽\n\n부품용 \n전용 어댑터 포함\n메모리 있음\nHDD 없음",
+            "price": "20000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/29f6da30-e9bd-4779-82a1-c4b38d68915e.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-15T07:50:07.071Z",
+            "boostedAt": "2026-12-15T07:50:07.068Z",
+            "region": {
+              "name": "봉명동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 36.3491063,
+                "longitude": 127.3417044
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/dotrend-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%95%91%ED%81%AC-z68bojmx41f9/",
             "href": "/kr/buy-sell/dotrend-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%95%91%ED%81%AC-z68bojmx41f9/",
             "title": "DOTREND 노트북 핑크",
@@ -101,43 +123,17 @@
                 "longitude": 126.8690785
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EA%B3%A0%EC%82%AC%EC%96%91-%EC%97%90%EC%9D%B4%EC%84%9C-%ED%92%80%EB%B0%95%EC%8A%A4-9fywrn36cjvn/",
-            "href": "/kr/buy-sell/%EA%B3%A0%EC%82%AC%EC%96%91-%EC%97%90%EC%9D%B4%EC%84%9C-%ED%92%80%EB%B0%95%EC%8A%A4-9fywrn36cjvn/",
-            "title": "고사양 에이서 풀박스",
-            "content": "상세내용은 사진에 첨부했습니다:)",
-            "price": "1850000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/02ed2694-b4d5-4ca4-8d17-462e5125feab.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-13T01:32:05.171Z",
-            "boostedAt": "2026-12-15T07:19:26.075Z",
-            "region": {
-              "name": "임동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.1565912,
-                "longitude": 126.8085132
-              },
-              {
-                "latitude": 35.1588388,
-                "longitude": 126.9007699
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-15T07:50:07.071Z\",\"boostedAt\":\"2026-12-15T07:50:07.068Z\",\"region\":{\"name\":\"봉명동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-15T07:27:14.192Z\",\"boostedAt\":\"2026-12-15T07:27:14.190Z\",\"region\":{\"name\":\"웅동2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-15T07:19:43.674Z\",\"boostedAt\":\"2026-12-15T07:19:43.674Z\",\"region\":{\"name\":\"예산읍\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-13T01:32:05.171Z\",\"boostedAt\":\"2026-12-15T07:19:26.075Z\",\"region\":{\"name\":\"임동\"},\"category\":null,\"contentCoord",
-          "createdAt\":\"2026-12-15T07:31:16.311Z\",\"boostedAt\":\"2026-12-15T07:31:16.311Z\",\"region\":{\"name\":\"안양1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-15T07:25:59.294Z\",\"boostedAt\":\"2026-12-15T07:25:59.293Z\",\"region\":{\"name\":\"연수동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-15T07:31:16.311Z\",\"boostedAt\":\"2026-12-15T07:31:16.311Z\",\"region\":{\"name\":\"안양1동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":265,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"DOTREND 노트북 핑크\",\"description\":",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":265,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 센스 R20 블랙 노트북\",\"description",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -145,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1306,
-    "globalUniqueListings": 504,
-    "duplicateListingsRemoved": 802,
-    "detailQueueStart": 14,
-    "freshDetailTasks": 14,
+    "searchUniqueListings": 1321,
+    "globalUniqueListings": 509,
+    "duplicateListingsRemoved": 812,
+    "detailQueueStart": 11,
+    "freshDetailTasks": 11,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 14,
-    "detailSucceeded": 14,
+    "detailRequestsExecuted": 11,
+    "detailSucceeded": 11,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 504,
+    "postedAtResolvedFromSearch": 509,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 96139,
+    "scanDurationMs": 92372,
     "cities": [
       {
         "city": "군포시",
@@ -174,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 285,
-        "durationMs": 12424
+        "uniqueListings": 282,
+        "durationMs": 12117
       },
       {
         "city": "의왕시",
@@ -190,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 401,
-        "durationMs": 25826
+        "uniqueListings": 402,
+        "durationMs": 25753
       },
       {
         "city": "안양시",
@@ -208,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 376,
-        "durationMs": 35276
+        "uniqueListings": 375,
+        "durationMs": 35055
       },
       {
         "city": "과천시",
@@ -220,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 244,
-        "durationMs": 6413
+        "uniqueListings": 262,
+        "durationMs": 6857
       }
     ],
     "finalCandidateCount": 0,
@@ -230,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 96145
+    "durationMs": 92378
   },
   "candidates": []
 }
