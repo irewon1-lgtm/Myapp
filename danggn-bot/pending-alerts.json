@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T06:29:47.579693Z",
+  "updatedAt": "2026-12-15T06:58:37.982695Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -22355,8 +22355,8 @@
     "6bop6gaw2zcj": {
       "id": "6bop6gaw2zcj",
       "title": "ASUS 비보북 16 미개봉 노트북",
-      "price": 880000,
-      "previousPrice": 900000,
+      "price": 870000,
+      "previousPrice": 880000,
       "changeType": "price_drop",
       "city": "안양시",
       "location": "호계1동",
@@ -22375,7 +22375,7 @@
       "postedAt": "2026-12-09T06:42:28.991Z",
       "url": "https://www.daangn.com/kr/buy-sell/asus-%EB%B9%84%EB%B3%B4%EB%B6%81-16-%EB%AF%B8%EA%B0%9C%EB%B4%89-%EB%85%B8%ED%8A%B8%EB%B6%81-6bop6gaw2zcj/",
       "firstAlertedAt": "2026-12-09T07:03:08.242488Z",
-      "lastCandidateAt": "2026-12-11T08:52:37.591214Z"
+      "lastCandidateAt": "2026-12-15T06:58:37.982695Z"
     },
     "kfwvwt5mz7x2": {
       "id": "kfwvwt5mz7x2",
@@ -25226,6 +25226,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-loq-15arp9-4060%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-fhupwnerw4tb/",
       "firstAlertedAt": "2026-12-15T06:29:47.579693Z",
       "lastCandidateAt": "2026-12-15T06:29:47.579693Z"
+    },
+    "61oe2en3evc3": {
+      "id": "61oe2en3evc3",
+      "title": "LG 그램 화이트 노트북 Intel core i7-1260p",
+      "price": 510000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "포일동",
+      "cpuHint": "i7-1260p",
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16기가 램",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-15T06:57:27.116Z",
+      "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-intel-core-i7-1260p-61oe2en3evc3/",
+      "firstAlertedAt": "2026-12-15T06:58:37.982695Z",
+      "lastCandidateAt": "2026-12-15T06:58:37.982695Z"
     }
   }
 }
