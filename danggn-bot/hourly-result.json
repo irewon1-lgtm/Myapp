@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T16:36:45.030Z",
+  "generatedAt": "2026-12-15T16:52:17.960Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,9 +16,7 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": [
-      "의왕시: detail failed ywrfqv35815v: Error: HTTP 404 Not Found"
-    ]
+    "warnings": []
   },
   "rules": {
     "newnessField": "postedAt",
@@ -57,24 +55,46 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/hp-%EB%85%B8%ED%8A%B8%EB%B6%81-intel-i3-4gb-ram-smkvuzhsshp8/",
-            "href": "/kr/buy-sell/hp-%EB%85%B8%ED%8A%B8%EB%B6%81-intel-i3-4gb-ram-smkvuzhsshp8/",
-            "title": "HP 노트북 Intel i3, 4GB RAM",
-            "content": "Intel Core i3 3110M 프로세서 탑재\nHP 노트북 \nSSD 128GB \n삼성 DDR3 4GB 램이 장착\nAMD Radeon HD 8600M \n사무용이나 영상 시청용: 외장자판필요\n자판 없음 (개조됨 : 스티커를 붙여 꾸밀수있음)\n무선 와이파이\n윈도우 11 정품인증 완료\n한컴오피스2020 설치\nMsoffice 2016 설치\nAcrobat pro 설치\n유플레이어 설치로 광고없이 유튜브시청\n본품과 호환아답터\n반품 및 환불 불가\n가격 제안 불가\n밧데리 1시간정도 사용가능\n\n* 뒷판 나사 2개 장착으로 하드뒷판 고정\n* 시디롬 제가후 SSD 장착됨\n\n14일부터 20일까지 출장중입니다",
-            "price": "55000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/48ae7bf3-16da-4a55-825b-7e46933b9952.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%813-go-5g-v4u4fatdhzqu/",
+            "href": "/kr/buy-sell/%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%813-go-5g-v4u4fatdhzqu/",
+            "title": "갤럭시북3 Go 5G",
+            "content": "갤럭시북 3 Go 5G팝니다\n배터리 쌔거구요!\n",
+            "price": "200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/a78e8e3b-0878-4c1c-b54b-ec5d167c09f0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-07T01:30:18.000Z",
-            "boostedAt": "2026-12-15T16:31:34.525Z",
+            "createdAt": "2026-12-15T16:46:41.355Z",
+            "boostedAt": "2026-12-15T16:46:41.352Z",
             "region": {
-              "name": "양촌읍"
+              "name": "물금읍"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.6203379,
-                "longitude": 126.6234545
+                "latitude": 35.2693078,
+                "longitude": 129.0398493
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/asus-rog-strix-g-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-j2cn1mr9cvbp/",
+            "href": "/kr/buy-sell/asus-rog-strix-g-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-j2cn1mr9cvbp/",
+            "title": "ASUS ROG STRIX G 게이밍 노트북",
+            "content": "ASUS ROG STRIX G 게이밍 노트북이에요. 고성능 그래픽 카드와 빠른 처리 속도로 쾌적한 게이밍 환경을 제공해요. 박스 및 구성품 모두 갖춰져 있어 새 제품처럼 사용 가능해요. 게임을 즐기시는 분들께 최적의 선택이 될 거예요.",
+            "price": "4500000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202609/d0c2dc2f63a1f21ebd905f1a674f1f67376631c538f881421ea68251b84eba83_0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-09-28T21:52:43.881Z",
+            "boostedAt": "2026-12-15T16:20:26.448Z",
+            "region": {
+              "name": "성정동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 36.8289758,
+                "longitude": 127.1407082
               }
             ]
           },
@@ -99,39 +119,17 @@
                 "longitude": 127.4934009
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-nt900x-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-ram-%EB%B8%94%EB%9E%99-2mptwutw8yfj/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-nt900x-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-ram-%EB%B8%94%EB%9E%99-2mptwutw8yfj/",
-            "title": "삼성 NT900X 노트북 i5 8GB RAM 블랙",
-            "content": "삼성 노트북 i5 프로세서와 8GB RAM을 탑재하고 있어요. 깔끔한 블랙 색상이며 충전 어댑터가 포함되어 있어요. 사무용이나 학습용으로 활용하기 좋은 제품이에요.\n------\nai작성.\nㅡㅡㅡㅡ\n사양 \nNT900X4C\n8G RAM\n128G SSD\n노트북/38.1cm(15인치)/1.65kg/윈도우10/1600x900/인텔/코어i5-3세대/i5-3317U (1.7GHz)/내장그래픽/HD 4000/8GB/용량: 128GB/사무/New 시리즈9\n중요.\n밧대리는 생명이다되어 전원 꼽아서 사용.\n아답타 없는제품.\n키보드 1-4\n            QAZX\n등 일부 안되요.\n마우스 패드는 정상.\n중고 라 반품 안되요.\n",
-            "price": "90000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/85af154e-361e-4026-aa13-96331ec26bd7.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-15T16:13:29.138Z",
-            "boostedAt": "2026-12-15T16:13:29.137Z",
-            "region": {
-              "name": "북삼읍"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 36.0708204,
-                "longitude": 128.3399753
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-07T01:30:18.000Z\",\"boostedAt\":\"2026-12-15T16:31:34.525Z\",\"region\":{\"name\":\"양촌읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-15T16:46:41.355Z\",\"boostedAt\":\"2026-12-15T16:46:41.352Z\",\"region\":{\"name\":\"물금읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-09-28T21:52:43.881Z\",\"boostedAt\":\"2026-12-15T16:20:26.448Z\",\"region\":{\"name\":\"성정동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-15T16:29:53.257Z\",\"boostedAt\":\"2026-12-15T16:29:53.255Z\",\"region\":{\"name\":\"서운동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-15T16:13:29.138Z\",\"boostedAt\":\"2026-12-15T16:13:29.137Z\",\"region\":{\"name\":\"북삼읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-10T14:45:15.589Z\",\"boostedAt\":\"2026-12-15T15:58:31.362Z\",\"region\":{\"name\":\"신촌동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-15T16:22:03.432Z\",\"boostedAt\":\"2026-12-15T16:22:03.432Z\",\"region\":{\"name\":\"지산2동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-13T14:16:47.489Z\",\"boostedAt\":\"2026-12-15T16:17:14.373Z\",\"region\":{\"name\":\"천호제1동\"},\"category\":null,\"contentCo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"HP 노트북 Intel i3, 4GB RAM\",\"des",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"갤럭시북3 Go 5G\",\"description\":\"갤럭",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -139,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1317,
-    "globalUniqueListings": 499,
-    "duplicateListingsRemoved": 818,
-    "detailQueueStart": 8,
-    "freshDetailTasks": 8,
+    "searchUniqueListings": 1367,
+    "globalUniqueListings": 548,
+    "duplicateListingsRemoved": 819,
+    "detailQueueStart": 3,
+    "freshDetailTasks": 3,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 8,
-    "detailSucceeded": 7,
-    "detailFailed": 1,
-    "detail404": 1,
+    "detailRequestsExecuted": 3,
+    "detailSucceeded": 3,
+    "detailFailed": 0,
+    "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 499,
+    "postedAtResolvedFromSearch": 548,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 89879,
+    "scanDurationMs": 81892,
     "cities": [
       {
         "city": "군포시",
@@ -168,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 286,
-        "durationMs": 12465
+        "uniqueListings": 285,
+        "durationMs": 12238
       },
       {
         "city": "의왕시",
@@ -184,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 396,
-        "durationMs": 25940
+        "uniqueListings": 397,
+        "durationMs": 25467
       },
       {
         "city": "안양시",
@@ -202,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 374,
-        "durationMs": 35549
+        "uniqueListings": 423,
+        "durationMs": 35096
       },
       {
         "city": "과천시",
@@ -214,8 +212,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 261,
-        "durationMs": 6595
+        "uniqueListings": 262,
+        "durationMs": 6273
       }
     ],
     "finalCandidateCount": 0,
@@ -224,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 89885
+    "durationMs": 81898
   },
   "candidates": []
 }
