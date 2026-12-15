@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T16:20:42.227Z",
+  "generatedAt": "2026-12-15T16:36:45.030Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,7 +16,9 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": []
+    "warnings": [
+      "의왕시: detail failed ywrfqv35815v: Error: HTTP 404 Not Found"
+    ]
   },
   "rules": {
     "newnessField": "postedAt",
@@ -55,6 +57,50 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/hp-%EB%85%B8%ED%8A%B8%EB%B6%81-intel-i3-4gb-ram-smkvuzhsshp8/",
+            "href": "/kr/buy-sell/hp-%EB%85%B8%ED%8A%B8%EB%B6%81-intel-i3-4gb-ram-smkvuzhsshp8/",
+            "title": "HP 노트북 Intel i3, 4GB RAM",
+            "content": "Intel Core i3 3110M 프로세서 탑재\nHP 노트북 \nSSD 128GB \n삼성 DDR3 4GB 램이 장착\nAMD Radeon HD 8600M \n사무용이나 영상 시청용: 외장자판필요\n자판 없음 (개조됨 : 스티커를 붙여 꾸밀수있음)\n무선 와이파이\n윈도우 11 정품인증 완료\n한컴오피스2020 설치\nMsoffice 2016 설치\nAcrobat pro 설치\n유플레이어 설치로 광고없이 유튜브시청\n본품과 호환아답터\n반품 및 환불 불가\n가격 제안 불가\n밧데리 1시간정도 사용가능\n\n* 뒷판 나사 2개 장착으로 하드뒷판 고정\n* 시디롬 제가후 SSD 장착됨\n\n14일부터 20일까지 출장중입니다",
+            "price": "55000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/48ae7bf3-16da-4a55-825b-7e46933b9952.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-07T01:30:18.000Z",
+            "boostedAt": "2026-12-15T16:31:34.525Z",
+            "region": {
+              "name": "양촌읍"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.6203379,
+                "longitude": 126.6234545
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/hp%EA%B5%AC%ED%98%95-%EB%85%B8%ED%8A%B8%EB%B6%81-n3050-cpu-%EC%9C%84%EB%8F%84%EC%9A%B07-ty2g2g96ogn3/",
+            "href": "/kr/buy-sell/hp%EA%B5%AC%ED%98%95-%EB%85%B8%ED%8A%B8%EB%B6%81-n3050-cpu-%EC%9C%84%EB%8F%84%EC%9A%B07-ty2g2g96ogn3/",
+            "title": "HP구형 노트북 N3050 CPU 위도우7",
+            "content": "HP구형 노트북 입니다.\nN3050 CPU. 램 4기가.\nHDD 500기가. 윈도우 7.\n15.6인치. 화이트 색상.\nCD롬. UTP 단자.\n배터리 있지만 방전. 아답터 사용.\n사진처럼 내부.외부 깨끗 합니다.\n게시글처럼 구형입니다.\n알고 구매하시길 부탁 드립니다. \n아답터 같이 드립니다.",
+            "price": "90000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/6c6838a0b9fb25c5cfdb69d5a95d9844f21e26579fd290dcc1e5b5fd17e2d717_0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-15T16:29:53.257Z",
+            "boostedAt": "2026-12-15T16:29:53.255Z",
+            "region": {
+              "name": "서운동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 36.6277397,
+                "longitude": 127.4934009
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-nt900x-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-ram-%EB%B8%94%EB%9E%99-2mptwutw8yfj/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-nt900x-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-8gb-ram-%EB%B8%94%EB%9E%99-2mptwutw8yfj/",
             "title": "삼성 NT900X 노트북 i5 8GB RAM 블랙",
@@ -75,61 +121,17 @@
                 "longitude": 128.3399753
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%A6%AC%EC%A0%84-y520-%EB%B8%94%EB%9E%99-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-y423yvkf7c8k/",
-            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%A6%AC%EC%A0%84-y520-%EB%B8%94%EB%9E%99-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-y423yvkf7c8k/",
-            "title": "레노버 리전 Y520 블랙 게이밍 노트북",
-            "content": "인텔 i7 프로세서와 16GB 램이 탑재된 레노버 리전 Y520 모델이에요.\nNVIDIA GeForce GTX 1050 Ti 그래픽 카드가 포함되어 있어요.\n사양서는 사진으로 올렸습니다 방향키는 인터넷보니까  고칠수는 있습니다 사용감 및 방향키 고장 및 배터리저하 감안하여 판매할께요 \n컴퓨터 수리점에서 깨끗하게 포멧했습니다<3만원 비용듬>",
-            "price": "180000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/dcdf6a71-41dc-4594-9567-0d8bd47be6ea.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-10T14:45:15.589Z",
-            "boostedAt": "2026-12-15T15:58:31.362Z",
-            "region": {
-              "name": "신촌동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.3800985,
-                "longitude": 126.9580198
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/msi-cr60-2m-%EB%8D%B0%EC%8A%A4%ED%81%AC%EB%85%B8%ED%8A%B8%EB%B6%81-17-3%EC%9D%B8%EC%B9%98-%EC%82%BC%EC%84%B1-%EC%97%98%EC%A7%80-%EC%95%84%EB%8B%98-7d33aox4zznn/",
-            "href": "/kr/buy-sell/msi-cr60-2m-%EB%8D%B0%EC%8A%A4%ED%81%AC%EB%85%B8%ED%8A%B8%EB%B6%81-17-3%EC%9D%B8%EC%B9%98-%EC%82%BC%EC%84%B1-%EC%97%98%EC%A7%80-%EC%95%84%EB%8B%98-7d33aox4zznn/",
-            "title": "MSI CR60 2M 데스크노트북 17.3인치 삼성 엘지 아님",
-            "content": "MSI CR70 2M 데스크노트북\n\n​화면: 17.3인치 ㅡ 대형화면\n\n​CPU : Intel I5 4200M\n\n​메모리: 12GB\n\n​저장장치: ssd 128G  + hdd 320G\n\n​무게 : 약 2.7kg\n\n문서작성 워드 및 인터넷 사용에 최적화되어 있습니다\n\n초기화하여 Win11 설치 후에\n\n한글hwp 및 MS 오피스 설치 했습니다 \n\n※ 숫자 8번 키를 교체하여 흰색입니다. 사용상에 키감 등 문제는 없습니다.\n\n※ 노트북에 블루투스X  CD롬X \n\n\n첨부사진 참조하세요.\n\n중고물품 특성상 구매 이후 반품 환불 교환은 불가합니다.\n\n",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/36717456-7742-4f87-a8f6-e3218de6fea9.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-15T15:58:42.508Z",
-            "boostedAt": "2026-12-15T15:58:42.507Z",
-            "region": {
-              "name": "청당동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 36.7771261,
-                "longitude": 127.1521705
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-07T01:30:18.000Z\",\"boostedAt\":\"2026-12-15T16:31:34.525Z\",\"region\":{\"name\":\"양촌읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-15T16:29:53.257Z\",\"boostedAt\":\"2026-12-15T16:29:53.255Z\",\"region\":{\"name\":\"서운동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-15T16:13:29.138Z\",\"boostedAt\":\"2026-12-15T16:13:29.137Z\",\"region\":{\"name\":\"북삼읍\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-10T14:45:15.589Z\",\"boostedAt\":\"2026-12-15T15:58:31.362Z\",\"region\":{\"name\":\"신촌동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-15T15:58:42.508Z\",\"boostedAt\":\"2026-12-15T15:58:42.507Z\",\"region\":{\"name\":\"청당동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-15T15:39:21.013Z\",\"boostedAt\":\"2026-12-15T15:39:21.012Z\",\"region\":{\"name\":\"월곡1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-15T15:36:52.952Z\",\"boostedAt\":\"2026-12-15T15:36:52.950Z\",\"region\":{\"name\":\"거창읍\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-15T16:22:03.432Z\",\"boostedAt\":\"2026-12-15T16:22:03.432Z\",\"region\":{\"name\":\"지산2동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":263,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 NT900X 노트북 i5 8GB RAM 블랙\",\"",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"HP 노트북 Intel i3, 4GB RAM\",\"des",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +139,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1283,
-    "globalUniqueListings": 487,
-    "duplicateListingsRemoved": 796,
-    "detailQueueStart": 10,
-    "freshDetailTasks": 10,
+    "searchUniqueListings": 1317,
+    "globalUniqueListings": 499,
+    "duplicateListingsRemoved": 818,
+    "detailQueueStart": 8,
+    "freshDetailTasks": 8,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 10,
-    "detailSucceeded": 10,
-    "detailFailed": 0,
-    "detail404": 0,
+    "detailRequestsExecuted": 8,
+    "detailSucceeded": 7,
+    "detailFailed": 1,
+    "detail404": 1,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 487,
+    "postedAtResolvedFromSearch": 499,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 1,
-    "scanDurationMs": 92285,
+    "candidateCount": 0,
+    "scanDurationMs": 89879,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +168,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 285,
-        "durationMs": 12668
+        "uniqueListings": 286,
+        "durationMs": 12465
       },
       {
         "city": "의왕시",
@@ -183,7 +185,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 396,
-        "durationMs": 25944
+        "durationMs": 25940
       },
       {
         "city": "안양시",
@@ -200,8 +202,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 363,
-        "durationMs": 35350
+        "uniqueListings": 374,
+        "durationMs": 35549
       },
       {
         "city": "과천시",
@@ -212,53 +214,17 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 239,
-        "durationMs": 6877
+        "uniqueListings": 261,
+        "durationMs": 6595
       }
     ],
-    "finalCandidateCount": 1,
+    "finalCandidateCount": 0,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 92292
+    "durationMs": 89885
   },
-  "candidates": [
-    {
-      "id": "etw5xwavsx2v",
-      "changeType": "price_drop",
-      "previousPrice": 1590000,
-      "price": 1530000,
-      "priceDropPercent": 3.8,
-      "city": "안양시",
-      "location": "관양동",
-      "regionPath": "경기도 안양시 동안구 관양동",
-      "title": "HP OMEN 게이밍 노트북 16인치",
-      "modelHint": "HP OMEN 게이밍 노트북 16인치",
-      "cpuHint": "Ryzen AI 7 350",
-      "cpuBaselinePass": null,
-      "gpuHint": "RTX 5060",
-      "vramGB": null,
-      "ramGB": 32,
-      "ambiguousMemoryGB": 32,
-      "hardwareReviewStatus": "PASS_RAM",
-      "ramEvidence": "RAM: 32GB",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "32GB",
-      "storageGB": 512,
-      "llmCapability": "WORK_DEV_RAM32",
-      "llmReason": "RAM 32GB 이상 확정 후보",
-      "specConfidence": "confirmed",
-      "postedAt": "2026-08-04T06:17:01.387Z",
-      "boostedAt": "2026-12-15T13:44:41.162Z",
-      "status": "Ongoing",
-      "description": "오멘 16인치 게이밍 노트북 판매합니다.\nCPU: AMD Ryzen AI 7 350\nGPU: RTX 5060 8GB\nRAM: 32GB\nSSD: 512GB\n운영체제: 원도우 11 home \n화면: 16인치 QHD 240hz\n배터리 사이클 7회\n\n램값 비싼 시대에 램 32GB 달려있습니다.\n올해 2월에 구매해서 10개월 정도 사용했으며, 문서 작업 위주라 용도에 맞지 않아서 판매합니다.\n구성: 노트북 + 충전기",
-      "url": "https://www.daangn.com/kr/buy-sell/hp-omen-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-16%EC%9D%B8%EC%B9%98-etw5xwavsx2v/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    }
-  ]
+  "candidates": []
 }
