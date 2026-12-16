@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T04:50:56.345Z",
+  "generatedAt": "2026-12-16T05:14:40.916Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,50 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-2mbybaj5sbbf/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-2mbybaj5sbbf/",
+            "title": "삼성 노트북 화이트",
+            "content": "삼성 브랜드의 화이트 색상 노트북이에요. 전용 어댑터가 함께 포함되어 있어요. 깔끔한 디자인으로 가볍게 사용하기 좋아요.",
+            "price": "40000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/a916f0b0-fc44-4e98-b941-f7ec2c881b4a.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-16T05:07:01.164Z",
+            "boostedAt": "2026-12-16T05:07:01.157Z",
+            "region": {
+              "name": "양촌읍"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.6549599,
+                "longitude": 126.6324957
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/lg-15%EC%9D%B8%EC%B9%98-%EA%B2%8C%EC%9D%B4%EB%B0%8D%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%99%B8%EA%B4%80%EC%83%81%ED%83%9C%EC%B5%9C%EC%83%81-gtx1060-%EC%99%B8%EC%9E%A5%EA%B7%B8%EB%9E%98%ED%94%BD-%EB%B0%94%EB%A1%9C%EA%B5%AC%EB%A7%A4%EA%B0%80%EB%8A%A5-ffrd9mmyr7zf/",
+            "href": "/kr/buy-sell/lg-15%EC%9D%B8%EC%B9%98-%EA%B2%8C%EC%9D%B4%EB%B0%8D%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%99%B8%EA%B4%80%EC%83%81%ED%83%9C%EC%B5%9C%EC%83%81-gtx1060-%EC%99%B8%EC%9E%A5%EA%B7%B8%EB%9E%98%ED%94%BD-%EB%B0%94%EB%A1%9C%EA%B5%AC%EB%A7%A4%EA%B0%80%EB%8A%A5-ffrd9mmyr7zf/",
+            "title": "lg 15인치 게이밍노트북 외관상태최상.gtx1060 외장그래픽 바로구매가능",
+            "content": "lg 15인치 게이밍 노트북 입니다.\n외관 상하판 미세기스 말고는 상태 굉장히좋습니다.\n키보드 터치패드 아예사용안해서 상태최상이고 액정도 기스없이 상태 좋습니다.배터리가 오래가지않습니다.\n8만mah정도가 최대인데 21000mah정도 충전됩니다.\n배터리는 살아있습니다.led키보드 이상없고 상태는 배터리빼고는 최상입니다.\n노트북은 특성상 드라이버부터 세팅을 잘해야합니다.\n믿고 바로 쓸수있도록 모든세팅 완벽해게 해놓고 \n판매를합니다.포맷과 클린설치후 모두세팅합니다.\n윈도우만 딱 설치해서 판매하지않고 풀세팅해서\n보내드립니다.\n발광키보드\ni5 7300h\n16기가램\n128기가ssd + 1테라hdd\ngtx1060 외장그래픽\n윈도우11 정품\n한글\n오피스 풀세팅 정품\n어댑터 포함\n바로사용가능합니다.",
+            "price": "490000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/59fcb896-a4b1-4acf-87c1-517e71b950b7.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-11-19T17:20:14.401Z",
+            "boostedAt": "2026-12-16T05:02:57.140Z",
+            "region": {
+              "name": "호계2동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.3793135,
+                "longitude": 126.9516153
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-14zd950-gx7bk-%EC%8B%A4%EB%B2%84-dgknfs4hq43w/",
             "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-14zd950-gx7bk-%EC%8B%A4%EB%B2%84-dgknfs4hq43w/",
             "title": "LG 그램 노트북 14ZD950-GX7BK 실버",
@@ -79,61 +123,17 @@
                 "longitude": 127.0791054
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4-zmrpokc25shu/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4-zmrpokc25shu/",
-            "title": "삼성 노트북 판매",
-            "content": "삼성노트북nt300e5l-k34d팝니다\n\nddr4 8기가 ssd삼성128*250기가 15.6인치 1920. 1080풀hd \n윈도10.할글2022. ms오피스 포토샵 일러스트 한글오토캐드 유튜브 크롬 \n\n구성품\n전용가방 \n아답타\n마우스 \n",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/f7813a09-f8d4-45c2-b36c-533ac11fc975.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-16T04:19:38.212Z",
-            "boostedAt": "2026-12-16T04:19:38.209Z",
-            "region": {
-              "name": "지묘동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.9385201,
-                "longitude": 128.6428341
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%B2%A0%EC%9D%B4%EC%A7%81%EB%B6%8113-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-iisfbow1hiu5/",
-            "href": "/kr/buy-sell/%EB%B2%A0%EC%9D%B4%EC%A7%81%EB%B6%8113-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-iisfbow1hiu5/",
-            "title": "베이직북13 실버 노트북",
-            "content": "2~3년전쯤 구매 기억\n거의 사용 없어 당근해요\n저렴하게 득템하셔요\n\n가벼운 무게\n13.3인치 디스플레이\n베이직스 베이직북 13 노트북\n\n인텔 셀러론 프로세서, 8GB RAM, 256GB SSD, Windows 11 Home 자체 내장으로 사무 및 학습용으로 최적화 제품\n\n+ 초기화 완료 \n+ 배터리 효율 손실 없음\n+ 정상 작동 및 하자 없음\n + 상세 정보 사진 확인 가능",
-            "price": "120000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/2f4dc716-2199-4595-8942-b31bc3fbb348.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-16T04:48:31.382Z",
-            "boostedAt": "2026-12-16T04:48:31.375Z",
-            "region": {
-              "name": "색달동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 33.2617617,
-                "longitude": 126.4168196
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-16T05:07:01.164Z\",\"boostedAt\":\"2026-12-16T05:07:01.157Z\",\"region\":{\"name\":\"양촌읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-11-19T17:20:14.401Z\",\"boostedAt\":\"2026-12-16T05:02:57.140Z\",\"region\":{\"name\":\"호계2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-16T04:46:34.901Z\",\"boostedAt\":\"2026-12-16T04:46:34.900Z\",\"region\":{\"name\":\"내삼미동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-16T04:19:38.212Z\",\"boostedAt\":\"2026-12-16T04:19:38.209Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-16T04:48:31.382Z\",\"boostedAt\":\"2026-12-16T04:48:31.375Z\",\"region\":{\"name\":\"색달동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-16T04:44:23.648Z\",\"boostedAt\":\"2026-12-16T04:44:23.644Z\",\"region\":{\"name\":\"문정2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-16T03:55:17.274Z\",\"boostedAt\":\"2026-12-16T03:55:17.274Z\",\"region\":{\"name\":\"금정동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-16T05:10:09.964Z\",\"boostedAt\":\"2026-12-16T05:10:09.958Z\",\"region\":{\"name\":\"원내동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-16T04:52:16.690Z\",\"boostedAt\":\"2026-12-16T04:52:16.690Z\",\"region\":{\"name\":\"옥길동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":256,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 그램 노트북 14ZD950-GX7BK 실버\",\"d",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":255,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 화이트\",\"description\":\"삼성 ",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -141,14 +141,14 @@
         ]
       }
     },
-    "searchUniqueListings": 1306,
+    "searchUniqueListings": 1317,
     "globalUniqueListings": 499,
-    "duplicateListingsRemoved": 807,
-    "detailQueueStart": 8,
-    "freshDetailTasks": 8,
+    "duplicateListingsRemoved": 818,
+    "detailQueueStart": 15,
+    "freshDetailTasks": 15,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 8,
-    "detailSucceeded": 8,
+    "detailRequestsExecuted": 15,
+    "detailSucceeded": 15,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
@@ -157,8 +157,8 @@
     "backlogEnd": 0,
     "postedAtResolvedFromSearch": 499,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 90651,
+    "candidateCount": 1,
+    "scanDurationMs": 97385,
     "cities": [
       {
         "city": "군포시",
@@ -170,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 296,
-        "durationMs": 12935
+        "uniqueListings": 292,
+        "durationMs": 12469
       },
       {
         "city": "의왕시",
@@ -186,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 395,
-        "durationMs": 26358
+        "uniqueListings": 393,
+        "durationMs": 25911
       },
       {
         "city": "안양시",
@@ -204,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 379,
-        "durationMs": 35561
+        "uniqueListings": 368,
+        "durationMs": 35073
       },
       {
         "city": "과천시",
@@ -216,17 +216,53 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 236,
-        "durationMs": 6550
+        "uniqueListings": 264,
+        "durationMs": 6362
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 1,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 90657
+    "durationMs": 97390
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "drfaoyfxafnn",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 70000,
+      "priceDropPercent": null,
+      "city": "군포시",
+      "location": "군포1동",
+      "regionPath": "경기도 군포시 군포1동",
+      "title": "레노버 아이디어패드 1 블루",
+      "modelHint": "레노버 아이디어패드 1 블루",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 64,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "64gb",
+      "storageGB": 128,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-16T04:54:31.345Z",
+      "boostedAt": "2026-12-16T04:54:31.344Z",
+      "status": "Ongoing",
+      "description": "인텔 셀러론 N4020 프로세서와 4GB RAM을 탑재한 노트북이에요. 윈도우 11 홈 버전이 설치되어 있어 바로 사용하기 좋아요. 가벼운 웹 서핑이나 문서 작업용으로 활용하기 적합해요.\nSSD 128 gb\n서비스로 삼성 sd카드 64gb 하나더 있습니다 \n노트북 +충전기 sd카드 같이 드립니다",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-1-%EB%B8%94%EB%A3%A8-drfaoyfxafnn/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
