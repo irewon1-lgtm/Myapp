@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:11:14.068Z",
+  "generatedAt": "2026-12-16T19:30:28.649Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,32 +55,6 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%B5%9C%EC%83%81%EA%B8%89-%EB%A6%AC%EC%A0%84-%ED%94%84%EB%A1%9C5-l9-14-4o7o-32-b-1t-q6ohcsivt2n2/",
-            "href": "/kr/buy-sell/%EC%B5%9C%EC%83%81%EA%B8%89-%EB%A6%AC%EC%A0%84-%ED%94%84%EB%A1%9C5-l9-14-4o7o-32-b-1t-q6ohcsivt2n2/",
-            "title": "[최상급] 리전 프로5 (l9-14 / 4O7O / 32ĞB / 1TБ)",
-            "content": "하이엔드 고급 모델입니다\n상세스펙 2번사진 참고해주세요\n\n출시가 266\n\n바로구매 188\n직거래 183\n직거래장소 : 대구시 유가읍\n",
-            "price": "1880000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/d9ceadea-572f-4cff-a2e1-13c1521be648.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-16T19:07:32.317Z",
-            "boostedAt": "2026-12-16T19:07:32.317Z",
-            "region": {
-              "name": "송현동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.8264205,
-                "longitude": 128.5570718
-              },
-              {
-                "latitude": 35.6956069,
-                "longitude": 128.4677007
-              }
-            ]
-          },
-          {
             "id": "/kr/buy-sell/hp-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-2deshij5knf1/",
             "href": "/kr/buy-sell/hp-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-2deshij5knf1/",
             "title": "HP 노트북 블랙",
@@ -127,17 +101,39 @@
                 "longitude": 127.0424795
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4-ypzyiy9yeu77/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4-ypzyiy9yeu77/",
+            "title": "삼성 노트북 판매",
+            "content": "삼성노트북 i5 3230m nt300e5v-sd5s \n\n램8 ssd256기가 15.6인치 그래픽2기가 상태깨끗합니다 밧데리2시간가능 윈도10. 한글2022. ms오피스 포토샵 일러스트 유튜브 크롬 한글캐드는요청시설치해드립니다.  \n\n구성품\n아답타 \n마우스",
+            "price": "100000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/0ea451ba-ac91-4f5f-b0ee-37c21263f50b.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-16T13:33:23.165Z",
+            "boostedAt": "2026-12-16T13:33:23.163Z",
+            "region": {
+              "name": "지묘동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.9385201,
+                "longitude": 128.6428341
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-16T19:07:32.317Z\",\"boostedAt\":\"2026-12-16T19:07:32.317Z\",\"region\":{\"name\":\"송현동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-11T13:57:40.577Z\",\"boostedAt\":\"2026-12-16T18:49:38.980Z\",\"region\":{\"name\":\"주안동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-16T18:57:32.574Z\",\"boostedAt\":\"2026-12-16T18:57:32.573Z\",\"region\":{\"name\":\"번3동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-07-29T06:28:55.443Z\",\"boostedAt\":\"2026-12-16T18:55:54.024Z\",\"region\":{\"name\":\"도안동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-16T17:56:52.531Z\",\"boostedAt\":\"2026-12-16T17:56:52.528Z\",\"region\":{\"name\":\"삼성1동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-16T13:33:23.165Z\",\"boostedAt\":\"2026-12-16T13:33:23.163Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-16T17:56:52.531Z\",\"boostedAt\":\"2026-12-16T17:56:52.528Z\",\"region\":{\"name\":\"삼성1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-16T16:52:03.465Z\",\"boostedAt\":\"2026-12-16T16:52:03.463Z\",\"region\":{\"name\":\"문흥1동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":258,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"[최상급] 리전 프로5 (l9-14 / 4O7O / 3",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":257,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"HP 노트북 블랙\",\"description\":\"깔끔한 ",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -145,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1381,
-    "globalUniqueListings": 538,
-    "duplicateListingsRemoved": 843,
-    "detailQueueStart": 3,
-    "freshDetailTasks": 3,
+    "searchUniqueListings": 1370,
+    "globalUniqueListings": 523,
+    "duplicateListingsRemoved": 847,
+    "detailQueueStart": 0,
+    "freshDetailTasks": 0,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 3,
-    "detailSucceeded": 3,
+    "detailRequestsExecuted": 0,
+    "detailSucceeded": 0,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 538,
+    "postedAtResolvedFromSearch": 523,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 84121,
+    "scanDurationMs": 80089,
     "cities": [
       {
         "city": "군포시",
@@ -174,8 +170,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 299,
-        "durationMs": 12727
+        "uniqueListings": 301,
+        "durationMs": 12534
       },
       {
         "city": "의왕시",
@@ -190,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 407,
-        "durationMs": 25934
+        "uniqueListings": 408,
+        "durationMs": 25733
       },
       {
         "city": "안양시",
@@ -208,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 410,
-        "durationMs": 35487
+        "uniqueListings": 395,
+        "durationMs": 35266
       },
       {
         "city": "과천시",
@@ -220,8 +216,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 265,
-        "durationMs": 6581
+        "uniqueListings": 266,
+        "durationMs": 6385
       }
     ],
     "finalCandidateCount": 0,
@@ -230,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 84129
+    "durationMs": 80095
   },
   "candidates": []
 }
