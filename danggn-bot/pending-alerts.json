@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T09:50:55.925859Z",
+  "updatedAt": "2026-12-16T10:15:05.830052Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -25776,6 +25776,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-%EB%B8%94%EB%9E%99-dpmr9jek352r/",
       "firstAlertedAt": "2026-12-16T09:16:08.326646Z",
       "lastCandidateAt": "2026-12-16T09:16:08.326646Z"
+    },
+    "rhus1ge6x5ac": {
+      "id": "rhus1ge6x5ac",
+      "title": "삼성 갤럭시북4 NT750XGR-A51AG 그레이",
+      "price": 880000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "부곡동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-16T10:03:49.429Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%814-nt750xgr-a51ag-%EA%B7%B8%EB%A0%88%EC%9D%B4-rhus1ge6x5ac/",
+      "firstAlertedAt": "2026-12-16T10:15:05.830052Z",
+      "lastCandidateAt": "2026-12-16T10:15:05.830052Z"
     }
   }
 }
