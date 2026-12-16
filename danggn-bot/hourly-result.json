@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T23:30:29.900Z",
+  "generatedAt": "2026-12-16T23:50:41.935Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,81 +55,85 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%A6%AC%EC%A0%845i-%EA%B7%B8%EB%A0%88%EC%9D%B4-%EB%85%B8%ED%8A%B8%EB%B6%81-bzmfaqjik4mv/",
-            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%A6%AC%EC%A0%845i-%EA%B7%B8%EB%A0%88%EC%9D%B4-%EB%85%B8%ED%8A%B8%EB%B6%81-bzmfaqjik4mv/",
-            "title": "레노버 리전5i 그레이 노트북",
-            "content": "레노버 리전 5i게이밍 노트북이에요.\n보증 기간은 2027년 5월 27일\n고사양 작업이나 게임을 즐기기에 적합해요.\n4060그래픽카드를 사용하며 32G 메모리가 있으며 SSD 1TB입니다\ni7-13650\nPC로 넘어가려고 판매합니다~\n사진에 보시다시피 시즈모드로 키보드 마우스 연결하여 사용하여 사용감은 많이 없습니다.\n박스는 없고 노트북과 충전기 있습니다.\n윈도우도 설치되어있습니다.\n",
-            "price": "1700000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/d81037d8-643e-408f-b47c-b1d032ce2505.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-900x4d-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-8gb-%EC%8B%A4%EB%B2%84-znyj5rk8fxzr/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-900x4d-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-8gb-%EC%8B%A4%EB%B2%84-znyj5rk8fxzr/",
+            "title": "삼성 900X4D 노트북 i7 8GB 실버",
+            "content": "삼성 노트북 Series 9 i7 / RAM 8GB / SSD 128GB 판매\n\n삼성 노트북 Series 9 판매합니다.\n\n주요 사양\n- 모델명: NT900X4D-A730\n- CPU: Intel Core i7-3537U 2.0GHz\n- 메모리: 8GB (4GB × 2)\n- 저장장치: 삼성 SSD 128GB\n- 운영체제: Windows 10 64bit\n\n제품 상태\n- 윈도우10 초기화 및 재설치 완료 (2026.11.21)\n- 배터리 잔존 성능 약 83%\n\n2013년형 제품으로 연식은 있지만, 모든 작동 정상입니다.\n\n인터넷 검색, 문서 작업 등 용도로 사용하실 분께 적합합니다.\n\n본체는 전체적으로 사용감은 있지만\n이동없이 책상위에서만 사용했습니다\n\n충전기포함 낡았지만 전용파우치도 같이 드립니다\n\n메모리만 빼는 용도로는 아깝습니다",
+            "price": "170000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/c0050c34-b1d3-46f3-9392-ebc4b19f3a3a.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-11-21T08:36:07.683Z",
+            "boostedAt": "2026-12-16T23:42:23.789Z",
+            "region": {
+              "name": "봉덕2동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.7490819,
+                "longitude": 128.72436
+              },
+              {
+                "latitude": 35.8432953,
+                "longitude": 128.5969739
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i3-8%EC%84%B8%EB%8C%80-%EB%B8%94%EB%9E%99-16gb-ram-buqttiiexz1p/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i3-8%EC%84%B8%EB%8C%80-%EB%B8%94%EB%9E%99-16gb-ram-buqttiiexz1p/",
+            "title": "삼성 노트북 i3 8세대 블랙 16GB RAM",
+            "content": "인텔 코어 i3 8세대 프로세서가 탑재된 삼성 노트북이에요. 16GB 램과 512GB SSD를 갖추고 있어 작업하기 편리해요. 깔끔한 블랙 색상의 제품이에요. 사무용이나 학습용으로 활용하기 좋아요. 가방은 없어요",
+            "price": "200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/81ea8312-b888-4276-aacc-b6cfd1dec0c2.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-16T23:39:16.745Z",
+            "boostedAt": "2026-12-16T23:39:16.743Z",
+            "region": {
+              "name": "사직동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 36.8012187,
+                "longitude": 127.1476296
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%84%9C%ED%94%BC%EC%8A%A4-%EB%9E%A9%ED%83%91-7%EC%84%B8%EB%8C%80-13-8%EC%9D%B8%EC%B9%98-%EB%B8%94%EB%9E%99-x-plus-10%EC%BD%94%EC%96%B4-16gb-512gb-a-s-27%EB%85%84-5%EC%9B%94-oj64orzk2ns9/",
+            "href": "/kr/buy-sell/%EC%84%9C%ED%94%BC%EC%8A%A4-%EB%9E%A9%ED%83%91-7%EC%84%B8%EB%8C%80-13-8%EC%9D%B8%EC%B9%98-%EB%B8%94%EB%9E%99-x-plus-10%EC%BD%94%EC%96%B4-16gb-512gb-a-s-27%EB%85%84-5%EC%9B%94-oj64orzk2ns9/",
+            "title": "서피스 랩탑 7세대 13.8인치 블랙 (X Plus 10코어 / 16GB / 512GB / A/S 27년 5월)",
+            "content": "* 오늘중 거래가격 100만원으로 변경합니다\n\n\"맥북의 고급스러운 마감·배터리는 탐나는데 맥OS가 어렵다면? 타건감·화면비율까지 완벽한 '윈도우 끝판왕' 서피스 랩탑 7세대 추천합니다!\"\n\n카페·도서관에서 작업이 잦은 대학생/대학원생, 외근·미팅이 많은 직장인, 그리고 문서·웹서핑·멀티태스킹을 쾌적하게 하고 싶은 분들께 최적화된 13.8인치 블랙 모델입니다.\n\n[서피스 랩탑 7세대만의 특장점]\n * 독보적인 기기 마감도: 매끈한 알루미늄 유니바디와 시크한 무광 블랙 컬러, 한 손으로 부드럽게 열리는 힌지까지 맥북에 뒤지지 않는 프리미엄 빌드 퀄리티를 갖췄습니다.\n\n * 중독성 있는 키감 & 햅틱 터치패드: 서피스 특유의 적당한 반발력과 정숙하고 쫀득한 타건감 덕분에 장시간 타이핑(보고서·논문) 시 손목 피로가 적습니다. 마우스 없이도 상하좌우 어디든 동일하게 눌리는 대형 햅틱 터치패드도 탑재되어 있습니다.\n\n * 문서 작업에 최적화된 3:2 화면 비율: 일반 16:9 노트북보다 위아래로 넓은 3:2 비율이라 엑셀·워드·PDF·웹페이지 한 화면에 들어오는 정보량이 훨씬 많습니다. 노치 없는 얇은 베젤 + 120Hz 주사율 + 600니트 밝기 + 손가락 터치스크린 지원으로 화면 몰입감과 조작 편의성이 뛰어납니다.\n\n * 맥북 에어(M3~M4급) 성능 & 실용적인 포트: 스냅드래곤 X Plus(10코어) 칩셋으로 빠릿한 멀티태스킹과 충전기 없이 하루 종일 버티는 긴 배터리를 제공하며, USB-C(USB4) 2개는 물론 USB-A 포트까지 기본 탑재되어 별도 허브 없이도 편합니다.\n\n[제품 사양 및 상태]\n * 모델: 서피스 랩탑 7세대 13.8인치 블랙 (X Plus 10코어 / RAM 16GB / SSD 512GB)\n * 공식 A/S 잔여기간: 2027년 5월까지 (약 5개월 남음)\n * 구성품: 본체, 정품 충전기, 정품 박스 풀세트\n * 외관/키보드: 찍힘·생활 기스 하나 없는 완전 A급(신품급)이며, 구매 직후부터 키보드 커버를 씌워 관리해 키캡 번들거림이나 오염 전혀 없습니다.\n * 배터리: 사이클 21회 / 효율 100% 이상 (설계 용량 52,330mWh / 완충 용량 52,900mWh — 사진 첨부)\n \n\n * 거래 방식: 직거래 우선 희망하며, 택배 거래 시 파손면책 동의 하에 안전하게 포장해 발송해 드립니다.\n상태에 자신 있는 만큼 오셔서 직접 타건해 보시고 결정하셔도 좋습니다. 편하게 채팅 주세요!",
+            "price": "1000000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797262329331b5a6e126d6a40685efc65becab80b71d65314e550f1ab98243d581356ebab06e0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-16T22:39:09.493Z",
-            "boostedAt": "2026-12-16T22:39:09.488Z",
+            "createdAt": "2026-12-14T15:32:56.062Z",
+            "boostedAt": "2026-12-16T23:34:22.987Z",
             "region": {
-              "name": "안양1동"
+              "name": "정자3동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.3904547,
-                "longitude": 126.9323975
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-l3-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-wp4onzftvcw8/",
-            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-l3-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-wp4onzftvcw8/",
-            "title": "레노버 아이디어패드 L3 화이트 노트북",
-            "content": "레노버 아이패드 L3 노트북\n생활기스 및 사용감 약간\n8g 메모리\n120g ssd 500g hdd\n전원아답터 미포함\n\n배터리는 1시간 이상\n윈도우11 설치되어있고 초기화해서 드려요\n네고 환불 x",
-            "price": "160000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/14d810330040ecd9a274d4dd63f50f804352660c5bb34be54c8af2dad5b24af7_0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-11T07:38:12.488Z",
-            "boostedAt": "2026-12-16T22:37:42.258Z",
-            "region": {
-              "name": "성현동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4876425,
-                "longitude": 126.946726
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-16g-ssd-256g-hdd-500g-15-6%EC%9D%B8%EC%B9%98-win11-%EC%9B%8C%EB%93%9C-z9vsks5wy6fh/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-16g-ssd-256g-hdd-500g-15-6%EC%9D%B8%EC%B9%98-win11-%EC%9B%8C%EB%93%9C-z9vsks5wy6fh/",
-            "title": "삼성 노트북 I7 / 16g / ssd 256g + hdd 500g / 15.6인치 / win11 / 워드",
-            "content": "삼성 노트북 i7 / 램 16GB / SSD 256GB + HDD 500GB 판매합니다.\n\n삼성 노트북 판매합니다.\n\n주요 사양\n\n- CPU: 인텔 i7-4810MQ\n- 메모리: DDR3 16GB\n- 저장장치: SSD 256GB + HDD 500GB\n- 그래픽: Intel HD Graphics 4600\n- 운영체제: Windows 11 Home 설치\n\n특징\n\n- i7 쿼드코어 프로세서\n- 램 16GB로 기본적인 멀티태스킹 가능\n- SSD 장착으로 부팅 및 기본 작업 가능\n- SSD와 HDD를 함께 사용할 수 있어 저장공간 넉넉합니다.\n- 윈도우 설치되어 있어 바로 사용 가능합니다.\n\n인터넷, 문서 작업, 동영상 시청 등 기본적인 용도로 사용하기 좋습니다.\n\n최신 고사양 게임이나 무거운 작업용으로는 적합하지 않습니다.\n\n노트북 아답터 꽂는쪽이 접촉불량이 있어 테이프로 보수 해놨습니다. 나머지는 이상없어요.(필히확인해주세요)\n\n바로 구매시엔 사양 상태 확실히 확인해주시고 구매 부탁드립니다. 채팅으로 많이 물어봐주세요 \n\n변심 반품은 사양합니다.\n\n",
-            "price": "149000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/dd6f2b9e-c641-4eef-bbdd-583d67bdd03d.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-13T05:24:53.185Z",
-            "boostedAt": "2026-12-16T22:48:28.724Z",
-            "region": {
-              "name": "사당제3동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4878922,
-                "longitude": 126.973612
+                "latitude": 37.2953566,
+                "longitude": 126.9860335
               }
             ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-11-21T08:36:07.683Z\",\"boostedAt\":\"2026-12-16T23:42:23.789Z\",\"region\":{\"name\":\"봉덕2동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-16T23:39:16.745Z\",\"boostedAt\":\"2026-12-16T23:39:16.743Z\",\"region\":{\"name\":\"사직동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-14T15:32:56.062Z\",\"boostedAt\":\"2026-12-16T23:34:22.987Z\",\"region\":{\"name\":\"정자3동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-16T22:39:09.493Z\",\"boostedAt\":\"2026-12-16T22:39:09.488Z\",\"region\":{\"name\":\"안양1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-11T07:38:12.488Z\",\"boostedAt\":\"2026-12-16T22:37:42.258Z\",\"region\":{\"name\":\"성현동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-13T05:24:53.185Z\",\"boostedAt\":\"2026-12-16T22:48:28.724Z\",\"region\":{\"name\":\"사당제3동\"},\"category\":null,\"contentCo",
-          "createdAt\":\"2026-12-16T13:33:23.165Z\",\"boostedAt\":\"2026-12-16T13:33:23.163Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-16T23:18:54.436Z\",\"boostedAt\":\"2026-12-16T23:18:54.435Z\",\"region\":{\"name\":\"위례동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-13T05:24:53.185Z\",\"boostedAt\":\"2026-12-16T22:48:28.724Z\",\"region\":{\"name\":\"사당제3동\"},\"category\":null,\"contentCo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"레노버 리전5i 그레이 노트북\",\"description",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 900X4D 노트북 i7 8GB 실버\",\"desc",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1367,
-    "globalUniqueListings": 526,
+    "searchUniqueListings": 1369,
+    "globalUniqueListings": 528,
     "duplicateListingsRemoved": 841,
-    "detailQueueStart": 3,
-    "freshDetailTasks": 3,
+    "detailQueueStart": 6,
+    "freshDetailTasks": 6,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 3,
-    "detailSucceeded": 3,
+    "detailRequestsExecuted": 6,
+    "detailSucceeded": 6,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 526,
+    "postedAtResolvedFromSearch": 528,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 84454,
+    "scanDurationMs": 87362,
     "cities": [
       {
         "city": "군포시",
@@ -167,7 +171,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 302,
-        "durationMs": 12630
+        "durationMs": 12626
       },
       {
         "city": "의왕시",
@@ -182,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 410,
-        "durationMs": 25899
+        "uniqueListings": 409,
+        "durationMs": 25869
       },
       {
         "city": "안양시",
@@ -200,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 389,
-        "durationMs": 35835
+        "uniqueListings": 392,
+        "durationMs": 35037
       },
       {
         "city": "과천시",
@@ -213,7 +217,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 266,
-        "durationMs": 6667
+        "durationMs": 6780
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +226,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 84460
+    "durationMs": 87369
   },
   "candidates": []
 }
