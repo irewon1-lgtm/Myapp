@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:30:43.871Z",
+  "generatedAt": "2026-12-16T17:50:37.614Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,28 +55,6 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EB%B9%85%EB%96%A0%EC%8A%A4-16-cjz8o9qx2r5c/",
-            "href": "/kr/buy-sell/%EB%B9%85%EB%96%A0%EC%8A%A4-16-cjz8o9qx2r5c/",
-            "title": "빅떠스 16",
-            "content": "빅떠스 16 상세한건 사진과 판매글에 있습니다.",
-            "price": "990000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/9adc3455-7bfd-4125-a6e5-9feef2b82823.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-16T17:23:01.660Z",
-            "boostedAt": "2026-12-16T17:23:01.659Z",
-            "region": {
-              "name": "운양동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.6443348,
-                "longitude": 126.6824558
-              }
-            ]
-          },
-          {
             "id": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-i3-7100u-%ED%99%94%EC%9D%B4%ED%8A%B8-hyvso3e68uhm/",
             "href": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-i3-7100u-%ED%99%94%EC%9D%B4%ED%8A%B8-hyvso3e68uhm/",
             "title": "LG 노트북 i3-7100U 화이트",
@@ -119,17 +97,39 @@
                 "longitude": 126.9370262
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/%EB%B9%85%EB%96%A0%EC%8A%A4-16-cjz8o9qx2r5c/",
+            "href": "/kr/buy-sell/%EB%B9%85%EB%96%A0%EC%8A%A4-16-cjz8o9qx2r5c/",
+            "title": "빅떠스 16",
+            "content": "빅떠스 16 상세한건 사진과 판매글에 있습니다.",
+            "price": "990000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/9adc3455-7bfd-4125-a6e5-9feef2b82823.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-16T17:23:01.660Z",
+            "boostedAt": "2026-12-16T17:23:01.659Z",
+            "region": {
+              "name": "운양동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.6443348,
+                "longitude": 126.6824558
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-16T17:23:01.660Z\",\"boostedAt\":\"2026-12-16T17:23:01.659Z\",\"region\":{\"name\":\"운양동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-16T16:52:03.465Z\",\"boostedAt\":\"2026-12-16T16:52:03.463Z\",\"region\":{\"name\":\"문흥1동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-16T17:23:09.094Z\",\"boostedAt\":\"2026-12-16T17:23:09.091Z\",\"region\":{\"name\":\"산본1동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-16T17:18:27.950Z\",\"boostedAt\":\"2026-12-16T17:18:27.947Z\",\"region\":{\"name\":\"탄방동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-16T13:33:23.165Z\",\"boostedAt\":\"2026-12-16T13:33:23.163Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-16T17:23:01.660Z\",\"boostedAt\":\"2026-12-16T17:23:01.659Z\",\"region\":{\"name\":\"운양동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-16T13:33:23.165Z\",\"boostedAt\":\"2026-12-16T13:33:23.163Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-16T15:37:12.246Z\",\"boostedAt\":\"2026-12-16T15:37:12.243Z\",\"region\":{\"name\":\"오금동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":258,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"빅떠스 16\",\"description\":\"빅떠스 16 ",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":258,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 노트북 i3-7100U 화이트\",\"descript",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1329,
-    "globalUniqueListings": 512,
-    "duplicateListingsRemoved": 817,
-    "detailQueueStart": 5,
-    "freshDetailTasks": 5,
+    "searchUniqueListings": 1350,
+    "globalUniqueListings": 516,
+    "duplicateListingsRemoved": 834,
+    "detailQueueStart": 1,
+    "freshDetailTasks": 1,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 5,
-    "detailSucceeded": 5,
+    "detailRequestsExecuted": 1,
+    "detailSucceeded": 1,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 512,
+    "postedAtResolvedFromSearch": 516,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 85646,
+    "scanDurationMs": 80277,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 299,
-        "durationMs": 12450
+        "uniqueListings": 295,
+        "durationMs": 12646
       },
       {
         "city": "의왕시",
@@ -182,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 397,
-        "durationMs": 25466
+        "uniqueListings": 398,
+        "durationMs": 25673
       },
       {
         "city": "안양시",
@@ -200,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 395,
-        "durationMs": 35583
+        "uniqueListings": 394,
+        "durationMs": 35299
       },
       {
         "city": "과천시",
@@ -212,8 +212,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 238,
-        "durationMs": 6378
+        "uniqueListings": 263,
+        "durationMs": 6246
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 85653
+    "durationMs": 80282
   },
   "candidates": []
 }
