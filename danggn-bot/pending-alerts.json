@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T08:51:03.216690Z",
+  "updatedAt": "2026-12-17T09:15:40.936709Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -26126,6 +26126,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-i7-6%EC%84%B8%EB%8C%80-8gb-128gb-nuwwot3q2w5z/",
       "firstAlertedAt": "2026-12-17T08:18:44.284678Z",
       "lastCandidateAt": "2026-12-17T08:18:44.284678Z"
+    },
+    "s739eoiduib2": {
+      "id": "s739eoiduib2",
+      "title": "[판매]애플 맥북 프로 13 M1 16GB 스페이스 그레이",
+      "price": 700000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "석수1동",
+      "cpuHint": "Apple M1",
+      "gpuHint": "Apple M1 ",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "메모리: 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-17T08:55:58.914Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%ED%8C%90%EB%A7%A4-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-13-m1-16gb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-s739eoiduib2/",
+      "firstAlertedAt": "2026-12-17T09:15:40.936709Z",
+      "lastCandidateAt": "2026-12-17T09:15:40.936709Z"
     }
   }
 }
