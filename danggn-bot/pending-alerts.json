@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T07:14:40.740806Z",
+  "updatedAt": "2026-12-17T07:30:51.307359Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20655,8 +20655,8 @@
     "c66tyzwxk7cr": {
       "id": "c66tyzwxk7cr",
       "title": "LG 그램 16인치 12세대 i5 ssd 1tb RAM 16GB",
-      "price": 820000,
-      "previousPrice": 830000,
+      "price": 810000,
+      "previousPrice": 820000,
       "changeType": "price_drop",
       "city": "군포시",
       "location": "수리동",
@@ -20675,7 +20675,7 @@
       "postedAt": "2026-12-06T06:13:30.307Z",
       "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-16%EC%9D%B8%EC%B9%98-12%EC%84%B8%EB%8C%80-i5-ssd-1tb-ram-16gb-c66tyzwxk7cr/",
       "firstAlertedAt": "2026-12-06T06:32:48.008339Z",
-      "lastCandidateAt": "2026-12-14T08:26:44.594380Z"
+      "lastCandidateAt": "2026-12-17T07:30:51.307359Z"
     },
     "3tgou5tdqtfd": {
       "id": "3tgou5tdqtfd",
@@ -26051,6 +26051,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EA%B1%B0%EC%B9%98%EB%8C%80-%EC%BB%A4%EC%8A%A4%ED%85%80%ED%82%A4%EB%B3%B4%EB%93%9C-%EB%A7%88%EC%9A%B0%EC%8A%A4-%EB%85%B8%ED%8A%B8%EB%B6%81%EA%B0%80%EB%B0%A9-%EB%8B%A4%EB%93%9C%EB%A0%A4%EC%9A%94-%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-odyssey-z-nt850xac-%EC%8B%A4%EB%B2%84-wmxg3r34ikue/",
       "firstAlertedAt": "2026-12-17T07:14:40.740806Z",
       "lastCandidateAt": "2026-12-17T07:14:40.740806Z"
+    },
+    "t5pt71fnqfvh": {
+      "id": "t5pt71fnqfvh",
+      "title": "맥북프로 15인치 2017 i7 16GB 256GB",
+      "price": 300000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "석수1동",
+      "cpuHint": null,
+      "gpuHint": "Radeon Pro 555 2GB",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-17T07:22:20.453Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-15%EC%9D%B8%EC%B9%98-2017-i7-16gb-256gb-t5pt71fnqfvh/",
+      "firstAlertedAt": "2026-12-17T07:30:51.307359Z",
+      "lastCandidateAt": "2026-12-17T07:30:51.307359Z"
+    },
+    "mdtbwaivnie6": {
+      "id": "mdtbwaivnie6",
+      "title": "맥북에어 M4 13인치 16메모리256GB 영문자판",
+      "price": 1160000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "오금동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-17T07:17:40.612Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m4-13%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC256gb-%EC%98%81%EB%AC%B8%EC%9E%90%ED%8C%90-mdtbwaivnie6/",
+      "firstAlertedAt": "2026-12-17T07:30:51.307359Z",
+      "lastCandidateAt": "2026-12-17T07:30:51.307359Z"
     }
   }
 }
