@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T19:50:51.597Z",
+  "generatedAt": "2026-12-17T20:14:22.525Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-b560-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-fwb63r2qzi15/",
+            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-b560-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-fwb63r2qzi15/",
+            "title": "레노버 B560 노트북 블랙",
+            "content": "레노버 B560 모델이에요. 인텔 코어 i3 프로세서와 4GB 램을 탑재하고 있어요. 저장 공간은 297GB로 넉넉하게 사용 가능해요. 가벼운 사무용이나 영상 시청용으로 활용하기 좋아요.\n베터리방전입니다",
+            "price": "40000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/23c421e0-b3e4-4361-ab84-297254ef7524.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-15T08:48:00.176Z",
+            "boostedAt": "2026-12-17T19:48:34.025Z",
+            "region": {
+              "name": "봉선동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.1274122,
+                "longitude": 126.9113494
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B0%B0%ED%84%B0%EB%A6%AC90-%EB%9D%BC%EC%9D%B4%EC%A0%A45-%EC%83%81%ED%83%9C%EC%A2%8B%EC%9D%8C-%EB%B0%94%EB%A1%9C%EA%B5%AC%EB%A7%A4%EA%B0%80%EB%8A%A5-exgpxrez4s86/",
             "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B0%B0%ED%84%B0%EB%A6%AC90-%EB%9D%BC%EC%9D%B4%EC%A0%A45-%EC%83%81%ED%83%9C%EC%A2%8B%EC%9D%8C-%EB%B0%94%EB%A1%9C%EA%B5%AC%EB%A7%A4%EA%B0%80%EB%8A%A5-exgpxrez4s86/",
             "title": "레노버 아이디어패드 노트북.배터리90%.라이젤5.상태좋음.바로구매가능",
@@ -97,39 +119,17 @@
                 "longitude": 127.5007263
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-kp9py5hiu7ou/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-kp9py5hiu7ou/",
-            "title": "삼성 노트북  블랙",
-            "content": "인텔 코어 i7-4710HQ 프로세서가 탑재된 삼성 노트북이에요. 8GB 메모리와 NVIDIA GeForce GT 750M 그래픽 카드를 갖추고 있어요. \nssd240g \n밧데리도 현재 3시간이상 갑니다.\n속도 빠르고,사운드도 괜잖아\n문서 작업이나 영상 시청용으로 활용하기 좋아요.외장그래픽 카드가 있어 가벼운게임도 괜잖습니다. \n외관은,약간의 키스와 화면켜면 보이지않는 액정눌림인지 있습니다. ",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/52f3a5ee-482b-40b3-a602-7776cdcf6480.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-17T11:06:49.378Z",
-            "boostedAt": "2026-12-17T11:06:49.370Z",
-            "region": {
-              "name": "농소2동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.6344656,
-                "longitude": 129.3554756
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-15T08:48:00.176Z\",\"boostedAt\":\"2026-12-17T19:48:34.025Z\",\"region\":{\"name\":\"봉선동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-17T19:42:51.843Z\",\"boostedAt\":\"2026-12-17T19:42:51.840Z\",\"region\":{\"name\":\"호계2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-12T12:23:59.709Z\",\"boostedAt\":\"2026-12-17T19:26:57.362Z\",\"region\":{\"name\":\"금천동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-17T11:06:49.378Z\",\"boostedAt\":\"2026-12-17T11:06:49.370Z\",\"region\":{\"name\":\"농소2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-17T17:06:33.463Z\",\"boostedAt\":\"2026-12-17T17:06:33.461Z\",\"region\":{\"name\":\"신방동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-17T05:10:32.312Z\",\"boostedAt\":\"2026-12-17T05:10:32.310Z\",\"region\":{\"name\":\"심곡본동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-17T19:49:15.376Z\",\"boostedAt\":\"2026-12-17T19:49:15.372Z\",\"region\":{\"name\":\"서초3동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"레노버 아이디어패드 노트북.배터리90%.라이젤5.상태좋",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"레노버 B560 노트북 블랙\",\"description\"",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1366,
-    "globalUniqueListings": 533,
-    "duplicateListingsRemoved": 833,
-    "detailQueueStart": 6,
-    "freshDetailTasks": 6,
+    "searchUniqueListings": 1346,
+    "globalUniqueListings": 520,
+    "duplicateListingsRemoved": 826,
+    "detailQueueStart": 1,
+    "freshDetailTasks": 1,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 6,
-    "detailSucceeded": 6,
+    "detailRequestsExecuted": 1,
+    "detailSucceeded": 1,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 533,
+    "postedAtResolvedFromSearch": 520,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 86459,
+    "scanDurationMs": 81284,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 298,
-        "durationMs": 12554
+        "uniqueListings": 297,
+        "durationMs": 12600
       },
       {
         "city": "의왕시",
@@ -182,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 411,
-        "durationMs": 25621
+        "uniqueListings": 407,
+        "durationMs": 25986
       },
       {
         "city": "안양시",
@@ -200,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 393,
-        "durationMs": 34921
+        "uniqueListings": 378,
+        "durationMs": 35203
       },
       {
         "city": "과천시",
@@ -213,7 +213,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 264,
-        "durationMs": 6512
+        "durationMs": 6727
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 86465
+    "durationMs": 81291
   },
   "candidates": []
 }
