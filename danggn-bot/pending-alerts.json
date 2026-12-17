@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T04:17:03.718467Z",
+  "updatedAt": "2026-12-17T04:31:22.139052Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -24005,8 +24005,8 @@
     "bkhd19vfx71i": {
       "id": "bkhd19vfx71i",
       "title": "맥북프로 16인치 M5 Max, 48GB, 2TB, 스페이스 블랙 미개봉 판매합니다",
-      "price": 6550000,
-      "previousPrice": 6600000,
+      "price": 6500000,
+      "previousPrice": 6550000,
       "changeType": "price_drop",
       "city": "과천시",
       "location": "갈현동",
@@ -24025,7 +24025,7 @@
       "postedAt": "2026-12-13T02:34:14.202Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-m5-max-48gb-2tb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-%EB%AF%B8%EA%B0%9C%EB%B4%89-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-bkhd19vfx71i/",
       "firstAlertedAt": "2026-12-13T02:38:07.437126Z",
-      "lastCandidateAt": "2026-12-15T07:22:05.014359Z"
+      "lastCandidateAt": "2026-12-17T04:31:22.139052Z"
     },
     "m9dwt243fpqd": {
       "id": "m9dwt243fpqd",
@@ -25530,9 +25530,9 @@
     "rcmjdja35hmf": {
       "id": "rcmjdja35hmf",
       "title": "맥북프로 16인치 M5 Pro, 48GB, 1TB, 실버 미개봉 판매합니다",
-      "price": 4650000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 4600000,
+      "previousPrice": 4650000,
+      "changeType": "price_drop",
       "city": "과천시",
       "location": "갈현동",
       "cpuHint": "M5 Pro",
@@ -25550,7 +25550,7 @@
       "postedAt": "2026-12-15T21:21:55.453Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-m5-pro-48gb-1tb-%EC%8B%A4%EB%B2%84-%EB%AF%B8%EA%B0%9C%EB%B4%89-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-rcmjdja35hmf/",
       "firstAlertedAt": "2026-12-15T21:32:26.852145Z",
-      "lastCandidateAt": "2026-12-15T21:32:26.852145Z"
+      "lastCandidateAt": "2026-12-17T04:31:22.139052Z"
     },
     "y2hcjyj42396": {
       "id": "y2hcjyj42396",
@@ -25926,6 +25926,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/hp-omnibook-5-%EB%85%B8%ED%8A%B8%EB%B6%81-16-bp0008au-%EB%AF%B8%EA%B0%9C%EB%B4%89-%ED%8C%94%EC%95%84%EC%9A%94-2hpc3bix7vu9/",
       "firstAlertedAt": "2026-12-17T00:51:52.605757Z",
       "lastCandidateAt": "2026-12-17T00:51:52.605757Z"
+    },
+    "ztx52wp2r16p": {
+      "id": "ztx52wp2r16p",
+      "title": "삼성 갤럭시북5 Pro 32GB/1TB",
+      "price": 1800000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "군포1동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 32,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "램 : 32기가",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "32GB",
+      "storageGB": null,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-17T04:23:29.951Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815-pro-32gb-1tb-ztx52wp2r16p/",
+      "firstAlertedAt": "2026-12-17T04:31:22.139052Z",
+      "lastCandidateAt": "2026-12-17T04:31:22.139052Z"
     }
   }
 }
