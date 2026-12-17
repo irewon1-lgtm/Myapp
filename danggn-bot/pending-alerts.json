@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T05:14:36.606898Z",
+  "updatedAt": "2026-12-17T05:30:44.896859Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -25629,10 +25629,10 @@
     },
     "pqitetyvn5dq": {
       "id": "pqitetyvn5dq",
-      "title": "애플 맥북 프로 14 M4 Pro 스페이스 블랙 에플케어플러스",
-      "price": 2600000,
-      "previousPrice": null,
-      "changeType": "new",
+      "title": "애플 맥북 프로 14 M4 Pro 스페이스 블랙 애플케어플러스 28년",
+      "price": 2550000,
+      "previousPrice": 2600000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "범계동",
       "cpuHint": "M4 Pro",
@@ -25648,9 +25648,9 @@
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "postedAt": "2026-12-16T06:20:52.105Z",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-14-m4-pro-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-%EC%97%90%ED%94%8C%EC%BC%80%EC%96%B4%ED%94%8C%EB%9F%AC%EC%8A%A4-pqitetyvn5dq/",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-14-m4-pro-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-%EC%95%A0%ED%94%8C%EC%BC%80%EC%96%B4%ED%94%8C%EB%9F%AC%EC%8A%A4-28%EB%85%84-pqitetyvn5dq/",
       "firstAlertedAt": "2026-12-16T06:22:01.549055Z",
-      "lastCandidateAt": "2026-12-16T06:22:01.549055Z"
+      "lastCandidateAt": "2026-12-17T05:30:44.896859Z"
     },
     "uykzuy7i4dkc": {
       "id": "uykzuy7i4dkc",
@@ -25829,28 +25829,28 @@
     },
     "xwwnyx3tajpf": {
       "id": "xwwnyx3tajpf",
-      "title": "AUSUS i9 12900H 32GB SSD 1TB",
-      "price": 930000,
-      "previousPrice": 950000,
+      "title": "AUSUS i9 12900H DDR5  32GB SSD 1TB",
+      "price": 900000,
+      "previousPrice": 930000,
       "changeType": "price_drop",
       "city": "안양시",
       "location": "비산1동",
       "cpuHint": null,
       "gpuHint": "RTX 3050TI",
       "vramGB": null,
-      "ramGB": null,
+      "ramGB": 32,
       "ambiguousMemoryGB": 32,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": null,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "32GB 램",
       "vramEvidence": null,
       "ambiguousMemoryEvidence": "32GB",
       "storageGB": 1024,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
       "postedAt": "2026-12-16T12:30:36.421Z",
-      "url": "https://www.daangn.com/kr/buy-sell/ausus-i9-12900h-32gb-ssd-1tb-xwwnyx3tajpf/",
+      "url": "https://www.daangn.com/kr/buy-sell/ausus-i9-12900h-ddr5-32gb-ssd-1tb-xwwnyx3tajpf/",
       "firstAlertedAt": "2026-12-16T12:33:43.352077Z",
-      "lastCandidateAt": "2026-12-17T04:17:03.718467Z"
+      "lastCandidateAt": "2026-12-17T05:30:44.896859Z"
     },
     "xco5i7wqdx31": {
       "id": "xco5i7wqdx31",
@@ -25951,6 +25951,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815-pro-32gb-1tb-ztx52wp2r16p/",
       "firstAlertedAt": "2026-12-17T04:31:22.139052Z",
       "lastCandidateAt": "2026-12-17T04:31:22.139052Z"
+    },
+    "yv36da3s1sxq": {
+      "id": "yv36da3s1sxq",
+      "title": "레노버 V15 G5 노트북",
+      "price": 400000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "석수2동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM : 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-17T05:24:10.653Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-v15-g5-%EB%85%B8%ED%8A%B8%EB%B6%81-yv36da3s1sxq/",
+      "firstAlertedAt": "2026-12-17T05:30:44.896859Z",
+      "lastCandidateAt": "2026-12-17T05:30:44.896859Z"
     }
   }
 }
