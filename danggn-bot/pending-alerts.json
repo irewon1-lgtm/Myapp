@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T06:36:44.800682Z",
+  "updatedAt": "2026-12-17T06:51:03.152625Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -25976,6 +25976,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-v15-g5-%EB%85%B8%ED%8A%B8%EB%B6%81-yv36da3s1sxq/",
       "firstAlertedAt": "2026-12-17T05:30:44.896859Z",
       "lastCandidateAt": "2026-12-17T05:30:44.896859Z"
+    },
+    "jhcn6e9uo5vj": {
+      "id": "jhcn6e9uo5vj",
+      "title": "맥북 프로 16형 i9 16GB 1TB 2019",
+      "price": 820000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "산본1동",
+      "cpuHint": null,
+      "gpuHint": "Radeon Pro 5500M 4GB",
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 1024,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-17T06:49:27.989Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16%ED%98%95-i9-16gb-1tb-2019-jhcn6e9uo5vj/",
+      "firstAlertedAt": "2026-12-17T06:51:03.152625Z",
+      "lastCandidateAt": "2026-12-17T06:51:03.152625Z"
     }
   }
 }
