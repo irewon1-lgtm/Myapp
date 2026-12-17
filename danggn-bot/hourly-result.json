@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T23:13:02.995Z",
+  "generatedAt": "2026-12-17T23:30:34.450Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-15%EC%9D%B8%EC%B9%98-%EC%8B%A4%EB%B2%84-i7-16gb-500gb-3tgye7dzen3y/",
+            "href": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-15%EC%9D%B8%EC%B9%98-%EC%8B%A4%EB%B2%84-i7-16gb-500gb-3tgye7dzen3y/",
+            "title": "애플 맥북프로 15인치 실버 i7 16GB 500GB",
+            "content": "2017년형 애플 맥북프로 15인치 모델입니다.\n인텔 코어 i7 프로세서와 16GB 메모리, \n500GB 저장 공간입니다.\n\n실사용이 적어 배터리 사이클이 84로 낮아요.\n내외관 키보드 모두 깨끗하고, 연식에 비해 컨디션 아주 좋습니다. \n\n충전기와 케이블이 함께 포함되어 있지만 사용감 있습니다. 박스는 16인치 박스에 담아드립니다. \n\n벨킨 랩탑쿨링패드, C타입 단자포함입니다.\n상태에 비해 동일 매물 중고시세보다 저렴히 올립니다.",
+            "price": "280000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/179754961946814f8ecddac2de642d905dad1371e0d95bb41b5e88cb05e99efdd6602b7a248830.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-17T23:23:15.630Z",
+            "boostedAt": "2026-12-17T23:23:15.627Z",
+            "region": {
+              "name": "내손동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.3886445,
+                "longitude": 126.9796066
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%ED%95%9C%EC%84%B1-15-6%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-5p6q1h7hg12c/",
             "href": "/kr/buy-sell/%ED%95%9C%EC%84%B1-15-6%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-5p6q1h7hg12c/",
             "title": "한성 15.6인치 노트북",
@@ -73,28 +95,6 @@
               {
                 "latitude": 35.8628244,
                 "longitude": 128.5589456
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%A0%88%EC%9D%B4%EC%A0%80-%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C-18-i9-14%EC%84%B8%EB%8C%80-4080-%EB%B3%B4%EC%A6%9D%EA%B8%B0%EA%B0%84-%EB%82%A8%EC%9D%8C-k7pbxxzs1mu8/",
-            "href": "/kr/buy-sell/%EB%A0%88%EC%9D%B4%EC%A0%80-%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C-18-i9-14%EC%84%B8%EB%8C%80-4080-%EB%B3%B4%EC%A6%9D%EA%B8%B0%EA%B0%84-%EB%82%A8%EC%9D%8C-k7pbxxzs1mu8/",
-            "title": "레이저 블레이드 18 i9 14세대  4080  보증기간 남음",
-            "content": "-Intel i9 14900HX (24코어 32쓰레드 up to 5.8GHz)\n-32GB DDR5 RAM\n-1TBPCle4 SSD\n-지포스RTX 4080 12GB GDDR6 VRAM\n-Mini LED 1000nit 밝기 300HZ주사율 QHD\n-WIFI 7\n-썬더볼트5\n(구입 25.11.10)정품등록 완료\n보호필름 작업도 완료됨 상태 최상\n풀박스보유\n\n※13세대와는 차이가 많이 납니다 모니터 밝기 및 주사율부터 썬더볼트5유무  및 Wifi 7등  \n\n가격이 있는 만큼 직거래 희망합니다.",
-            "price": "3300000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202606/a0876735ff64088318dadf539899a032d033b63bf6ea1bdc39ea37e5c5fa68f2_0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-06-01T15:19:02.547Z",
-            "boostedAt": "2026-12-17T23:07:48.331Z",
-            "region": {
-              "name": "안양1동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4018171,
-                "longitude": 126.9249668
               }
             ]
           },
@@ -122,14 +122,14 @@
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-17T23:23:15.630Z\",\"boostedAt\":\"2026-12-17T23:23:15.627Z\",\"region\":{\"name\":\"내손동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-11-09T02:32:39.363Z\",\"boostedAt\":\"2026-12-17T23:04:20.780Z\",\"region\":{\"name\":\"내당동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-06-01T15:19:02.547Z\",\"boostedAt\":\"2026-12-17T23:07:48.331Z\",\"region\":{\"name\":\"안양1동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-07T12:15:51.674Z\",\"boostedAt\":\"2026-12-17T22:24:22.765Z\",\"region\":{\"name\":\"신부동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-13T16:54:47.021Z\",\"boostedAt\":\"2026-12-17T22:51:46.966Z\",\"region\":{\"name\":\"약대동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-13T09:02:44.288Z\",\"boostedAt\":\"2026-12-17T22:23:39.292Z\",\"region\":{\"name\":\"다산1동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-05-28T04:45:50.946Z\",\"boostedAt\":\"2026-12-17T23:28:37.236Z\",\"region\":{\"name\":\"진접읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-17T23:19:34.601Z\",\"boostedAt\":\"2026-12-17T23:19:34.599Z\",\"region\":{\"name\":\"장유2동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":259,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"한성 15.6인치 노트북\",\"description\":\"",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":259,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"애플 맥북프로 15인치 실버 i7 16GB 500GB\"",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1257,
-    "globalUniqueListings": 513,
-    "duplicateListingsRemoved": 744,
-    "detailQueueStart": 2,
-    "freshDetailTasks": 2,
+    "searchUniqueListings": 1336,
+    "globalUniqueListings": 517,
+    "duplicateListingsRemoved": 819,
+    "detailQueueStart": 4,
+    "freshDetailTasks": 4,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 2,
-    "detailSucceeded": 2,
+    "detailRequestsExecuted": 4,
+    "detailSucceeded": 4,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 513,
+    "postedAtResolvedFromSearch": 517,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 81064,
+    "candidateCount": 2,
+    "scanDurationMs": 85898,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 292,
-        "durationMs": 12142
+        "uniqueListings": 293,
+        "durationMs": 13000
       },
       {
         "city": "의왕시",
@@ -182,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 402,
-        "durationMs": 25514
+        "uniqueListings": 403,
+        "durationMs": 25895
       },
       {
         "city": "안양시",
@@ -200,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 367,
-        "durationMs": 35437
+        "uniqueListings": 378,
+        "durationMs": 35656
       },
       {
         "city": "과천시",
@@ -212,17 +212,88 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 196,
-        "durationMs": 6372
+        "uniqueListings": 262,
+        "durationMs": 6843
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 2,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 81070
+    "durationMs": 85904
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "h8s3gybdjqr8",
+      "changeType": "price_drop",
+      "previousPrice": 380000,
+      "price": 370000,
+      "priceDropPercent": 2.6,
+      "city": "안양시",
+      "location": "석수동",
+      "regionPath": "경기도 안양시 만안구 석수동",
+      "title": "14인치 그램 사무용 노트북 판매합니다",
+      "modelHint": "14인치 그램 사무용 노트북 판매합니다",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-11-30T01:45:41.299Z",
+      "boostedAt": "2026-12-17T23:24:19.398Z",
+      "status": "Ongoing",
+      "description": "💻 LG 그램 14인치 노트북 판매합니다!\n\n가볍고 휴대성 좋은 LG 그램 14인치 노트북입니다.\n\n인텔 8세대 i5 프로세서와 넉넉한 16GB 메모리 탑재로 문서 작업, 인터넷, 인강, 사무용으로 사용하기 좋습니다.\n\n📌 제품 사양\n\n* 모델명 : LG Gram 14Z980-GP50ML\n* CPU : Intel Core i5-8250U (8세대)\n* 메모리 : DDR4 16GB\n* 저장장치 : SSD 512GB\n* 그래픽 : Intel UHD Graphics 620\n* 디스플레이 : 14인치\n* 운영체제 : Windows 11\n\n✨ 제품 특징\n\n* LG 그램 특유의 가벼운 무게와 뛰어난 휴대성\n* 16GB RAM으로 쾌적한 멀티태스킹\n* SSD 탑재로 빠른 부팅 및 프로그램 실행\n* 인터넷, 문서 작업, 온라인 강의 등 다양한 용도로 활용 가능\n\n가성비 좋은 LG 그램 찾으시는 분께 추천드립니다.\n\n직접 보시고 결정하셔도 됩니다.\n편하게 문의 주세요! 😊",
+      "url": "https://www.daangn.com/kr/buy-sell/14%EC%9D%B8%EC%B9%98-%EA%B7%B8%EB%9E%A8-%EC%82%AC%EB%AC%B4%EC%9A%A9-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-h8s3gybdjqr8/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "3tgye7dzen3y",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 280000,
+      "priceDropPercent": null,
+      "city": "의왕시",
+      "location": "내손동",
+      "regionPath": "경기도 의왕시 내손동",
+      "title": "애플 맥북프로 15인치 실버 i7 16GB 500GB",
+      "modelHint": "애플 맥북프로 15인치 실버 i7 16GB 500GB",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-17T23:23:15.630Z",
+      "boostedAt": "2026-12-17T23:23:15.627Z",
+      "status": "Ongoing",
+      "description": "2017년형 애플 맥북프로 15인치 모델입니다.\n인텔 코어 i7 프로세서와 16GB 메모리, \n500GB 저장 공간입니다.\n\n실사용이 적어 배터리 사이클이 84로 낮아요.\n내외관 키보드 모두 깨끗하고, 연식에 비해 컨디션 아주 좋습니다. \n\n충전기와 케이블이 함께 포함되어 있지만 사용감 있습니다. 박스는 16인치 박스에 담아드립니다. \n\n벨킨 랩탑쿨링패드, C타입 단자포함입니다.\n상태에 비해 동일 매물 중고시세보다 저렴히 올립니다.",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-15%EC%9D%B8%EC%B9%98-%EC%8B%A4%EB%B2%84-i7-16gb-500gb-3tgye7dzen3y/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
