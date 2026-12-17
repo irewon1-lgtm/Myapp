@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T09:15:40.861Z",
+  "generatedAt": "2026-12-17T09:30:39.421Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -81,32 +81,6 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%94%8C%EB%A0%89%EC%8A%A4-2-9y7j6roqck6b/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%94%8C%EB%A0%89%EC%8A%A4-2-9y7j6roqck6b/",
-            "title": "삼성 노트북 플렉스 2",
-            "content": "삼성 그램 노트북과 전용 어댑터 그리고 사용 설명서가 포함되어 있어요. 깔끔한 미스틱 실버 색상으로 세련된 느낌을 줘요. 가벼운 무게로 휴대하며 작업하기에 적합해요.",
-            "price": "400000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/363f3b0b-1042-45d8-999f-a9c34453166f.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-17T08:45:25.737Z",
-            "boostedAt": "2026-12-17T08:45:25.736Z",
-            "region": {
-              "name": "고천동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.3877564,
-                "longitude": 126.9749785
-              },
-              {
-                "latitude": 37.3490131,
-                "longitude": 126.9807313
-              }
-            ]
-          },
-          {
             "id": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-%EC%99%B8%EC%9E%A5%EA%B7%B8%EB%9E%98%ED%94%BD-%EB%82%B4%EC%9A%A9%EC%9C%A0-d53339ekhq9i/",
             "href": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-%EC%99%B8%EC%9E%A5%EA%B7%B8%EB%9E%98%ED%94%BD-%EB%82%B4%EC%9A%A9%EC%9C%A0-d53339ekhq9i/",
             "title": "LG 노트북 i7 외장그래픽 내용유",
@@ -131,14 +105,40 @@
                 "longitude": 127.4364039
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%94%8C%EB%A0%89%EC%8A%A4-2-9y7j6roqck6b/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%94%8C%EB%A0%89%EC%8A%A4-2-9y7j6roqck6b/",
+            "title": "삼성 노트북 플렉스 2",
+            "content": "삼성 그램 노트북과 전용 어댑터 그리고 사용 설명서가 포함되어 있어요. 깔끔한 미스틱 실버 색상으로 세련된 느낌을 줘요. 가벼운 무게로 휴대하며 작업하기에 적합해요.",
+            "price": "400000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/363f3b0b-1042-45d8-999f-a9c34453166f.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-17T08:45:25.737Z",
+            "boostedAt": "2026-12-17T08:45:25.736Z",
+            "region": {
+              "name": "고천동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.3877564,
+                "longitude": 126.9749785
+              },
+              {
+                "latitude": 37.3490131,
+                "longitude": 126.9807313
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
           "createdAt\":\"2026-11-29T02:39:13.734Z\",\"boostedAt\":\"2026-12-17T09:02:06.294Z\",\"region\":{\"name\":\"내손동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-17T08:45:25.737Z\",\"boostedAt\":\"2026-12-17T08:45:25.736Z\",\"region\":{\"name\":\"고천동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-17T08:56:16.715Z\",\"boostedAt\":\"2026-12-17T08:56:16.715Z\",\"region\":{\"name\":\"성남동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-10T18:19:13.766Z\",\"boostedAt\":\"2026-12-17T08:47:19.164Z\",\"region\":{\"name\":\"별내동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-12T08:32:25.468Z\",\"boostedAt\":\"2026-12-17T08:46:27.286Z\",\"region\":{\"name\":\"오천읍\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-17T08:45:25.737Z\",\"boostedAt\":\"2026-12-17T08:45:25.736Z\",\"region\":{\"name\":\"고천동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-17T09:28:45.249Z\",\"boostedAt\":\"2026-12-17T09:28:45.246Z\",\"region\":{\"name\":\"장기본동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-16T06:28:25.414Z\",\"boostedAt\":\"2026-12-17T09:08:33.335Z\",\"region\":{\"name\":\"신암3동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
           "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":270,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"(상태 좋음)그램16 RTX2050 16기가 256기가",
@@ -149,24 +149,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1311,
-    "globalUniqueListings": 499,
-    "duplicateListingsRemoved": 812,
-    "detailQueueStart": 14,
-    "freshDetailTasks": 14,
+    "searchUniqueListings": 1306,
+    "globalUniqueListings": 498,
+    "duplicateListingsRemoved": 808,
+    "detailQueueStart": 9,
+    "freshDetailTasks": 9,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 14,
-    "detailSucceeded": 14,
+    "detailRequestsExecuted": 9,
+    "detailSucceeded": 9,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 499,
+    "postedAtResolvedFromSearch": 498,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 1,
-    "scanDurationMs": 97911,
+    "candidateCount": 0,
+    "scanDurationMs": 90706,
     "cities": [
       {
         "city": "군포시",
@@ -178,8 +178,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 288,
-        "durationMs": 12503
+        "uniqueListings": 286,
+        "durationMs": 12832
       },
       {
         "city": "의왕시",
@@ -194,8 +194,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 396,
-        "durationMs": 26105
+        "uniqueListings": 392,
+        "durationMs": 25675
       },
       {
         "city": "안양시",
@@ -212,8 +212,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 367,
-        "durationMs": 35856
+        "uniqueListings": 369,
+        "durationMs": 35546
       },
       {
         "city": "과천시",
@@ -224,53 +224,17 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 260,
-        "durationMs": 6625
+        "uniqueListings": 259,
+        "durationMs": 6607
       }
     ],
-    "finalCandidateCount": 1,
+    "finalCandidateCount": 0,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 97919
+    "durationMs": 90713
   },
-  "candidates": [
-    {
-      "id": "s739eoiduib2",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 700000,
-      "priceDropPercent": null,
-      "city": "안양시",
-      "location": "석수1동",
-      "regionPath": "경기도 안양시 만안구 석수1동",
-      "title": "[판매]애플 맥북 프로 13 M1 16GB 스페이스 그레이",
-      "modelHint": "[판매]애플 맥북 프로 13 M1 16GB 스페이스 그레이",
-      "cpuHint": "Apple M1",
-      "cpuBaselinePass": null,
-      "gpuHint": "Apple M1 ",
-      "vramGB": null,
-      "ramGB": 16,
-      "ambiguousMemoryGB": 16,
-      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": "메모리: 16GB",
-      "vramEvidence": null,
-      "ambiguousMemoryEvidence": "16GB",
-      "storageGB": 512,
-      "llmCapability": "SPEC_CHECK_REQUIRED",
-      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
-      "specConfidence": "needs_review",
-      "postedAt": "2026-12-17T08:55:58.914Z",
-      "boostedAt": "2026-12-17T08:55:58.905Z",
-      "status": "Ongoing",
-      "description": "모델: MacBook Pro 13 M1 (터치바)\n 가격 : 70만원. \n\n* 주요 사양\n화면: 13.3인치 레티나 디스플레이 (2560×1600)\n1. cpu : Apple M1\n2. 메모리: 16GB\n3. 저장공간: SSD 512GB\n4. 무게: 1.4kg\n5. 배터리: 사이클 386회, 최대 성능 83%\n \n* 구성품\n맥북프로 본체 , 맥북 충전기 포함",
-      "url": "https://www.daangn.com/kr/buy-sell/%ED%8C%90%EB%A7%A4-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-13-m1-16gb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-s739eoiduib2/",
-      "favoriteCount": 0,
-      "chatCount": 0,
-      "sellerName": null,
-      "mannerTemperature": null
-    }
-  ]
+  "candidates": []
 }
