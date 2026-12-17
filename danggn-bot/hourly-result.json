@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T06:51:03.088Z",
+  "generatedAt": "2026-12-17T07:14:40.684Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,9 +16,7 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": [
-      "과천시: detail failed uxba683d2gw9: Error: HTTP 404 Not Found"
-    ]
+    "warnings": []
   },
   "rules": {
     "newnessField": "postedAt",
@@ -57,85 +55,89 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%84%A4%EB%AA%85-%EC%B0%B8%EA%B3%A0-%EB%A0%88%EB%85%B8%EB%B2%84-gy2scroosu3k/",
-            "href": "/kr/buy-sell/%EC%84%A4%EB%AA%85-%EC%B0%B8%EA%B3%A0-%EB%A0%88%EB%85%B8%EB%B2%84-gy2scroosu3k/",
-            "title": "(설명 참고) 레노버",
-            "content": "사진 참고하시면 됩니다",
-            "price": "1140000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/1794735310202424513402d386bc9a2f71ff4aaa6c6588b050bce4e4dd826a8e817378aaf27190.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-15T09:36:14.787Z",
-            "boostedAt": "2026-12-17T06:30:00.196Z",
-            "region": {
-              "name": "하대동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.19424,
-                "longitude": 128.1159723
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%83%88%EC%82%A5-%ED%95%9C%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-500gb-15-6%EC%9D%B8%EC%B9%98-xww71jz5dw98/",
-            "href": "/kr/buy-sell/%EC%83%88%EC%82%A5-%ED%95%9C%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-500gb-15-6%EC%9D%B8%EC%B9%98-xww71jz5dw98/",
-            "title": "새삥 한성 노트북 500GB 15.6인치",
-            "content": "필름도 뜯지않은 거의 새거 입니다 깨끗하게 사용했어요\n\n롤도 가능할만큼 사양 좋고 메모리도 넉넉합니다\n\nCPU-AMD 라이젠5 라이젠5-5560U\n메모리-DDR4 16GB\n저장장치-NVMe 500GB\n그래픽-AMD Radeon 내장 그래픽\n\n충전기, 노트북 파우치, 무선 마우스도 함께 드립니다\n구매하시면 포맷해서 드릴게요",
-            "price": "650000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797087915430ae491a7ea2c2d8611704bad6471494aac257239d6de90de36fd26d383e547b550.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-16z90sp-ea5bk-%EB%B8%94%EB%9E%99-j2fw78ehfotb/",
+            "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-16z90sp-ea5bk-%EB%B8%94%EB%9E%99-j2fw78ehfotb/",
+            "title": "LG 그램 노트북 16Z90SP - EA5BK 블랙",
+            "content": "Intel Core Ultra 5 프로세서와 16GB RAM\nNVIDIA GeForce RTX 3050\n구성품은 노트북 본체와 전용 어댑터예요.\n깔끔한 블랙 색상이라 어디서든 사용하기 좋아요.\n\n실사용 기간은 2개월 미만 입니다.\n\n집은 산본권 , 회사는 반월공단\n중간 지점에서 거래하면 좋을듯 합니다.\n\n\n",
+            "price": "1350000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/8ca400b2-dc91-480e-ae24-2b3bc7de034f.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-12T15:11:43.806Z",
-            "boostedAt": "2026-12-17T06:43:32.749Z",
+            "createdAt": "2026-12-17T07:11:23.080Z",
+            "boostedAt": "2026-12-17T07:11:23.079Z",
             "region": {
-              "name": "정자2동"
+              "name": "산본1동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.2919528,
-                "longitude": 126.9965727
+                "latitude": 37.3695128,
+                "longitude": 126.9422134
               },
               {
-                "latitude": 37.2891951,
-                "longitude": 127.0143968
+                "latitude": 37.3021715,
+                "longitude": 126.7659969
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt270e5e-%ED%99%94%EC%9D%B4%ED%8A%B8-iov9xzw8n73z/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt270e5e-%ED%99%94%EC%9D%B4%ED%8A%B8-iov9xzw8n73z/",
-            "title": "삼성 노트북 NT270E5E 화이트",
-            "content": "노트북 NT270E5E 화이트\n재 당근 그대로 입니다.\n구매 후 부모님께 선물로 드렸는데\n쓸일이 아예 없네요 ㅎ\n환불 X\n\n깔끔한 화이트 색상의 삼성 노트북이에요\n인텔 코어 i3 프로세서와 \n8GB 메모리 \n240GB SSD 탑재 (속도빠름 ) \n배터리 3시간 이상 윈도10, MS오피스, 한글 설치됨 문서 작업이나 웹 서핑 등 일상적인 작업에 충분해요 충전기, 무선마우스, 노트북가방 모두 드립니다 영상 시청이나 가벼운 문서 작업을 하시는 분들께 추천드려요\n\n\n깔끔한 화이트 색상의 삼성 노트북이에요 인텔 코어 i3 프로세서와 8GB 메모리 240GB SSD 탑재 (속도빠름 ) 배터리 3시간 이상 윈도10, MS오피스, 한글 설치됨 문서 작업이나 웹 서핑 등 일상적인 작업에 충분해요 충전기, 무선마우스, 노트북가방 모두 드립니다 영상 시청이나 가벼운 문서 작업을 하시는 분들께 추천드려요\n\n\n깔끔한 화이트 색상의 삼성 노트북이에요. 인텔 코어 i3 프로세서와 8GB 메모리, 240GB SSD가 탑재되어 있어요. 충전기와 무선 마우스, 노트북 가방을 함께 드려요. 가벼운 문서 작업이나 영상 시청용으로 적합해요.",
-            "price": "100000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/e871168d-913a-4fc5-bf0d-8894c6e75d94.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/15%EB%85%84%EB%8F%84-lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-4310m-2-70ghz-%EC%8B%A4%EB%B2%84-escewij1ni5m/",
+            "href": "/kr/buy-sell/15%EB%85%84%EB%8F%84-lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-4310m-2-70ghz-%EC%8B%A4%EB%B2%84-escewij1ni5m/",
+            "title": "[15년도]LG 그램 노트북 i5-4310M 2.70GHz 실버",
+            "content": "LG 노트북 판매해요\n\n모델명: LG13Z94\n\n인텔 코어 i5-4310M CPU가 탑재되어 문서 작업, 영상 시청 등 다양한 작업에 활용하기 좋아요\n\n15.6인치 디스플레이와 8GB 메모리로 쾌적한 사용이 가능해요\n\n15년도에 구입했습니다.\n\nLG 그램이라 매우 가볍습니다.\n\n☆현재 초기화한 상태입니다.\n☆가성비 좋은 노트북을 찾으시는 분들께 추천드려요\n\n충전기는 없으며 LG 서비스 센터에서 저렴하게 구매할수있습니다.\n\n☆중고제품인 특성상 환불은 불가능합니다.\n☆내고는 안됩니다.\n\n노쇼방지를 위해 예약금을 겁니다 거래취소시 예약금 반환은 불가능합니다.\n\n거래시 집앞으로 오세요 ",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/ed8e341a-8cfb-417c-91d3-0cdb791bdb72.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-17T06:19:23.927Z",
-            "boostedAt": "2026-12-17T06:19:23.924Z",
+            "createdAt": "2026-12-17T07:10:20.426Z",
+            "boostedAt": "2026-12-17T07:10:20.422Z",
             "region": {
-              "name": "남양읍"
+              "name": "녹번동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.2036991,
-                "longitude": 126.8258261
+                "latitude": 37.6077956,
+                "longitude": 126.926927
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EA%B1%B0%EC%B9%98%EB%8C%80-%EC%BB%A4%EC%8A%A4%ED%85%80%ED%82%A4%EB%B3%B4%EB%93%9C-%EB%A7%88%EC%9A%B0%EC%8A%A4-%EB%85%B8%ED%8A%B8%EB%B6%81%EA%B0%80%EB%B0%A9-%EB%8B%A4%EB%93%9C%EB%A0%A4%EC%9A%94-%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-odyssey-z-nt850xac-%EC%8B%A4%EB%B2%84-wmxg3r34ikue/",
+            "href": "/kr/buy-sell/%EA%B1%B0%EC%B9%98%EB%8C%80-%EC%BB%A4%EC%8A%A4%ED%85%80%ED%82%A4%EB%B3%B4%EB%93%9C-%EB%A7%88%EC%9A%B0%EC%8A%A4-%EB%85%B8%ED%8A%B8%EB%B6%81%EA%B0%80%EB%B0%A9-%EB%8B%A4%EB%93%9C%EB%A0%A4%EC%9A%94-%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-odyssey-z-nt850xac-%EC%8B%A4%EB%B2%84-wmxg3r34ikue/",
+            "title": "거치대,커스텀키보드,마우스,노트북가방 다드려요/삼성 노트북 Odyssey Z NT850XAC 실버",
+            "content": "실사는 오늘업로드예정\n\n인텔 i7 프로세서와 GTX 1060 그래픽을 탑재한 고성능 노트북이에요. 16GB 메모리와 512GB SSD로 넉넉한 스펙을 갖추고 있어요. 게임이나 작업용으로 활용하기 좋은 모델이에요.\n\n⭐️구매할때 저는 80만원좀넘게주고샀어요\n심즈4하려고샀는데 \n오빠가 컴퓨터를 준다해서 팔아요\n정말 고사양게임아니면 다 돌아가요\n집에서 문서작업이나 인강 혹은 게임하실분들 연락주세요\n\n상태는 생활기스말고는없습니다\n상태좋아요",
+            "price": "400000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/be16e534-e188-48ba-96a7-e5d0e4014ebe.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-17T06:56:30.696Z",
+            "boostedAt": "2026-12-17T06:56:30.696Z",
+            "region": {
+              "name": "산본동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.3718907,
+                "longitude": 126.9435168
+              },
+              {
+                "latitude": 37.3579174,
+                "longitude": 126.9306659
               }
             ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-17T07:11:23.080Z\",\"boostedAt\":\"2026-12-17T07:11:23.079Z\",\"region\":{\"name\":\"산본1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-17T07:10:20.426Z\",\"boostedAt\":\"2026-12-17T07:10:20.422Z\",\"region\":{\"name\":\"녹번동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-17T06:56:30.696Z\",\"boostedAt\":\"2026-12-17T06:56:30.696Z\",\"region\":{\"name\":\"산본동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-11-15T09:36:14.787Z\",\"boostedAt\":\"2026-12-17T06:30:00.196Z\",\"region\":{\"name\":\"하대동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-12T15:11:43.806Z\",\"boostedAt\":\"2026-12-17T06:43:32.749Z\",\"region\":{\"name\":\"정자2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-17T06:19:23.927Z\",\"boostedAt\":\"2026-12-17T06:19:23.924Z\",\"region\":{\"name\":\"남양읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-30T06:20:34.012Z\",\"boostedAt\":\"2026-12-17T06:30:47.164Z\",\"region\":{\"name\":\"문학동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-17T06:29:59.912Z\",\"boostedAt\":\"2026-12-17T06:29:59.912Z\",\"region\":{\"name\":\"화산동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-12T15:11:43.806Z\",\"boostedAt\":\"2026-12-17T06:43:32.749Z\",\"region\":{\"name\":\"정자2동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"(설명 참고) 레노버\",\"description\":\"사진",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":265,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 그램 노트북 16Z90SP - EA5BK 블랙\",",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -143,24 +145,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1322,
-    "globalUniqueListings": 517,
-    "duplicateListingsRemoved": 805,
-    "detailQueueStart": 8,
-    "freshDetailTasks": 8,
+    "searchUniqueListings": 1335,
+    "globalUniqueListings": 512,
+    "duplicateListingsRemoved": 823,
+    "detailQueueStart": 12,
+    "freshDetailTasks": 12,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 8,
-    "detailSucceeded": 7,
-    "detailFailed": 1,
-    "detail404": 1,
+    "detailRequestsExecuted": 12,
+    "detailSucceeded": 12,
+    "detailFailed": 0,
+    "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 517,
+    "postedAtResolvedFromSearch": 512,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 1,
-    "scanDurationMs": 90134,
+    "candidateCount": 2,
+    "scanDurationMs": 95452,
     "cities": [
       {
         "city": "군포시",
@@ -173,7 +175,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 291,
-        "durationMs": 12723
+        "durationMs": 12791
       },
       {
         "city": "의왕시",
@@ -188,8 +190,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 404,
-        "durationMs": 25737
+        "uniqueListings": 396,
+        "durationMs": 25988
       },
       {
         "city": "안양시",
@@ -206,8 +208,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 390,
-        "durationMs": 35425
+        "uniqueListings": 384,
+        "durationMs": 36174
       },
       {
         "city": "과천시",
@@ -218,49 +220,84 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 237,
-        "durationMs": 6996
+        "uniqueListings": 264,
+        "durationMs": 6281
       }
     ],
-    "finalCandidateCount": 1,
+    "finalCandidateCount": 2,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 90141
+    "durationMs": 95457
   },
   "candidates": [
     {
-      "id": "jhcn6e9uo5vj",
+      "id": "j2fw78ehfotb",
       "changeType": "new",
       "previousPrice": null,
-      "price": 820000,
+      "price": 1350000,
       "priceDropPercent": null,
       "city": "군포시",
       "location": "산본1동",
       "regionPath": "경기도 군포시 산본1동",
-      "title": "맥북 프로 16형 i9 16GB 1TB 2019",
-      "modelHint": "맥북 프로 16형 i9 16GB 1TB 2019",
+      "title": "LG 그램 노트북 16Z90SP - EA5BK 블랙",
+      "modelHint": "LG 그램 노트북 16Z90SP - EA5BK 블랙",
       "cpuHint": null,
       "cpuBaselinePass": null,
-      "gpuHint": "Radeon Pro 5500M 4GB",
+      "gpuHint": "RTX 3050",
       "vramGB": null,
-      "ramGB": null,
-      "ambiguousMemoryGB": 16,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
       "hardwareReviewStatus": "CHECK_MEMORY_GPU",
-      "ramEvidence": null,
+      "ramEvidence": "16GB RAM",
       "vramEvidence": null,
-      "ambiguousMemoryEvidence": "16GB",
-      "storageGB": 1024,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "specConfidence": "needs_review",
-      "postedAt": "2026-12-17T06:49:27.989Z",
-      "boostedAt": "2026-12-17T06:49:27.989Z",
+      "postedAt": "2026-12-17T07:11:23.080Z",
+      "boostedAt": "2026-12-17T07:11:23.079Z",
       "status": "Ongoing",
-      "description": "애플 맥북 프로 16인치 2019년형 판매합니다\n- 2.3 GHz 8코어 Intel Core i9 프로세서\n- 16GB 2666 MHz DDR4 메모리\n- 1TB SSD 저장 공간\n- AMD Radeon Pro 5500M 4GB 그래픽 카드\n- 무게는 2.0kg입니다\n\n상태는 이미지와 같이 상당히 양호합니다\n화면도 물티슈가 아닌 전용천으로 닦아사용했습니다\n\n2020년도 여름쯤 구매했던거 같고 실제 1년 반정도 사용하다가 윈도우로 갈아타면서 거의 사용안했습니다",
-      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16%ED%98%95-i9-16gb-1tb-2019-jhcn6e9uo5vj/",
+      "description": "Intel Core Ultra 5 프로세서와 16GB RAM\nNVIDIA GeForce RTX 3050\n구성품은 노트북 본체와 전용 어댑터예요.\n깔끔한 블랙 색상이라 어디서든 사용하기 좋아요.\n\n실사용 기간은 2개월 미만 입니다.\n\n집은 산본권 , 회사는 반월공단\n중간 지점에서 거래하면 좋을듯 합니다.",
+      "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-16z90sp-ea5bk-%EB%B8%94%EB%9E%99-j2fw78ehfotb/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "wmxg3r34ikue",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 400000,
+      "priceDropPercent": null,
+      "city": "안양시",
+      "location": "명학동",
+      "regionPath": "경기도 안양시 만안구 명학동",
+      "title": "거치대,커스텀키보드,마우스,노트북가방 다드려요/삼성 노트북 Odyssey Z NT850XAC 실버",
+      "modelHint": "거치대,커스텀키보드,마우스,노트북가방 다드려요/삼성 노트북 Odyssey Z NT850XAC 실버",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-17T06:56:30.696Z",
+      "boostedAt": "2026-12-17T06:56:30.696Z",
+      "status": "Ongoing",
+      "description": "실사는 오늘업로드예정\n\n인텔 i7 프로세서와 GTX 1060 그래픽을 탑재한 고성능 노트북이에요. 16GB 메모리와 512GB SSD로 넉넉한 스펙을 갖추고 있어요. 게임이나 작업용으로 활용하기 좋은 모델이에요.\n\n⭐️구매할때 저는 80만원좀넘게주고샀어요\n심즈4하려고샀는데 \n오빠가 컴퓨터를 준다해서 팔아요\n정말 고사양게임아니면 다 돌아가요\n집에서 문서작업이나 인강 혹은 게임하실분들 연락주세요\n\n상태는 생활기스말고는없습니다\n상태좋아요",
+      "url": "https://www.daangn.com/kr/buy-sell/%EA%B1%B0%EC%B9%98%EB%8C%80-%EC%BB%A4%EC%8A%A4%ED%85%80%ED%82%A4%EB%B3%B4%EB%93%9C-%EB%A7%88%EC%9A%B0%EC%8A%A4-%EB%85%B8%ED%8A%B8%EB%B6%81%EA%B0%80%EB%B0%A9-%EB%8B%A4%EB%93%9C%EB%A0%A4%EC%9A%94-%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-odyssey-z-nt850xac-%EC%8B%A4%EB%B2%84-wmxg3r34ikue/",
       "favoriteCount": 0,
       "chatCount": 0,
       "sellerName": null,
