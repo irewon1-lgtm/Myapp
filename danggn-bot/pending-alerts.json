@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T07:50:59.376018Z",
+  "updatedAt": "2026-12-17T08:18:44.284678Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -26101,6 +26101,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m4-13%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC256gb-%EC%98%81%EB%AC%B8%EC%9E%90%ED%8C%90-mdtbwaivnie6/",
       "firstAlertedAt": "2026-12-17T07:30:51.307359Z",
       "lastCandidateAt": "2026-12-17T07:30:51.307359Z"
+    },
+    "nuwwot3q2w5z": {
+      "id": "nuwwot3q2w5z",
+      "title": "LG 노트북 실버 i7-6세대/8GB/128GB",
+      "price": 120000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "내손2동",
+      "cpuHint": "i7-6500U",
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 128,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "/128GB",
+      "storageGB": 128,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-17T08:12:19.559Z",
+      "url": "https://www.daangn.com/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-i7-6%EC%84%B8%EB%8C%80-8gb-128gb-nuwwot3q2w5z/",
+      "firstAlertedAt": "2026-12-17T08:18:44.284678Z",
+      "lastCandidateAt": "2026-12-17T08:18:44.284678Z"
     }
   }
 }
