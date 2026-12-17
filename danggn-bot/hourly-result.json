@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:14:22.525Z",
+  "generatedAt": "2026-12-17T20:30:36.719Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,28 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-kfsfdgc1xzhd/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-kfsfdgc1xzhd/",
+            "title": "삼성 노트북 팝니다",
+            "content": "삼성 노트북 NT500R5M-KD3S\n15.6인치,2017년식\nCPU i3-7100u 프로세서와 8GB RAM\nM.2 SSD118GB 탑재하고 있어요.\n현역못지않게 부팅속도 빠르며 기타문서작업 동영상시청 원할히 가동 \n배터리성능 90%\n보시다시피 파손없고 기스없이 깨끗합니다\n삼성충전기 포함 ",
+            "price": "180000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1d6ed30a-48f1-4af2-8174-91d9e76d75b1.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-14T16:57:25.359Z",
+            "boostedAt": "2026-12-17T20:03:21.270Z",
+            "region": {
+              "name": "양정동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.5508954,
+                "longitude": 129.3805918
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-b560-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-fwb63r2qzi15/",
             "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-b560-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-fwb63r2qzi15/",
             "title": "레노버 B560 노트북 블랙",
@@ -97,39 +119,17 @@
                 "longitude": 126.9516153
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%9D%B8%ED%84%B0%EB%84%B7%EC%9A%A9-%EC%82%AC%EB%AC%B4%EC%9A%A9-%EB%85%B8%ED%8A%B8%EB%B6%81-kzon5xjvaa7t/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%9D%B8%ED%84%B0%EB%84%B7%EC%9A%A9-%EC%82%AC%EB%AC%B4%EC%9A%A9-%EB%85%B8%ED%8A%B8%EB%B6%81-kzon5xjvaa7t/",
-            "title": "삼성 인터넷용 사무용 노트북",
-            "content": "삼성 센스 R480 모델\n\n인텔 코어 i5 M450\nDDR3 8GB 램\n트레센드 64gb ssd\n지포스 310M 그래픽카드\n장착된 사양입니다!\n\n윈도우10 프로, 오피스한글 설치 되어있어요.\n유튜브랑 인터넷, 문서작업용으로는 아직 쓸만 한거 같아요.\n배터리는 켜놓고 30분에서 1시간정도가 한계인거 같아요!\n\n본체와 충전기 구성입니다!\n\n네고는 불가합니다 ㅜㅜ 연락주세요",
-            "price": "51000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/179707793580124793b0a0db2263939b216eb025ddf1c800d6192d89d7f07bc27559a8ccb5d6f0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-12T12:23:59.709Z",
-            "boostedAt": "2026-12-17T19:26:57.362Z",
-            "region": {
-              "name": "금천동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 36.6241854,
-                "longitude": 127.5007263
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-14T16:57:25.359Z\",\"boostedAt\":\"2026-12-17T20:03:21.270Z\",\"region\":{\"name\":\"양정동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-15T08:48:00.176Z\",\"boostedAt\":\"2026-12-17T19:48:34.025Z\",\"region\":{\"name\":\"봉선동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-17T19:42:51.843Z\",\"boostedAt\":\"2026-12-17T19:42:51.840Z\",\"region\":{\"name\":\"호계2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-12T12:23:59.709Z\",\"boostedAt\":\"2026-12-17T19:26:57.362Z\",\"region\":{\"name\":\"금천동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-17T11:06:49.378Z\",\"boostedAt\":\"2026-12-17T11:06:49.370Z\",\"region\":{\"name\":\"농소2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-17T19:49:15.376Z\",\"boostedAt\":\"2026-12-17T19:49:15.372Z\",\"region\":{\"name\":\"서초3동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-12T12:23:59.709Z\",\"boostedAt\":\"2026-12-17T19:26:57.362Z\",\"region\":{\"name\":\"금천동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"레노버 B560 노트북 블랙\",\"description\"",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":262,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 팝니다\",\"description\":\"삼성 ",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1346,
-    "globalUniqueListings": 520,
-    "duplicateListingsRemoved": 826,
-    "detailQueueStart": 1,
-    "freshDetailTasks": 1,
+    "searchUniqueListings": 1348,
+    "globalUniqueListings": 517,
+    "duplicateListingsRemoved": 831,
+    "detailQueueStart": 0,
+    "freshDetailTasks": 0,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 1,
-    "detailSucceeded": 1,
+    "detailRequestsExecuted": 0,
+    "detailSucceeded": 0,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 520,
+    "postedAtResolvedFromSearch": 517,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 81284,
+    "scanDurationMs": 80385,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +166,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 297,
-        "durationMs": 12600
+        "uniqueListings": 295,
+        "durationMs": 12458
       },
       {
         "city": "의왕시",
@@ -182,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 407,
-        "durationMs": 25986
+        "uniqueListings": 406,
+        "durationMs": 25793
       },
       {
         "city": "안양시",
@@ -200,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 378,
-        "durationMs": 35203
+        "uniqueListings": 383,
+        "durationMs": 35109
       },
       {
         "city": "과천시",
@@ -213,7 +213,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 264,
-        "durationMs": 6727
+        "durationMs": 6800
       }
     ],
     "finalCandidateCount": 0,
@@ -222,7 +222,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 81291
+    "durationMs": 80392
   },
   "candidates": []
 }
