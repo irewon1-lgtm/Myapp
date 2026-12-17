@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:12:26.152Z",
+  "generatedAt": "2026-12-17T22:30:39.918Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -77,28 +77,6 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/hp-%EB%85%B8%ED%8A%B8%EB%B6%81-su69gkxduaqc/",
-            "href": "/kr/buy-sell/hp-%EB%85%B8%ED%8A%B8%EB%B6%81-su69gkxduaqc/",
-            "title": "HP 노트북",
-            "content": "15년이상된제품\n고쳐서라도 사용하실분. \n수리비문의하니 약13만원이라고 견적받음\n무거워요 \n아님 부품 사용하실분이\n살땐비싸게주고사서 5만에올립니다\n",
-            "price": "48000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202609/81b02f68-396c-44e1-b0ad-8c88638f511f.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-09-23T19:48:12.974Z",
-            "boostedAt": "2026-12-17T21:56:46.169Z",
-            "region": {
-              "name": "조치원읍"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 36.5907129,
-                "longitude": 127.2897518
-              }
-            ]
-          },
-          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-kfsfdgc1xzhd/",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-kfsfdgc1xzhd/",
             "title": "삼성 노트북 팝니다",
@@ -119,14 +97,36 @@
                 "longitude": 129.3805918
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt305e5a-%EB%B8%94%EB%9E%99-1waxtohfytfh/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt305e5a-%EB%B8%94%EB%9E%99-1waxtohfytfh/",
+            "title": "삼성 노트북 NT305E5A 블랙",
+            "content": "삼성 NT305E5A 모델이에요. 노트북 본체와 전원 어댑터, 유선 마우스가 함께 구성되어 있어요. 가벼운 웹 서핑이나 문서 작업용으로 활용하기 좋아요.\n가방 같이 드려봅니다 ",
+            "price": "47000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/c8608ac9-4f9d-4f00-ac29-ee174e7146f8.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-14T22:45:36.185Z",
+            "boostedAt": "2026-12-17T21:54:50.152Z",
+            "region": {
+              "name": "거창읍"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.6873454,
+                "longitude": 127.9148446
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
           "createdAt\":\"2026-12-10T03:36:42.140Z\",\"boostedAt\":\"2026-12-17T22:01:18.440Z\",\"region\":{\"name\":\"봉곡동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-09-23T19:48:12.974Z\",\"boostedAt\":\"2026-12-17T21:56:46.169Z\",\"region\":{\"name\":\"조치원읍\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-14T16:57:25.359Z\",\"boostedAt\":\"2026-12-17T20:03:21.270Z\",\"region\":{\"name\":\"양정동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-28T04:21:00.909Z\",\"boostedAt\":\"2026-12-17T21:23:03.895Z\",\"region\":{\"name\":\"고창읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-15T01:20:22.966Z\",\"boostedAt\":\"2026-12-17T21:13:42.636Z\",\"region\":{\"name\":\"중산동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-14T22:45:36.185Z\",\"boostedAt\":\"2026-12-17T21:54:50.152Z\",\"region\":{\"name\":\"거창읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-17T22:14:15.594Z\",\"boostedAt\":\"2026-12-17T22:14:15.589Z\",\"region\":{\"name\":\"안양동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-17T11:06:49.378Z\",\"boostedAt\":\"2026-12-17T11:06:49.370Z\",\"region\":{\"name\":\"농소2동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
           "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":260,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"HP 스트림 11 핑크 노트북\",\"description",
@@ -137,24 +137,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1329,
-    "globalUniqueListings": 511,
-    "duplicateListingsRemoved": 818,
-    "detailQueueStart": 5,
-    "freshDetailTasks": 5,
+    "searchUniqueListings": 1298,
+    "globalUniqueListings": 510,
+    "duplicateListingsRemoved": 788,
+    "detailQueueStart": 2,
+    "freshDetailTasks": 2,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 5,
-    "detailSucceeded": 5,
+    "detailRequestsExecuted": 2,
+    "detailSucceeded": 2,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 511,
+    "postedAtResolvedFromSearch": 510,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 84211,
+    "candidateCount": 1,
+    "scanDurationMs": 80633,
     "cities": [
       {
         "city": "군포시",
@@ -167,7 +167,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 294,
-        "durationMs": 12289
+        "durationMs": 12259
       },
       {
         "city": "의왕시",
@@ -182,8 +182,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 401,
-        "durationMs": 25370
+        "uniqueListings": 361,
+        "durationMs": 25356
       },
       {
         "city": "안양시",
@@ -200,8 +200,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 370,
-        "durationMs": 34803
+        "uniqueListings": 379,
+        "durationMs": 35026
       },
       {
         "city": "과천시",
@@ -213,16 +213,52 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 264,
-        "durationMs": 6114
+        "durationMs": 6240
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 1,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 84219
+    "durationMs": 80638
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "pir78mjbxuwm",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 1900000,
+      "priceDropPercent": null,
+      "city": "안양시",
+      "location": "안양동",
+      "regionPath": "경기도 안양시 동안구 안양동",
+      "title": "[단순개봉/미사용] 애플 맥북 에어 15 스카이 블루 M5 16GB 512GB",
+      "modelHint": "[단순개봉/미사용] 애플 맥북 에어 15 스카이 블루 M5 16GB 512GB",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB RAM",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-17T22:14:15.594Z",
+      "boostedAt": "2026-12-17T22:14:15.589Z",
+      "status": "Ongoing",
+      "description": "2026년 M5 맥북에어 15인치 (16GB / SSD 512GB / 스카이블루) 판매합니다.\n약 5개월 전 수령 후 박스 열어 화면 켜지는 것만 확인하고 실사용 없이 보관만 한 단순개봉 미사용 제품입니다.\n\n•  구성품: 본체, 충전기, 케이블, 박스 풀구성\n•  사양: M5 칩 / 15인치 / 16GB RAM / 512GB SSD / 한글 키보드(정발)",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%8B%A8%EC%88%9C%EA%B0%9C%EB%B4%89-%EB%AF%B8%EC%82%AC%EC%9A%A9-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-15-%EC%8A%A4%EC%B9%B4%EC%9D%B4-%EB%B8%94%EB%A3%A8-m5-16gb-512gb-pir78mjbxuwm/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
