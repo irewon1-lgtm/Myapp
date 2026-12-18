@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T21:30:32.230Z",
+  "generatedAt": "2026-12-18T21:50:51.833Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -78,25 +78,29 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/hp-%EC%97%98%EB%A6%AC%ED%8A%B8%EB%B6%81-840-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-938vryitsd8s/",
-            "dbId": "1314025965",
-            "href": "/kr/buy-sell/hp-%EC%97%98%EB%A6%AC%ED%8A%B8%EB%B6%81-840-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-938vryitsd8s/",
-            "title": "HP 엘리트북 840 실버 노트북",
-            "content": "HP 엘리트북 840 실버 색상 모델이에요. 인텔 코어 프로세서가 탑재되어 있으며 노트북 본체와 충전 어댑터가 포함되어 있어요. 깔끔한 디자인으로 사무용이나 학습용으로 활용하기 좋아요. 윈도우 11,  한글 2022,  오피스 2021 모두,  바로 사용할수 있음,  14인치 ",
-            "price": "170000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/9fbb49bc-34cb-4afd-97a9-2ee85dec444a.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-sens-sf510-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-erdny9qcf2nw/",
+            "dbId": "1301159279",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-sens-sf510-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-erdny9qcf2nw/",
+            "title": "삼성 Sens SF510 노트북 블랙",
+            "content": "삼성 Sens SF510 모델 블랙 색상이에요.\n노트북 본체와 유선 마우스가 함께 구성되어 있어요.\n가벼운 웹 서핑이나 문서 작업용으로 적합해요.\n간단한 용도로 사용하실 분에게 추천해요.\n●마우스  선만  있어요 가방포함\n  관련 연결선은 구매 해야합니다 \n●묻다  합니다 \n●반품  .환불  불가",
+            "price": "30000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/8a4ba3ff-ed78-4c6d-9dd9-75e4719cb4a4.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-18T20:48:49.892Z",
-            "boostedAt": "2026-12-18T20:48:49.891Z",
+            "createdAt": "2026-11-28T11:42:58.555Z",
+            "boostedAt": "2026-12-18T21:33:46.889Z",
             "region": {
-              "name": "대야동"
+              "name": "부곡동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.4475258,
-                "longitude": 126.7891878
+                "latitude": 35.2353175,
+                "longitude": 129.0908062
+              },
+              {
+                "latitude": 35.2343446,
+                "longitude": 129.0903787
               }
             ]
           },
@@ -126,10 +130,10 @@
         ],
         "dateFieldSnippets": [
           "createdAt\":\"2026-11-29T07:18:27.207Z\",\"boostedAt\":\"2026-12-18T20:32:30.431Z\",\"region\":{\"name\":\"금릉동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-18T20:48:49.892Z\",\"boostedAt\":\"2026-12-18T20:48:49.891Z\",\"region\":{\"name\":\"대야동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-11-28T11:42:58.555Z\",\"boostedAt\":\"2026-12-18T21:33:46.889Z\",\"region\":{\"name\":\"부곡동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-11-01T03:22:57.317Z\",\"boostedAt\":\"2026-12-18T14:23:39.480Z\",\"region\":{\"name\":\"엄사면\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-18T20:45:56.318Z\",\"boostedAt\":\"2026-12-18T20:45:56.315Z\",\"region\":{\"name\":\"봉명동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-18T17:35:32.179Z\",\"boostedAt\":\"2026-12-18T17:35:32.177Z\",\"region\":{\"name\":\"동해면\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-18T16:00:56.084Z\",\"boostedAt\":\"2026-12-18T16:00:56.082Z\",\"region\":{\"name\":\"약목면\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-18T20:45:56.318Z\",\"boostedAt\":\"2026-12-18T20:45:56.315Z\",\"region\":{\"name\":\"봉명동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
           "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":264,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"ASUS 블랙 노트북.\",\"description\":\"에",
@@ -143,11 +147,11 @@
     "searchUniqueListings": 1336,
     "globalUniqueListings": 514,
     "duplicateListingsRemoved": 822,
-    "detailQueueStart": 1,
-    "freshDetailTasks": 1,
+    "detailQueueStart": 6,
+    "freshDetailTasks": 6,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 1,
-    "detailSucceeded": 1,
+    "detailRequestsExecuted": 6,
+    "detailSucceeded": 6,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
@@ -157,7 +161,7 @@
     "postedAtResolvedFromSearch": 514,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 81642,
+    "scanDurationMs": 86678,
     "cities": [
       {
         "city": "군포시",
@@ -169,8 +173,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 288,
-        "durationMs": 13097
+        "uniqueListings": 290,
+        "durationMs": 12486
       },
       {
         "city": "의왕시",
@@ -185,8 +189,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 406,
-        "durationMs": 25973
+        "uniqueListings": 404,
+        "durationMs": 25720
       },
       {
         "city": "안양시",
@@ -203,8 +207,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 374,
-        "durationMs": 35462
+        "uniqueListings": 378,
+        "durationMs": 35187
       },
       {
         "city": "과천시",
@@ -215,8 +219,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 268,
-        "durationMs": 6251
+        "uniqueListings": 264,
+        "durationMs": 6782
       }
     ],
     "finalCandidateCount": 0,
@@ -225,7 +229,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 81649
+    "durationMs": 86684
   },
   "candidates": []
 }
