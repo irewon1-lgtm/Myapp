@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T04:16:41.952Z",
+  "generatedAt": "2026-12-18T04:30:51.028Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,10 +55,36 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/msi-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx5050-8gb-i3khedvca58z/",
+            "href": "/kr/buy-sell/msi-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx5050-8gb-i3khedvca58z/",
+            "title": "MSI 게이밍 노트북 rtx5050(8gb)",
+            "content": "NVIDIA GeForce RTX 5050 (8gb)\nIntel Core 5 210H (i5-13420H보다 좋은겁니다)\nRam 8gb\nssd 512 성능 97퍼\n배터리 97퍼\n윈도우 11 정품\n15.6인치 144hz\n키보드 백라이트 다 정상구동 \n안먹히는 자판 절대 없습니다.\n\n배터리 당연 정품 충전단자 정품\n기스 일체 없습니다.\n빠르게 처분 합니다. 흥정 쿨거래 가능합니다.",
+            "price": "1200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/8a0d5cd6-9cbd-4b7c-a907-bae27e580ef4.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-11-25T23:59:10.892Z",
+            "boostedAt": "2026-12-18T04:20:31.115Z",
+            "region": {
+              "name": "금정동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.2114922,
+                "longitude": 126.9699671
+              },
+              {
+                "latitude": 37.360239,
+                "longitude": 126.9455802
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4-awo937tom95a/",
             "href": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4-awo937tom95a/",
             "title": "LG 노트북 판매",
-            "content": "lg그램lg15z95팝니다\n\n고해상도1920 1080풀hd. 램 인텔 펜티엄3805램8. ssd240기가 \n윈도10. 한글2022. ms오피스 한글오토캐드2021(고객님이요청하시면설치해드림)유튜브 크롬\n\n구성품\n아답타. 마우스 \n",
+            "content": "lg그램lg15z95팝니다\n\n고해상도1920 1080풀hd. 램 인텔 펜티엄3805램8. ssd240기가 \n윈도10. 한글2022. ms오피스 한글오토캐드2021(고객님이요청하시면설치해드림)유튜브 크롬\n밧데리 1.5시간 사용가능\n구성품\n아답타. 마우스 \n",
             "price": "150000",
             "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/cf267aec-19ac-4c40-bda5-98b3eac1871e.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
@@ -77,59 +103,41 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-v4fi5uda2xuc/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-v4fi5uda2xuc/",
-            "title": "삼성 노트북",
-            "content": "사 넣고 띄엄띄엄 사용해서 문제 없이  잘 돌아갑니다.\n윈도우는 본인이 목적에 맞게 업데이트 하시고 사용하시면 됩니다.\n충전과 유선 인터넷 커넥터도 다 있습니다.\n\n가벼운 작업이나 일상용으로 사용하실 분 가져가시면 될 듯합니다!\n\n\n\n삼성 아티브북9\n- nt900x4d-k58\n- 출시: 2013\n- CPU: Intel Core i5-3337U (3세대), 1.8GHz (최대 2.7GHz), 2코어 / 4스레드\n- RAM: 8GB\n- SSD: 128GB\n- 그래픽: Intel HD Graphics 4000\n- 화면 크기: 15인치 (38.1cm)\n- 해상도: 1600 × 900 (HD+)\n- 운영체제: Windows 8.1\n- 무게: 1.58kg",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/1669ed17-da2d-4889-a47b-d78e48186cf0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-p530-ihg62cmjos9v/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-p530-ihg62cmjos9v/",
+            "title": "삼성 노트북 P530",
+            "content": "구성품 노트북 충전기\n\n내부 청소하고 써멀 새로발라\n발열과 소음에서 쾌적한 환경을 제공합니다\n\n윈도우10 정품인증됨\ncpu i5 520m\ngpu intel hd\n램 6기가\nssd120기가\n터치패드 좌우클릭 잘 됨\n키보드 잘 됨\n유선무선 인터넷 잘 됨\n한글 2020 설치됨\n배터리 48800중 약 33300사용가능",
+            "price": "80000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/8a85931d-be20-48c1-a769-c18fc2a568bd.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-23T13:50:15.436Z",
-            "boostedAt": "2026-12-18T04:06:07.830Z",
+            "createdAt": "2026-12-18T04:23:27.414Z",
+            "boostedAt": "2026-12-18T04:23:27.414Z",
             "region": {
-              "name": "복현동"
+              "name": "상봉동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.8927003,
-                "longitude": 128.6234703
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-14z950-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-5vkct4u3a5tr/",
-            "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-14z950-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-5vkct4u3a5tr/",
-            "title": "LG 그램 14Z950 화이트 노트북",
-            "content": "Intel Core i5 프로세서와 8GB RAM이 탑재된 LG 그램이에요.\n전용 충전 어댑터와 함께 구성되어 있어요.\n가볍고 깔끔한 디자인이라 휴대하며 사용하기 좋아요.\n배터리는 선을 꽂아야 쓸수있어요\n엑셀 한글 있어요\n14인치입니다  가벼운 용도로 쓰심 됩니다\n  ",
-            "price": "90000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/07bf830e-7335-450f-920e-43fa76155d06.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-18T04:13:16.233Z",
-            "boostedAt": "2026-12-18T04:13:16.230Z",
-            "region": {
-              "name": "다사읍"
-            },
-            "category": null,
-            "contentCoordinates": [
+                "latitude": 35.201258,
+                "longitude": 128.0828343
+              },
               {
-                "latitude": 35.8522597,
-                "longitude": 128.464843
+                "latitude": 35.1926382,
+                "longitude": 128.1218249
               }
             ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-11-25T23:59:10.892Z\",\"boostedAt\":\"2026-12-18T04:20:31.115Z\",\"region\":{\"name\":\"금정동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-18T04:02:00.769Z\",\"boostedAt\":\"2026-12-18T04:02:00.763Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-18T04:23:27.414Z\",\"boostedAt\":\"2026-12-18T04:23:27.414Z\",\"region\":{\"name\":\"상봉동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-11-23T13:50:15.436Z\",\"boostedAt\":\"2026-12-18T04:06:07.830Z\",\"region\":{\"name\":\"복현동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-18T04:13:16.233Z\",\"boostedAt\":\"2026-12-18T04:13:16.230Z\",\"region\":{\"name\":\"다사읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-18T03:59:46.501Z\",\"boostedAt\":\"2026-12-18T03:59:46.499Z\",\"region\":{\"name\":\"행궁동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-05T02:23:38.779Z\",\"boostedAt\":\"2026-12-18T03:40:38.375Z\",\"region\":{\"name\":\"당동\"},\"category\":null,\"contentCoord"
+          "createdAt\":\"2026-12-16T02:56:24.085Z\",\"boostedAt\":\"2026-12-18T03:54:00.015Z\",\"region\":{\"name\":\"서초2동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 노트북 판매\",\"description\":\"lg그램",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":263,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"MSI 게이밍 노트북 rtx5050(8gb)\",\"des",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -137,24 +145,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1341,
-    "globalUniqueListings": 529,
-    "duplicateListingsRemoved": 812,
-    "detailQueueStart": 18,
-    "freshDetailTasks": 18,
+    "searchUniqueListings": 1277,
+    "globalUniqueListings": 493,
+    "duplicateListingsRemoved": 784,
+    "detailQueueStart": 7,
+    "freshDetailTasks": 7,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 18,
-    "detailSucceeded": 18,
+    "detailRequestsExecuted": 7,
+    "detailSucceeded": 7,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 529,
+    "postedAtResolvedFromSearch": 493,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 101113,
+    "candidateCount": 1,
+    "scanDurationMs": 89025,
     "cities": [
       {
         "city": "군포시",
@@ -166,8 +174,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 285,
-        "durationMs": 12717
+        "uniqueListings": 284,
+        "durationMs": 12694
       },
       {
         "city": "의왕시",
@@ -182,8 +190,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 404,
-        "durationMs": 25656
+        "uniqueListings": 390,
+        "durationMs": 25979
       },
       {
         "city": "안양시",
@@ -200,8 +208,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 389,
-        "durationMs": 35068
+        "uniqueListings": 367,
+        "durationMs": 35240
       },
       {
         "city": "과천시",
@@ -212,17 +220,53 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 263,
-        "durationMs": 6386
+        "uniqueListings": 236,
+        "durationMs": 6850
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 1,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 101120
+    "durationMs": 89033
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "gzj1zxfmebsb",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 1750000,
+      "priceDropPercent": null,
+      "city": "안양시",
+      "location": "인덕원동",
+      "regionPath": "경기도 안양시 동안구 인덕원동",
+      "title": "맥북프로 M4 14 램 16GB SSD 512GB 스페이스블랙",
+      "modelHint": "맥북프로 M4 14 램 16GB SSD 512GB 스페이스블랙",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-18T04:19:46.246Z",
+      "boostedAt": "2026-12-18T04:19:46.245Z",
+      "status": "Ongoing",
+      "description": "25년 2월 24일 구매\n배터리 96% \n사이클 수 128\n\n외관 하자 2곳\n- 사진 3의 작은 흰 점 (도장 까짐)\n- 사진 4의 모서리 기스 (시계로 인한 도장 까짐)\n\n이 외에 아무런 하자 없습니다.\n\n멀쩡하게 잘 쓰고 있다가 들고 나갈 일이 너무 없다 보니 맥미니로 넘어가기로 하고 판매합니다.",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-m4-14-%EB%9E%A8-16gb-ssd-512gb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%B8%94%EB%9E%99-gzj1zxfmebsb/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
