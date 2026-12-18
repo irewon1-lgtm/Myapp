@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T01:50:45.689676Z",
+  "updatedAt": "2026-12-18T02:18:37.614070Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -25455,9 +25455,9 @@
     "3jc576aq1xqd": {
       "id": "3jc576aq1xqd",
       "title": "맥북 프로 13인치 2020  i5 16gb 1TB 스페이스 그레이",
-      "price": 480000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 432000,
+      "previousPrice": 480000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "안양동",
       "cpuHint": null,
@@ -25475,7 +25475,7 @@
       "postedAt": "2026-12-15T12:33:18.556Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-13%EC%9D%B8%EC%B9%98-2020-i5-16gb-1tb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-3jc576aq1xqd/",
       "firstAlertedAt": "2026-12-15T12:41:52.104603Z",
-      "lastCandidateAt": "2026-12-15T12:41:52.104603Z"
+      "lastCandidateAt": "2026-12-18T02:18:37.614070Z"
     },
     "etw5xwavsx2v": {
       "id": "etw5xwavsx2v",
@@ -26376,6 +26376,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m4-13%EC%9D%B8%EC%B9%98-16gb-256gb-%ED%92%80%EB%B0%95-s%EA%B8%89-%EB%B3%B4%EC%A6%9D27%EB%85%842%EC%9B%94%EA%B9%8C%EC%A7%80-9rjcxn4rq9zr/",
       "firstAlertedAt": "2026-12-18T00:52:53.749419Z",
       "lastCandidateAt": "2026-12-18T00:52:53.749419Z"
+    },
+    "zs8ukdshpw81": {
+      "id": "zs8ukdshpw81",
+      "title": "삼성 갤럭시북4 Pro 360 그레이",
+      "price": 1500000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "과천시",
+      "location": "문원동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-18T02:12:16.245Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%814-pro-360-%EA%B7%B8%EB%A0%88%EC%9D%B4-zs8ukdshpw81/",
+      "firstAlertedAt": "2026-12-18T02:18:37.614070Z",
+      "lastCandidateAt": "2026-12-18T02:18:37.614070Z"
     }
   }
 }
