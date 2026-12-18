@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T11:50:46.507Z",
+  "generatedAt": "2026-12-18T12:19:04.823Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,7 +16,9 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": []
+    "warnings": [
+      "의왕시: detail failed sabuspwsc9ty: Error: HTTP 404 Not Found"
+    ]
   },
   "rules": {
     "newnessField": "postedAt",
@@ -55,92 +57,92 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%812-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-3tecvywdt4ab/",
-            "dbId": "1313886990",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%812-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-3tecvywdt4ab/",
-            "title": "삼성 갤럭시북2 판매합니다",
-            "content": "삼성 갤럭시북2 판매합니다.\n인텔 12세대 i5 프로세서가 탑재된 삼성 갤럭시북2예요. 8GB RAM과 512GB SSD를 갖추고 있어요. \n윈도우 정품설치되어있습니다.\n\n생활기스등 있습니다.\n예민하신분은 죄송합니다.\n네고 반품 환불 불가합니다",
-            "price": "400000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797594135634bf0c6fd7d78dc2f24c7d0e974f0d3541fbbba8d895f0abab4942d517c60d4dcf0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BCpc-15ud470-gx5hk-%EB%85%B8%ED%8A%B8%EB%B6%81-dmjdfsp3kkjr/",
+            "dbId": "1313901865",
+            "href": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BCpc-15ud470-gx5hk-%EB%85%B8%ED%8A%B8%EB%B6%81-dmjdfsp3kkjr/",
+            "title": "LG 울트라PC 15UD470-GX5HK 노트북",
+            "content": "LG 울트라PC 화이트 색상 모델이에요.\n15.6인치 화면과 i5-7200U 프로세서와 8GB 램을 탑재하고 있어요.\nHDD 1TB와 SSD 128GB가 함께 구성되어 있어요.\n가벼운 무게로 휴대하며 사용하기 좋아요.\n\n2017년 9월 구매\n배터리 효율 약 80%\n사용감 있지만 전반적인 상태 양호\n예민/민감한 분 사절\n노트북+어댑터 구성",
+            "price": "200000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/dd71b7f2-c43a-45db-9b3e-837c5a080c70.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-18T11:44:50.094Z",
-            "boostedAt": "2026-12-18T11:44:50.094Z",
+            "createdAt": "2026-12-18T12:11:15.598Z",
+            "boostedAt": "2026-12-18T12:11:15.598Z",
             "region": {
-              "name": "내손2동"
+              "name": "안양동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.3897241,
-                "longitude": 126.9764915
+                "latitude": 37.1448283,
+                "longitude": 127.0666181
               },
               {
-                "latitude": 37.3684298,
-                "longitude": 126.729101
+                "latitude": 37.4017056,
+                "longitude": 126.9230343
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/i5-%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B0%80%EB%B0%A9-%ED%8F%AC%ED%95%A8-54uvr9xwdeeg/",
-            "dbId": "1313867336",
-            "href": "/kr/buy-sell/i5-%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B0%80%EB%B0%A9-%ED%8F%AC%ED%95%A8-54uvr9xwdeeg/",
-            "title": "i5 삼성 노트북(노트북 가방 포함)",
-            "content": "빠르고 성능 좋습니다.\n\nCPU : i5 3230M\nGPU :  HD Graphics 4000\nSSD : 삼성 120g\nRAM : 8 g\nOS : Win10\n액정 : 15 인치\n배터리 : 약 2시간\nMS Office, 한글 설치\n구성 : 본체, 충전선, 노트북 가방\n\n위치는 사천시 사천읍입니다.",
-            "price": "120000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/b92e0e97-03c0-4607-b0c7-28fea146d428.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-2025-17%EC%9D%B8%EC%B9%98-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9C16gb-1tb-255h-u3e8jpiv74u3/",
+            "dbId": "1310880383",
+            "href": "/kr/buy-sell/lg-2025-17%EC%9D%B8%EC%B9%98-%EA%B7%B8%EB%9E%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9C16gb-1tb-255h-u3e8jpiv74u3/",
+            "title": "LG 2025 17인치 그램 노트북 팜16GB/1TB/255H",
+            "content": "LG 2025 17인치 그램 노트북 팝니다.\n\n구성은 노트북, 충전기만 있고요\n인텔 15세대 그램입니다.\n\n인텔 코어 울트라 7 255H/ SSD 1TB/ RAM 16GB\nWindows 11 pro 탑재하였고\nLG 복원 모드 가능합니다.\n\nSSD 업그레이드 한것이며\n사실분만 연락주세요.",
+            "price": "1750000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17971764777964d2b94344b2f5184ac53ff1b8c9c6c09128d357193af742527cb8639c38eb6a80.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-18T11:11:00.127Z",
-            "boostedAt": "2026-12-18T11:11:00.127Z",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-13T15:45:00.052Z",
+            "boostedAt": "2026-12-18T12:10:56.276Z",
             "region": {
-              "name": "신안동"
+              "name": "포일동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.0708219,
-                "longitude": 128.0786017
+                "latitude": 37.2088789,
+                "longitude": 127.0418973
               },
               {
-                "latitude": 35.1770496,
-                "longitude": 128.0685063
+                "latitude": 37.3982391,
+                "longitude": 126.9877167
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt550eaa-i5-8gb-%EA%B7%B8%EB%A0%88%EC%9D%B4-4jab5u98cvw5/",
-            "dbId": "1313873925",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt550eaa-i5-8gb-%EA%B7%B8%EB%A0%88%EC%9D%B4-4jab5u98cvw5/",
-            "title": "삼성 노트북 NT550EAA i5 8GB 그레이",
-            "content": "인텔 코어 i5-8250U 프로세서가 탑재된 삼성 노트북이에요. 8GB 램과 256GB 저장 공간을 갖추고 있으며 전용 어댑터가 포함되어 있어요. 깔끔한 디자인으로 사무용이나 학습용으로 활용하기 좋아요.\n윈도우11  포멧 했습니다.\n정품×\n사진보시면 외관 깨끗해요",
-            "price": "190000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/8cd2f0ec-cfd3-49e1-be33-8522d5d34ccd.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/68ooh-3o7oti-mnw7jsb4ixxf/",
+            "dbId": "1313904592",
+            "href": "/kr/buy-sell/68ooh-3o7oti-mnw7jsb4ixxf/",
+            "title": "ɴᴏᴛᴇʙᴏᴏᴋ ʜᴘ ᴏᴍᴇɴ (68OOH / 3O7OTi)",
+            "content": "*상세내용 사진 참고하여 주시기 바랍니다\n\n택배거래가능하며 바로구매기능 활용하시면됩니다.\n\n계좌거래 가능합니다\n(바로구매 수수료 불필요)\n\n직거래 경산 진량입니다",
+            "price": "1060000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/db1f44cb-086a-4d03-a52a-f42ffbab4bbe.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-18T11:22:39.313Z",
-            "boostedAt": "2026-12-18T11:22:39.309Z",
+            "createdAt": "2026-12-18T12:15:59.902Z",
+            "boostedAt": "2026-12-18T12:15:59.900Z",
             "region": {
-              "name": "상대동"
+              "name": "진량읍"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 36.0106156,
-                "longitude": 129.3523665
+                "latitude": 35.8585465,
+                "longitude": 128.8195181
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-18T11:44:50.094Z\",\"boostedAt\":\"2026-12-18T11:44:50.094Z\",\"region\":{\"name\":\"내손2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-18T11:11:00.127Z\",\"boostedAt\":\"2026-12-18T11:11:00.127Z\",\"region\":{\"name\":\"신안동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-18T11:22:39.313Z\",\"boostedAt\":\"2026-12-18T11:22:39.309Z\",\"region\":{\"name\":\"상대동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-06T23:58:49.435Z\",\"boostedAt\":\"2026-12-18T11:42:20.534Z\",\"region\":{\"name\":\"성수1가제1동\"},\"category\":null,\"content",
-          "createdAt\":\"2026-12-18T11:19:19.507Z\",\"boostedAt\":\"2026-12-18T11:19:19.505Z\",\"region\":{\"name\":\"판교동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-18T12:11:15.598Z\",\"boostedAt\":\"2026-12-18T12:11:15.598Z\",\"region\":{\"name\":\"안양동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-13T15:45:00.052Z\",\"boostedAt\":\"2026-12-18T12:10:56.276Z\",\"region\":{\"name\":\"포일동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-18T12:15:59.902Z\",\"boostedAt\":\"2026-12-18T12:15:59.900Z\",\"region\":{\"name\":\"진량읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-18T11:59:08.338Z\",\"boostedAt\":\"2026-12-18T11:59:08.338Z\",\"region\":{\"name\":\"고덕동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-18T11:57:19.336Z\",\"boostedAt\":\"2026-12-18T11:57:19.332Z\",\"region\":{\"name\":\"금정동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 갤럭시북2 판매합니다\",\"description\":",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":264,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 울트라PC 15UD470-GX5HK 노트북\",\"d",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -148,24 +150,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1291,
-    "globalUniqueListings": 503,
-    "duplicateListingsRemoved": 788,
-    "detailQueueStart": 12,
-    "freshDetailTasks": 12,
+    "searchUniqueListings": 1292,
+    "globalUniqueListings": 505,
+    "duplicateListingsRemoved": 787,
+    "detailQueueStart": 10,
+    "freshDetailTasks": 10,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 12,
-    "detailSucceeded": 12,
-    "detailFailed": 0,
-    "detail404": 0,
+    "detailRequestsExecuted": 10,
+    "detailSucceeded": 9,
+    "detailFailed": 1,
+    "detail404": 1,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 503,
+    "postedAtResolvedFromSearch": 505,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 1,
-    "scanDurationMs": 93871,
+    "scanDurationMs": 92119,
     "cities": [
       {
         "city": "군포시",
@@ -177,8 +179,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 292,
-        "durationMs": 12723
+        "uniqueListings": 287,
+        "durationMs": 12492
       },
       {
         "city": "의왕시",
@@ -193,8 +195,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 384,
-        "durationMs": 25869
+        "uniqueListings": 399,
+        "durationMs": 25945
       },
       {
         "city": "안양시",
@@ -211,8 +213,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 377,
-        "durationMs": 35393
+        "uniqueListings": 368,
+        "durationMs": 35106
       },
       {
         "city": "과천시",
@@ -224,7 +226,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 238,
-        "durationMs": 6236
+        "durationMs": 6927
       }
     ],
     "finalCandidateCount": 1,
@@ -233,39 +235,39 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 93877
+    "durationMs": 92127
   },
   "candidates": [
     {
-      "id": "uwp86oaov8sa",
-      "changeType": "price_drop",
-      "previousPrice": 1850000,
-      "price": 1800000,
-      "priceDropPercent": 2.7,
+      "id": "v7857ypo3fkd",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 93000,
+      "priceDropPercent": null,
       "city": "군포시",
-      "location": "당동",
-      "regionPath": "경기도 군포시 당동",
-      "title": "(최종금액)레노버 리전5 15AHP11 게이밍 노트북 판매합니다",
-      "modelHint": "(최종금액)레노버 리전5 15AHP11 게이밍 노트북 판매합니다",
+      "location": "금정동",
+      "regionPath": "경기도 군포시 금정동",
+      "title": "고사양 게이밍 노트북 4050",
+      "modelHint": "고사양 게이밍 노트북 4050",
       "cpuHint": null,
       "cpuBaselinePass": null,
-      "gpuHint": "RTX 5060 Laptop",
+      "gpuHint": "RTX 4050",
       "vramGB": null,
-      "ramGB": 32,
+      "ramGB": 16,
       "ambiguousMemoryGB": 16,
-      "hardwareReviewStatus": "PASS_RAM",
-      "ramEvidence": "RAM: 32GB",
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB RAM",
       "vramEvidence": null,
       "ambiguousMemoryEvidence": "16GB",
       "storageGB": 512,
-      "llmCapability": "WORK_DEV_RAM32",
-      "llmReason": "RAM 32GB 이상 확정 후보",
-      "specConfidence": "confirmed",
-      "postedAt": "2026-12-05T02:23:38.779Z",
-      "boostedAt": "2026-12-18T03:40:38.375Z",
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-18T11:57:19.336Z",
+      "boostedAt": "2026-12-18T11:57:19.332Z",
       "status": "Ongoing",
-      "description": "레노버 LEGION 5 15AHP11 판매합니다.\n\n개발용으로 사용하던 노트북이며, 고성능 외장 그래픽이 필요하지 않아 휴대성 위주의 노트북으로 기변하고자 판매합니다.\n편하게 채팅주세요\n\n■ 제품 사양\n\n* 모델명: Lenovo Legion 5 15AHP11\n* CPU: AMD Ryzen 7 250\n* GPU: NVIDIA GeForce RTX 5060 Laptop 8GB\n* RAM: 32GB DDR5\n* SSD: NVMe 512GB\n* 디스플레이: 165Hz\n\n사진처럼 배터리 보증은 4개월 일반 보증은 1년정도 남았습니다\n\n기본 16GB 모델이 아닌 32GB 메모리 구성으로, 고사양 게임, 영상 편집, 3D 모델링, 멀티태스킹 등 다양한 용도로 사용하기 좋은 제품입니다",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%B5%9C%EC%A2%85%EA%B8%88%EC%95%A1-%EB%A0%88%EB%85%B8%EB%B2%84-%EB%A6%AC%EC%A0%845-15ahp11-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-uwp86oaov8sa/",
+      "description": "깔끔하게 관리한 국내 정식 발매(정품) HP Victus 15 게이밍 노트북 판매합니다! ✨\n직구/병행수입 영문 키보드 제품이 아닌 국내 정발 정품(한글 키보드 각인 + 국내 정품 충전기) 모델이라 추후 AS나 사용 편의성 면에서 훨씬 안심하고 쓰실 수 있습니다. 🇰🇷✅\n​게임부터 대학 과제, 문서 작업, 영상·그래픽 작업까지 두루 쾌적하게 돌아가는 밸런스형 스펙이며, 배터리 사이클과 SSD 건강 상태까지 객관적 수치로 투명하게 인증해 두었습니다! 📸\n\n\n​🔥 이 매물만의 핵심 세일즈 포인트!\n​🇰🇷 확실한 국내 정발 정품 (영문 각인 직구품 X):\n​해외 직구판(영문 단독 각인)과 달리 국내 정품 전용 한글 각인 키보드가 적용된 정식 발매 제품입니다. ⌨️\n​국내 정발 정품 충전기까지 함께 드려 별도 돼지코나 호환 충전기 걱정 없이 바로 사용 가능합니다! 🔌\n\n윈도우 정품 11 제품!\n\n​🔋 배터리 컨디션 최상급 (사이클 20회):\n​배터리 리포트 기준 사이클 카운트 단 20회로 실사용 횟수가 매우 적습니다!\n\n​설계 용량 70,070 mWh 대비 완전 충전 용량 66,281 mWh로 배터리 열화가 거의 없는 수준입니다. ⚡\n\n\n​💾 SSD 건강 상태 100% 인증:\n​삼성 MZVL2512HCIQ-00BH1 512GB(시스템 표시 477GB) SSD 진단 결과 상태 '좋음 100%' 확인 완료! 💯\n\n​🎮 RTX 4050 + 16GB RAM + 144Hz 고주사율:\n​12세대 인텔 i5-12500H 프로세서와 RTX 4050 Laptop GPU(6GB), 16GB 메모리 조합에 144Hz 디스플레이까지 탑재되어 부드럽고 빠른 화면 전환!\n\n​🌙 백라이트 키보드 & 우측 숫자패드:\n​어두운 곳에서도 시인성이 뛰어난 화이트 키보드 백라이트와 엑셀·문서 작업에 필수적인 우측 숫자 키패드가 있어 실용적입니다. 🔢\n​📋 상세 스펙 (사진으로 모두 확인 가능)\n​제품명: Victus by HP Gaming Laptop 15-fa1xxx (국내 정식 발매판)\n​프로세서(CPU): 12th Gen Intel(R) Core(TM) i5-12500H (2.50 GHz)\n\n​그래픽카드(GPU): NVIDIA GeForce RTX 4050 Laptop GPU (6 GB) + 내장 Intel(R) Iris(R) Xe Graphics (128 MB)\n\n​메모리(RAM): 16.0 GB (15.6 GB 사용 가능, 속도 3200 MT/s)\n\n​저장장치(SSD): 삼성 512GB NVMe SSD (시스템 표시 477 GB)\n\n​디스플레이: 144Hz 고주사율 지원\n\n​배터리 상태: 설계 용량 70,070 mWh / 완전 충전 용량 66,281 mWh / 사이클 20회\n​BIOS 버전: F.18 \n\n​📦 구성품 및 거래 안내\n​구성품: 노트북 본체 + 국내 정발 정품 충전기 (※ 박스는 보유하고 있지 않습니다)\n​작동 및 외관 상태: 전원, 디스플레이, 키보드 백라이트, 기본 시스템 모두 정상 작동 확인했습니다. 전반적으로 깔끔하며 상세 외관은 첨부된 실물 사진을 참고해 주세요! 👀\n​초기화: 구매 확정 시 깔끔하게 공장 초기화 진행 후 인계해 드립니다. 🧹\n​거래 방법: 직거래 우선 / 파손면책 동의 시 안전하게 포장해 택배 거래도 가능합니다. 📍📦\n​중고 거래 특성상 거래 완료 후 단순 변심으로 인한 교환·환불은 어려운 점 양해 부탁드립니다. 🙏\n직거래 시 현장에서 전원·스펙 직접 꼼꼼히 확인해 보시고 가져가셔도 좋습니다! 편하게 채팅 주세요 💬\n네고도 생각하고 있습니다😄\n\n\n바로가기로 인한 9.3기재\n\n93입니다",
+      "url": "https://www.daangn.com/kr/buy-sell/%EA%B3%A0%EC%82%AC%EC%96%91-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-4050-v7857ypo3fkd/",
       "favoriteCount": 0,
       "chatCount": 0,
       "sellerName": null,
