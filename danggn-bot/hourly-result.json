@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T04:30:51.028Z",
+  "generatedAt": "2026-12-18T04:51:16.812Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,28 +55,50 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/msi-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx5050-8gb-i3khedvca58z/",
-            "href": "/kr/buy-sell/msi-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx5050-8gb-i3khedvca58z/",
-            "title": "MSI 게이밍 노트북 rtx5050(8gb)",
-            "content": "NVIDIA GeForce RTX 5050 (8gb)\nIntel Core 5 210H (i5-13420H보다 좋은겁니다)\nRam 8gb\nssd 512 성능 97퍼\n배터리 97퍼\n윈도우 11 정품\n15.6인치 144hz\n키보드 백라이트 다 정상구동 \n안먹히는 자판 절대 없습니다.\n\n배터리 당연 정품 충전단자 정품\n기스 일체 없습니다.\n빠르게 처분 합니다. 흥정 쿨거래 가능합니다.",
-            "price": "1200000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/8a0d5cd6-9cbd-4b7c-a907-bae27e580ef4.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-pu8x4eidfoxk/",
+            "href": "/kr/buy-sell/%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%9D%EB%8B%88%EB%8B%A4-pu8x4eidfoxk/",
+            "title": "노트북 팝니다",
+            "content": "사진참고 하세요 \n정상작동 이상없습니다 \n본체 ㆍ충전기 ㆍ마우스 ㆍ가방 \n중고특성상 반품ㆍ환불불가 ",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/8090a99c-51da-4d98-bc89-277996bfa7f5.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-11-25T23:59:10.892Z",
-            "boostedAt": "2026-12-18T04:20:31.115Z",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-18T04:47:10.188Z",
+            "boostedAt": "2026-12-18T04:47:10.188Z",
             "region": {
-              "name": "금정동"
+              "name": "군북면"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.2114922,
-                "longitude": 126.9699671
+                "latitude": 35.280376,
+                "longitude": 128.4175782
               },
               {
-                "latitude": 37.360239,
-                "longitude": 126.9455802
+                "latitude": 35.2863187,
+                "longitude": 128.3052168
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-pen-s-%EB%B8%94%EB%A3%A8-%ED%8C%90%EB%A7%A4-7aykrwvmcxou/",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-pen-s-%EB%B8%94%EB%A3%A8-%ED%8C%90%EB%A7%A4-7aykrwvmcxou/",
+            "title": "삼성 노트북 Pen S 블루 판매",
+            "content": "노트북을 새로 구매해서 이전에 쓰던 노트북인\n삼성 노트북 Pen S 블루 색상 판매합니다.\n\n모니터를 360도 회전해서 반으로 접을 수 있고\n스크린 터치가 가능하고 터치펜도 있어서\n노트북처럼 펼쳐서 키보드를 쓰든\n패드처럼 접어서 펜으로 필기하든 다 가능합니다.\n\n다만 사진상으로 보이듯 액정이 살짝 깨져있고\n약간의 침수로 인해 키보드만 사용이 불가합니다.\n(블루투스 키보드 연결해서 사용했었습니다.)\n\n이외의 문제는 없고 메인보드 살아있고 잘 동작합니다.",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/e8de1b20-4c6d-4780-8359-2a1df3bd936d.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-18T04:46:16.519Z",
+            "boostedAt": "2026-12-18T04:46:16.516Z",
+            "region": {
+              "name": "금곡동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.2631066,
+                "longitude": 129.0165824
               }
             ]
           },
@@ -101,43 +123,17 @@
                 "longitude": 128.6428341
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-p530-ihg62cmjos9v/",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-p530-ihg62cmjos9v/",
-            "title": "삼성 노트북 P530",
-            "content": "구성품 노트북 충전기\n\n내부 청소하고 써멀 새로발라\n발열과 소음에서 쾌적한 환경을 제공합니다\n\n윈도우10 정품인증됨\ncpu i5 520m\ngpu intel hd\n램 6기가\nssd120기가\n터치패드 좌우클릭 잘 됨\n키보드 잘 됨\n유선무선 인터넷 잘 됨\n한글 2020 설치됨\n배터리 48800중 약 33300사용가능",
-            "price": "80000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/8a85931d-be20-48c1-a769-c18fc2a568bd.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-18T04:23:27.414Z",
-            "boostedAt": "2026-12-18T04:23:27.414Z",
-            "region": {
-              "name": "상봉동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.201258,
-                "longitude": 128.0828343
-              },
-              {
-                "latitude": 35.1926382,
-                "longitude": 128.1218249
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-11-25T23:59:10.892Z\",\"boostedAt\":\"2026-12-18T04:20:31.115Z\",\"region\":{\"name\":\"금정동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-18T04:47:10.188Z\",\"boostedAt\":\"2026-12-18T04:47:10.188Z\",\"region\":{\"name\":\"군북면\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-18T04:46:16.519Z\",\"boostedAt\":\"2026-12-18T04:46:16.516Z\",\"region\":{\"name\":\"금곡동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-18T04:02:00.769Z\",\"boostedAt\":\"2026-12-18T04:02:00.763Z\",\"region\":{\"name\":\"지묘동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-18T04:23:27.414Z\",\"boostedAt\":\"2026-12-18T04:23:27.414Z\",\"region\":{\"name\":\"상봉동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-11-23T13:50:15.436Z\",\"boostedAt\":\"2026-12-18T04:06:07.830Z\",\"region\":{\"name\":\"복현동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-16T02:56:24.085Z\",\"boostedAt\":\"2026-12-18T03:54:00.015Z\",\"region\":{\"name\":\"서초2동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":263,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"MSI 게이밍 노트북 rtx5050(8gb)\",\"des",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"노트북 팝니다\",\"description\":\"사진참고 하",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -145,24 +141,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1277,
-    "globalUniqueListings": 493,
-    "duplicateListingsRemoved": 784,
-    "detailQueueStart": 7,
-    "freshDetailTasks": 7,
+    "searchUniqueListings": 1362,
+    "globalUniqueListings": 558,
+    "duplicateListingsRemoved": 804,
+    "detailQueueStart": 10,
+    "freshDetailTasks": 10,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 7,
-    "detailSucceeded": 7,
+    "detailRequestsExecuted": 10,
+    "detailSucceeded": 10,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 493,
+    "postedAtResolvedFromSearch": 558,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 1,
-    "scanDurationMs": 89025,
+    "candidateCount": 2,
+    "scanDurationMs": 90758,
     "cities": [
       {
         "city": "군포시",
@@ -175,7 +171,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 284,
-        "durationMs": 12694
+        "durationMs": 12168
       },
       {
         "city": "의왕시",
@@ -190,8 +186,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 390,
-        "durationMs": 25979
+        "uniqueListings": 404,
+        "durationMs": 25879
       },
       {
         "city": "안양시",
@@ -208,8 +204,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 367,
-        "durationMs": 35240
+        "uniqueListings": 411,
+        "durationMs": 35234
       },
       {
         "city": "과천시",
@@ -220,25 +216,60 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 236,
-        "durationMs": 6850
+        "uniqueListings": 263,
+        "durationMs": 6179
       }
     ],
-    "finalCandidateCount": 1,
+    "finalCandidateCount": 2,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 89033
+    "durationMs": 90763
   },
   "candidates": [
     {
+      "id": "vwec47sujsf4",
+      "changeType": "price_drop",
+      "previousPrice": 3230000,
+      "price": 3069000,
+      "priceDropPercent": 5,
+      "city": "과천시",
+      "location": "갈현동",
+      "regionPath": "경기도 과천시 갈현동",
+      "title": "LG전자 그램 프로16  / rtx5050 / 1테라하드 / 램32",
+      "modelHint": "LG전자 그램 프로16  / rtx5050 / 1테라하드 / 램32",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": "rtx5050",
+      "vramGB": null,
+      "ramGB": 32,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "램32 ",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "specConfidence": "confirmed",
+      "postedAt": "2026-12-10T08:51:06.628Z",
+      "boostedAt": "2026-12-18T04:29:36.351Z",
+      "status": "Ongoing",
+      "description": "LG전자 그램 프로16 모델이에요. 16인치 화면에 1TB 저장용량과 울트라7 프로세서를 탑재하고 있어요. 에센스 화이트 색상으로 깔끔한 디자인이 특징이에요. 고성능 작업이 필요한 분들에게 적합한 노트북이에요.\n\n박스셋 보관중\n\n1테라하드 \nRtx 5050 그래픽카드\n32램\n윈도우11\n\n\n직거래위주 거래하며 노리턴 조건 택배가능합니다\n구매후 환불사양하는점 미리 알려드려요",
+      "url": "https://www.daangn.com/kr/buy-sell/lg%EC%A0%84%EC%9E%90-%EA%B7%B8%EB%9E%A8-%ED%94%84%EB%A1%9C16-rtx5050-1%ED%85%8C%EB%9D%BC%ED%95%98%EB%93%9C-%EB%9E%A832-vwec47sujsf4/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
       "id": "gzj1zxfmebsb",
-      "changeType": "new",
-      "previousPrice": null,
-      "price": 1750000,
-      "priceDropPercent": null,
+      "changeType": "price_drop",
+      "previousPrice": 1750000,
+      "price": 1700000,
+      "priceDropPercent": 2.9,
       "city": "안양시",
       "location": "인덕원동",
       "regionPath": "경기도 안양시 동안구 인덕원동",
@@ -261,7 +292,7 @@
       "postedAt": "2026-12-18T04:19:46.246Z",
       "boostedAt": "2026-12-18T04:19:46.245Z",
       "status": "Ongoing",
-      "description": "25년 2월 24일 구매\n배터리 96% \n사이클 수 128\n\n외관 하자 2곳\n- 사진 3의 작은 흰 점 (도장 까짐)\n- 사진 4의 모서리 기스 (시계로 인한 도장 까짐)\n\n이 외에 아무런 하자 없습니다.\n\n멀쩡하게 잘 쓰고 있다가 들고 나갈 일이 너무 없다 보니 맥미니로 넘어가기로 하고 판매합니다.",
+      "description": "25년 2월 24일 구매\n배터리 96% \n사이클 수 128\n\n외관 하자 2곳\n- 사진 3의 흰 점 1개 (도장 까짐)\n- 사진 4의 모서리 기스 (메탈 시계줄로 인한 도장 까짐, 시계 쓰시면 필연적으로 생깁니다)\n이 외에 아무런 하자 없습니다. 액정 완벽하게 깨끗합니다. (키보드 자국조차 없음)\n\n구성품\n- 맥북 본품\n- 애플 70W 충전기 (1달 전에 새로 구매했습니다)\n- 애플 맥세이프 충전 케이블 (거의 안 써서 새것입니다)\n\n멀쩡하게 잘 쓰고 있다가 들고 나갈 일이 너무 없다 보니 맥미니로 넘어가기로 하고 판매합니다.\n\n*숨기거나 은근슬쩍 모른척 하는 것 없이 모든 하자는 투명하게 공개합니다. 거래내역 확인하시고 마음 편히 연락 주세요.\n*미성년자 및 외국인과 거래하지 않습니다.",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-m4-14-%EB%9E%A8-16gb-ssd-512gb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%B8%94%EB%9E%99-gzj1zxfmebsb/",
       "favoriteCount": 0,
       "chatCount": 0,
