@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T23:11:41.984Z",
+  "generatedAt": "2026-12-19T23:30:43.680Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -78,6 +78,33 @@
             ]
           },
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-15-6%EC%9D%B8%EC%B9%98-i7-4g-500gb-r1zv7nnu4e8d/",
+            "dbId": "1298971876",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-15-6%EC%9D%B8%EC%B9%98-i7-4g-500gb-r1zv7nnu4e8d/",
+            "title": "삼성노트북 15.6인치(i7, 4g, 500gb)",
+            "content": "삼성 NT371B5 노트북 15.6인치(i7, 4g, 500gb)\n1. 구성품: 노트북, 가방, 충전기, 무선키보드마우스세트\n2. 스펙: 삼성노트북 NT371B5, 2019년 구입\n15.6인치, 인텔코어 i7 4세대, 램4GB, 500GB(HDD)\n\n##안내사항: 부팅시 ;키 눌리는 증상(하단 설명 참고)\n\n3. 노트북 포맷완료, 윈도우10, 한글, 오피스(excel, ppt, word 등) 프로그램 설치완료, 무선 인터넷도 잘 연결됩니다.\n집에서 문서작업, 영상시청용으로 사용하던거고 배터리 완충시 3시간정도 나오네요\n\n<문제 증상안내> \n전원부팅시 ;키가 눌리는 증상이 있는데 백스페이스 누르시면 바로 멈춥니다. \n부팅시에만 이렇고 이후에는 증상 없습니다. \n굳이 고처서 사용할 정도 아니며 ;키가 안눌리기에 무선키보드, 무선마우스 같이 드립니다.",
+            "price": "180000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/51a18358-69c0-4ef8-a1d9-79c59ae206b2.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-11-25T03:40:01.936Z",
+            "boostedAt": "2026-12-19T23:24:05.841Z",
+            "region": {
+              "name": "구월동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.4215242,
+                "longitude": 126.6714413
+              },
+              {
+                "latitude": 37.4511052,
+                "longitude": 126.7093463
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-2%EC%84%B8%EB%8C%80-17%EC%9D%B8%EC%B9%98-%EB%84%93%EC%9D%80%ED%99%94%EB%A9%B4-yxicdm834a78/",
             "dbId": "1314663467",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i7-2%EC%84%B8%EB%8C%80-17%EC%9D%B8%EC%B9%98-%EB%84%93%EC%9D%80%ED%99%94%EB%A9%B4-yxicdm834a78/",
@@ -99,37 +126,14 @@
                 "longitude": 129.3673058
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-ideapad-%EB%85%B8%ED%8A%B8%EB%B6%81-ohs8ttcwvoru/",
-            "dbId": "1307795969",
-            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-ideapad-%EB%85%B8%ED%8A%B8%EB%B6%81-ohs8ttcwvoru/",
-            "title": "레노버 ideapad 노트북",
-            "content": "1.레노버 ideapad 100s-14ibr  판매 100,000원\ncpu:인텔 브라스웰 쿼드코어N3060\nram:2gb ddr3, os:windows 10,\n저장:mmc32gb+m.2ssd128gb\n화면:14'' led, vga:인텔hd\n구성:노트북,어댑터 \n\n반품 환불 불가 ",
-            "price": "100000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/9dcb65ee-81a0-4224-be88-d52d0b0ce90e.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-08T22:14:13.044Z",
-            "boostedAt": "2026-12-19T23:07:29.319Z",
-            "region": {
-              "name": "아름동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 36.5182837,
-                "longitude": 127.2448469
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
           "createdAt\":\"2026-12-19T23:01:13.118Z\",\"boostedAt\":\"2026-12-19T23:01:13.116Z\",\"region\":{\"name\":\"화봉동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-11-25T03:40:01.936Z\",\"boostedAt\":\"2026-12-19T23:24:05.841Z\",\"region\":{\"name\":\"구월동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-19T23:05:35.471Z\",\"boostedAt\":\"2026-12-19T23:05:35.466Z\",\"region\":{\"name\":\"화봉동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-08T22:14:13.044Z\",\"boostedAt\":\"2026-12-19T23:07:29.319Z\",\"region\":{\"name\":\"아름동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-13T05:12:08.802Z\",\"boostedAt\":\"2026-12-19T22:20:04.123Z\",\"region\":{\"name\":\"향촌동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-05T01:58:18.332Z\",\"boostedAt\":\"2026-12-19T22:54:17.338Z\",\"region\":{\"name\":\"덕은동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-19T23:28:19.512Z\",\"boostedAt\":\"2026-12-19T23:28:19.509Z\",\"region\":{\"name\":\"추목동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
           "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":255,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 노트북  15.6인치 화이트\",\"descripti",
@@ -140,24 +144,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1304,
-    "globalUniqueListings": 516,
-    "duplicateListingsRemoved": 788,
-    "detailQueueStart": 6,
-    "freshDetailTasks": 6,
+    "searchUniqueListings": 1345,
+    "globalUniqueListings": 526,
+    "duplicateListingsRemoved": 819,
+    "detailQueueStart": 8,
+    "freshDetailTasks": 8,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 6,
-    "detailSucceeded": 6,
+    "detailRequestsExecuted": 8,
+    "detailSucceeded": 8,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 516,
+    "postedAtResolvedFromSearch": 526,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 87903,
+    "scanDurationMs": 88784,
     "cities": [
       {
         "city": "군포시",
@@ -169,8 +173,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 291,
-        "durationMs": 12459
+        "uniqueListings": 296,
+        "durationMs": 12537
       },
       {
         "city": "의왕시",
@@ -185,8 +189,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 385,
-        "durationMs": 26117
+        "uniqueListings": 405,
+        "durationMs": 25707
       },
       {
         "city": "안양시",
@@ -203,8 +207,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 384,
-        "durationMs": 35855
+        "uniqueListings": 379,
+        "durationMs": 35141
       },
       {
         "city": "과천시",
@@ -215,8 +219,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 244,
-        "durationMs": 6810
+        "uniqueListings": 265,
+        "durationMs": 6284
       }
     ],
     "finalCandidateCount": 0,
@@ -225,7 +229,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 87909
+    "durationMs": 88791
   },
   "candidates": []
 }
