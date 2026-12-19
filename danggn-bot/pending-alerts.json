@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T00:30:37.809224Z",
+  "updatedAt": "2026-12-19T00:52:45.569136Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -26726,6 +26726,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-14-m4-pro-24gb-512gb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%B8%94%EB%9E%99-s%EA%B8%89-%ED%92%80%EB%B0%95-cw3v6hwcoo6u/",
       "firstAlertedAt": "2026-12-18T17:51:06.550715Z",
       "lastCandidateAt": "2026-12-18T17:51:06.550715Z"
+    },
+    "88by3h55jncc": {
+      "id": "88by3h55jncc",
+      "title": "HP 빅터스15 게이밍노트북 RTX4050",
+      "price": 800000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "의왕시",
+      "location": "오전동",
+      "cpuHint": null,
+      "gpuHint": "RTX4050",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "ram : 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-19T00:50:40.691Z",
+      "url": "https://www.daangn.com/kr/buy-sell/hp-%EB%B9%85%ED%84%B0%EC%8A%A415-%EA%B2%8C%EC%9D%B4%EB%B0%8D%EB%85%B8%ED%8A%B8%EB%B6%81-rtx4050-88by3h55jncc/",
+      "firstAlertedAt": "2026-12-19T00:52:45.569136Z",
+      "lastCandidateAt": "2026-12-19T00:52:45.569136Z"
+    },
+    "3dhmifhvkgad": {
+      "id": "3dhmifhvkgad",
+      "title": "삼성 갤럭시북3 Pro 360 16인치 i7 풀박스 판매",
+      "price": 1200000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "관양1동",
+      "cpuHint": "i7-1360P",
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM: 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-19T00:43:52.542Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%813-pro-360-16%EC%9D%B8%EC%B9%98-i7-%ED%92%80%EB%B0%95%EC%8A%A4-%ED%8C%90%EB%A7%A4-3dhmifhvkgad/",
+      "firstAlertedAt": "2026-12-19T00:52:45.569136Z",
+      "lastCandidateAt": "2026-12-19T00:52:45.569136Z"
     }
   }
 }
