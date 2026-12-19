@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T14:13:17.353Z",
+  "generatedAt": "2026-12-19T14:30:38.800Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,29 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-nt500r5l-%EB%A0%88%EB%93%9C-%EB%85%B8%ED%8A%B8%EB%B6%81-p4fyoednfcbe/",
+            "dbId": "1314590459",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-nt500r5l-%EB%A0%88%EB%93%9C-%EB%85%B8%ED%8A%B8%EB%B6%81-p4fyoednfcbe/",
+            "title": "삼성 NT500R5L 레드 노트북",
+            "content": "인텔 i5-6200U 프로세서와 8GB 램 SSD120GB+500GB하드디스크 탑재된 삼성 노트북이에요. 윈도우 10이 설치되어 있어 바로 사용하기 편리해요. 깔끔한 레드 컬러로 디자인이 매력적이에요. 인강용이나 사무용으로 활용하기 좋아요.",
+            "price": "130000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1ec10045-4557-47fe-97d4-6461efd0c325.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-19T14:17:59.530Z",
+            "boostedAt": "2026-12-19T14:17:59.528Z",
+            "region": {
+              "name": "성성동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 36.8389108,
+                "longitude": 127.137873
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-13%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%B6%A9%EC%A0%84%EA%B8%B0-p1skuxri6yya/",
             "dbId": "1314583342",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-13%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%B6%A9%EC%A0%84%EA%B8%B0-p1skuxri6yya/",
@@ -74,29 +97,6 @@
               {
                 "latitude": 37.3934824,
                 "longitude": 126.9244288
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-13-m5-512gb-%EC%8B%A4%EB%B2%84-cx2tqrmihitt/",
-            "dbId": "1314586793",
-            "href": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-13-m5-512gb-%EC%8B%A4%EB%B2%84-cx2tqrmihitt/",
-            "title": "애플 맥북에어 13 M5 512GB 실버",
-            "content": "맥북에어 13인치 M5 512GB입니다.\n\n충전기 포함 풀박스이며, 26년 3월에 구매하고 과제할 때만 사용해서 깨끗해요.\n\n배터리 사이클 60회, 성능 100%입니다.\n\n제한 보증 아직 조금 남아있습니다.\n\n다른 노트북을 구매하게 되어 판매하기로 했습니다.",
-            "price": "1500000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797689231010b4b9c615a3783a40e8338786edab710d7cba8ec3be3f881b5c62bbd4d178ec050.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-19T14:10:07.217Z",
-            "boostedAt": "2026-12-19T14:10:07.214Z",
-            "region": {
-              "name": "관양동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.3989599,
-                "longitude": 126.9639765
               }
             ]
           },
@@ -125,14 +125,14 @@
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-19T14:17:59.530Z\",\"boostedAt\":\"2026-12-19T14:17:59.528Z\",\"region\":{\"name\":\"성성동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-19T14:02:47.139Z\",\"boostedAt\":\"2026-12-19T14:02:47.129Z\",\"region\":{\"name\":\"안양5동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-19T14:10:07.217Z\",\"boostedAt\":\"2026-12-19T14:10:07.214Z\",\"region\":{\"name\":\"관양동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-19T13:41:59.012Z\",\"boostedAt\":\"2026-12-19T13:41:59.011Z\",\"region\":{\"name\":\"양구읍\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-14T05:41:43.794Z\",\"boostedAt\":\"2026-12-19T13:50:49.444Z\",\"region\":{\"name\":\"삼호읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-19T13:34:07.585Z\",\"boostedAt\":\"2026-12-19T13:34:07.584Z\",\"region\":{\"name\":\"호계3동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-09T11:01:00.900Z\",\"boostedAt\":\"2026-12-19T14:19:00.490Z\",\"region\":{\"name\":\"거여2동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":255,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 13인치 노트북 + 충전기\",\"descriptio",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":255,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 NT500R5L 레드 노트북\",\"descripti",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -140,24 +140,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1352,
-    "globalUniqueListings": 546,
-    "duplicateListingsRemoved": 806,
-    "detailQueueStart": 9,
-    "freshDetailTasks": 9,
+    "searchUniqueListings": 1318,
+    "globalUniqueListings": 508,
+    "duplicateListingsRemoved": 810,
+    "detailQueueStart": 6,
+    "freshDetailTasks": 6,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 9,
-    "detailSucceeded": 9,
+    "detailRequestsExecuted": 6,
+    "detailSucceeded": 6,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 546,
+    "postedAtResolvedFromSearch": 508,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 89763,
+    "scanDurationMs": 86911,
     "cities": [
       {
         "city": "군포시",
@@ -169,8 +169,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 290,
-        "durationMs": 12330
+        "uniqueListings": 288,
+        "durationMs": 12574
       },
       {
         "city": "의왕시",
@@ -185,8 +185,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 395,
-        "durationMs": 25567
+        "uniqueListings": 398,
+        "durationMs": 25926
       },
       {
         "city": "안양시",
@@ -203,8 +203,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 401,
-        "durationMs": 35260
+        "uniqueListings": 367,
+        "durationMs": 35246
       },
       {
         "city": "과천시",
@@ -215,8 +215,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 266,
-        "durationMs": 6456
+        "uniqueListings": 265,
+        "durationMs": 6298
       }
     ],
     "finalCandidateCount": 0,
@@ -225,7 +225,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 89768
+    "durationMs": 86917
   },
   "candidates": []
 }
