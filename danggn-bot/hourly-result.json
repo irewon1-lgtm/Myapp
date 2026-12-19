@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T07:13:59.869Z",
+  "generatedAt": "2026-12-19T07:31:05.181Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,13 +55,36 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-%EA%B5%AC%EC%84%B1%ED%92%88-%ED%8F%AC%ED%95%A8-5ifydhkur99z/",
+            "dbId": "1314338462",
+            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-%EA%B5%AC%EC%84%B1%ED%92%88-%ED%8F%AC%ED%95%A8-5ifydhkur99z/",
+            "title": "레노버 노트북 실버 구성품 포함",
+            "content": "레노버 노트북과 함께 사용할 수 있는 무선 마우스와 유선 이어폰 그리고 충전 어댑터, 노트북 가방이 포함되어 있어요. 깔끔한 실버 색상으로 어디에나 잘 어울리는 디자인이에요. 노트북 사용에 필요한 필수 아이템들을 한 번에 준비할 수 있는 구성이에요.\n기본 학습용이나 업무용으로 사용하기 좋습니다.",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797664851335cf85874860c237fcc8bb12daf04becbf0e838cdbbc431af906c802ea92013ce50.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-19T07:23:09.642Z",
+            "boostedAt": "2026-12-19T07:23:09.634Z",
+            "region": {
+              "name": "평릉동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.5324459,
+                "longitude": 129.1137403
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-go-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-9d138hmddcu3/",
             "dbId": "1314328357",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-go-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-9d138hmddcu3/",
             "title": "삼성 갤럭시북 Go 실버 노트북",
             "content": "삼성 갤럭시북 Go 모델이에요. 스냅드래곤 프로세서와 4GB 램이 탑재되어 있어요.\"새거로\" 보시면 됩니다. 함께 구성된 귀여운 자수 노트북 파우치도 같이 드려요. 충전기는 c핀인지라~따로 없습니다. 배터리 성능 좋구요!! 아주아주 깨~끗합니다. 스크래치도 없구요~ ^^지문 자국은 잘 닦아서 보내드리겠습니다. 가볍게 휴대하며 사용하기 정말 좋아요.",
             "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/9be23ab1-70e1-4f3c-9bee-4242280a484c.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/3d6a627a-c849-4880-944c-7f16f0681370.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
             "createdAt": "2026-12-19T07:09:33.280Z",
@@ -78,61 +101,38 @@
             ]
           },
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-go%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-u7rv44swdwfq/",
-            "dbId": "1310969533",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-go%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-u7rv44swdwfq/",
-            "title": "삼성 갤럭시북 GO실버 노트북",
-            "content": "깔끔한 실버 색상의 삼성 갤럭시북 Go 모델이에요.  \n기본적인 작업용으로 활용하기 적합해요. 가벼운 외출이나 카페에서 작업할 때 유용해요.\nC타입으로 충전가능하고요\n유심 해서 휴대폰처럼 데이터 사용 가능해요\n\n선은 삼성 핸드폰 충전기 선을 꽂으면 돼요.\n사이즈가 적당하고 슬림한 디자인이 특징인 제품이에요.\n거의 사용하지 않아서 상태 괜찮고 정상작동 합니다.생활기스는 있어요.\n\n문서작업이나 영상시청 데일리로 쓰기 좋아요.\n초경량만 써서 그런지 생각보다 무게감은 좀 느껴지네요.\n\n노트북이 여러개라 안 쓰는거 싸게 정리해요.\n외관 기스가 좀 있어서 싸게 내놓아요.",
-            "price": "170000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/dd3a0887-cb5a-495c-8649-ab1d4387b9e9.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-g7uqe9uiywsy/",
+            "dbId": "1314335721",
+            "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-g7uqe9uiywsy/",
+            "title": "LG 그램 화이트 노트북",
+            "content": "본문]\nLG 그램 15인치 노트북 판매합니다.\n하판 라벨 및 시스템 정보에서 확인된 정확한 사양입니다.\n• 모델명: 15ZB995-GP5ALF\n• 제조연월: 2020년 12월\n• CPU: Intel Core i5-10210U (1.60GHz, 10세대)\n• RAM: 16GB (15.8GB 사용 가능)\n• 저장장치(SSD): 512GB (윈도우 표기 477GB)\n• 그래픽: Intel UHD Graphics\n• OS: Windows 정품 탑재 (하판 정품 스티커 부착, Windows 11)\n• 디스플레이: 터치 미지원 일반 디스플레이\n[상태 및 구성품]\n• 구성품: 본체 + 충전기\n• 배터리: 완충 시 실사용 2시간 이상 지속됩니다.\n• 외관 상태: 사용감이 있어 외관에 더러워짐,찍힘, 긁힘, 벗겨짐 등 많은 흠집이 있습니다. (외관에 민감하신 분은 피해주시고, 사진 확인 부탁드립니다.)\n화면은 크게 이상없습니다\n초기화 후 거래 예정입니다.\n묻따로 가져가시면 30에 드릴게요",
+            "price": "350000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/179766464477406d525178f56dd3e7813b0ad32c3d50da4a41a7d935e9f80de6d60a3ce9134510.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-14T01:02:03.562Z",
-            "boostedAt": "2026-12-19T06:58:24.810Z",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-19T07:19:26.022Z",
+            "boostedAt": "2026-12-19T07:19:26.015Z",
             "region": {
-              "name": "선단동"
+              "name": "안양동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.856823,
-                "longitude": 127.1651055
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-8gb-ram-betw9wm7ubdp/",
-            "dbId": "1314321329",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-8gb-ram-betw9wm7ubdp/",
-            "title": "삼성 노트북 블랙 8GB RAM",
-            "content": "삼성 노트북 블랙 색상이에요. 인텔 펜티엄 프로세서와 8GB 램이 탑재되어 있어요. 노트북 본체와 충전기, 마우스, 가방까지 함께 드려요. 가벼운 사무용이나 영상 시청용으로 활용하기 좋아요.",
-            "price": "60000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/028da946-401f-451e-8d57-2eefcca47405.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-19T07:00:21.654Z",
-            "boostedAt": "2026-12-19T07:00:21.652Z",
-            "region": {
-              "name": "백현동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.3923337,
-                "longitude": 127.1138412
+                "latitude": 37.403579,
+                "longitude": 126.9204771
               }
             ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-19T07:23:09.642Z\",\"boostedAt\":\"2026-12-19T07:23:09.634Z\",\"region\":{\"name\":\"평릉동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-19T07:09:33.280Z\",\"boostedAt\":\"2026-12-19T07:09:33.277Z\",\"region\":{\"name\":\"이서면\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-14T01:02:03.562Z\",\"boostedAt\":\"2026-12-19T06:58:24.810Z\",\"region\":{\"name\":\"선단동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-19T07:00:21.654Z\",\"boostedAt\":\"2026-12-19T07:00:21.652Z\",\"region\":{\"name\":\"백현동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-19T06:57:12.192Z\",\"boostedAt\":\"2026-12-19T06:57:12.192Z\",\"region\":{\"name\":\"안암동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-19T06:48:21.958Z\",\"boostedAt\":\"2026-12-19T06:48:21.955Z\",\"region\":{\"name\":\"화지동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-19T07:19:26.022Z\",\"boostedAt\":\"2026-12-19T07:19:26.015Z\",\"region\":{\"name\":\"안양동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-19T07:22:44.218Z\",\"boostedAt\":\"2026-12-19T07:22:44.218Z\",\"region\":{\"name\":\"정왕3동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-06T10:36:24.251Z\",\"boostedAt\":\"2026-12-19T07:07:39.651Z\",\"region\":{\"name\":\"양재동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":256,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 갤럭시북 Go 실버 노트북\",\"descriptio",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":258,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"레노버 노트북 실버 구성품 포함\",\"descriptio",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -140,24 +140,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1341,
-    "globalUniqueListings": 521,
-    "duplicateListingsRemoved": 820,
-    "detailQueueStart": 20,
-    "freshDetailTasks": 20,
+    "searchUniqueListings": 1321,
+    "globalUniqueListings": 517,
+    "duplicateListingsRemoved": 804,
+    "detailQueueStart": 17,
+    "freshDetailTasks": 17,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 20,
-    "detailSucceeded": 20,
+    "detailRequestsExecuted": 17,
+    "detailSucceeded": 17,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 521,
+    "postedAtResolvedFromSearch": 517,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 1,
-    "scanDurationMs": 105213,
+    "candidateCount": 2,
+    "scanDurationMs": 99691,
     "cities": [
       {
         "city": "군포시",
@@ -169,8 +169,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 291,
-        "durationMs": 13019
+        "uniqueListings": 295,
+        "durationMs": 12486
       },
       {
         "city": "의왕시",
@@ -186,7 +186,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 404,
-        "durationMs": 25876
+        "durationMs": 25846
       },
       {
         "city": "안양시",
@@ -203,8 +203,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 379,
-        "durationMs": 35839
+        "uniqueListings": 377,
+        "durationMs": 35106
       },
       {
         "city": "과천시",
@@ -215,49 +215,84 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 267,
-        "durationMs": 6754
+        "uniqueListings": 245,
+        "durationMs": 6400
       }
     ],
-    "finalCandidateCount": 1,
+    "finalCandidateCount": 2,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 105219
+    "durationMs": 99701
   },
   "candidates": [
     {
-      "id": "ejifeokjfkpk",
-      "changeType": "price_drop",
-      "previousPrice": 3500000,
-      "price": 3200000,
-      "priceDropPercent": 8.6,
+      "id": "g7uqe9uiywsy",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 350000,
+      "priceDropPercent": null,
       "city": "안양시",
-      "location": "평촌동",
-      "regionPath": "경기도 안양시 동안구 평촌동",
-      "title": "맥북 프로 16인치 M1 Max 64GB 4TB 스페이스 그레이 (US 영문 키보드)",
-      "modelHint": "맥북 프로 16인치 M1 Max 64GB 4TB 스페이스 그레이 (US 영문 키보드)",
-      "cpuHint": "Apple M1 Max",
+      "location": "안양동",
+      "regionPath": "경기도 안양시 만안구 안양동",
+      "title": "LG 그램 화이트 노트북",
+      "modelHint": "LG 그램 화이트 노트북",
+      "cpuHint": null,
       "cpuBaselinePass": null,
-      "gpuHint": "Apple M1 Max",
+      "gpuHint": null,
       "vramGB": null,
-      "ramGB": 64,
-      "ambiguousMemoryGB": 64,
-      "hardwareReviewStatus": "PASS_RAM",
-      "ramEvidence": "메모리: 64GB",
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM: 16GB",
       "vramEvidence": null,
-      "ambiguousMemoryEvidence": "64GB",
-      "storageGB": 4096,
-      "llmCapability": "WORK_DEV_RAM32",
-      "llmReason": "RAM 32GB 이상 확정 후보",
-      "specConfidence": "confirmed",
-      "postedAt": "2026-12-18T09:41:07.021Z",
-      "boostedAt": "2026-12-18T09:41:07.015Z",
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-19T07:19:26.022Z",
+      "boostedAt": "2026-12-19T07:19:26.015Z",
       "status": "Ongoing",
-      "description": "맥북 프로 16인치 M1 Max 풀옵션 판매합니다.\n\n[상세 사양]\n- 모델: MacBook Pro 16형\n- 칩셋: Apple M1 Max\n- 메모리: 64GB RAM\n- 저장용량: 4TB SSD\n- 색상: 스페이스 그레이\n- 키보드: US 영문 키보드\n- 배터리: 상태 정상 / 성능 최대치 82% / 사이클 수 378 (사진 참고)\n\n[구성품]\n- 맥북 본체 + 충전기\n\n[거래 안내]\n- 거래 전 초기화 진행 후 전달드립니다.",
-      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-m1-max-64gb-4tb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-us-%EC%98%81%EB%AC%B8-%ED%82%A4%EB%B3%B4%EB%93%9C-ejifeokjfkpk/",
+      "description": "본문]\nLG 그램 15인치 노트북 판매합니다.\n하판 라벨 및 시스템 정보에서 확인된 정확한 사양입니다.\n• 모델명: 15ZB995-GP5ALF\n• 제조연월: 2020년 12월\n• CPU: Intel Core i5-10210U (1.60GHz, 10세대)\n• RAM: 16GB (15.8GB 사용 가능)\n• 저장장치(SSD): 512GB (윈도우 표기 477GB)\n• 그래픽: Intel UHD Graphics\n• OS: Windows 정품 탑재 (하판 정품 스티커 부착, Windows 11)\n• 디스플레이: 터치 미지원 일반 디스플레이\n[상태 및 구성품]\n• 구성품: 본체 + 충전기\n• 배터리: 완충 시 실사용 2시간 이상 지속됩니다.\n• 외관 상태: 사용감이 있어 외관에 더러워짐,찍힘, 긁힘, 벗겨짐 등 많은 흠집이 있습니다. (외관에 민감하신 분은 피해주시고, 사진 확인 부탁드립니다.)\n화면은 크게 이상없습니다\n초기화 후 거래 예정입니다.\n묻따로 가져가시면 30에 드릴게요",
+      "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-g7uqe9uiywsy/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "pir78mjbxuwm",
+      "changeType": "price_drop",
+      "previousPrice": 1900000,
+      "price": 1850000,
+      "priceDropPercent": 2.6,
+      "city": "안양시",
+      "location": "안양동",
+      "regionPath": "경기도 안양시 동안구 안양동",
+      "title": "[새제품] 애플 맥북 에어 15 스카이 블루 M5 16GB 512GB",
+      "modelHint": "[새제품] 애플 맥북 에어 15 스카이 블루 M5 16GB 512GB",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB RAM",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-17T22:14:15.594Z",
+      "boostedAt": "2026-12-19T07:24:15.011Z",
+      "status": "Ongoing",
+      "description": "2026년 M5 맥북에어 15인치 (16GB / SSD 512GB / 스카이블루) 판매합니다.\n약 5개월 전 수령 후 박스 열어 화면 켜지는 것만 확인하고 실사용 없이 보관만 한 새 제품입니다.\n\n•  구성품: 풀박스\n•  사양: M5 칩 / 15인치 / 16GB RAM / 512GB SSD / 한글 키보드(정발)",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%83%88%EC%A0%9C%ED%92%88-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-15-%EC%8A%A4%EC%B9%B4%EC%9D%B4-%EB%B8%94%EB%A3%A8-m5-16gb-512gb-pir78mjbxuwm/",
       "favoriteCount": 0,
       "chatCount": 0,
       "sellerName": null,

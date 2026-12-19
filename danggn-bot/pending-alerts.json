@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T07:13:59.941574Z",
+  "updatedAt": "2026-12-19T07:31:05.261911Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -26279,10 +26279,10 @@
     },
     "pir78mjbxuwm": {
       "id": "pir78mjbxuwm",
-      "title": "[단순개봉/미사용] 애플 맥북 에어 15 스카이 블루 M5 16GB 512GB",
-      "price": 1900000,
-      "previousPrice": null,
-      "changeType": "new",
+      "title": "[새제품] 애플 맥북 에어 15 스카이 블루 M5 16GB 512GB",
+      "price": 1850000,
+      "previousPrice": 1900000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "안양동",
       "cpuHint": null,
@@ -26298,9 +26298,9 @@
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "postedAt": "2026-12-17T22:14:15.594Z",
-      "url": "https://www.daangn.com/kr/buy-sell/%EB%8B%A8%EC%88%9C%EA%B0%9C%EB%B4%89-%EB%AF%B8%EC%82%AC%EC%9A%A9-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-15-%EC%8A%A4%EC%B9%B4%EC%9D%B4-%EB%B8%94%EB%A3%A8-m5-16gb-512gb-pir78mjbxuwm/",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%83%88%EC%A0%9C%ED%92%88-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-15-%EC%8A%A4%EC%B9%B4%EC%9D%B4-%EB%B8%94%EB%A3%A8-m5-16gb-512gb-pir78mjbxuwm/",
       "firstAlertedAt": "2026-12-17T22:30:39.971914Z",
-      "lastCandidateAt": "2026-12-17T22:30:39.971914Z"
+      "lastCandidateAt": "2026-12-19T07:31:05.261911Z"
     },
     "h8s3gybdjqr8": {
       "id": "h8s3gybdjqr8",
@@ -26926,6 +26926,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-x1-%EC%B9%B4%EB%B3%B8-i5-16gb-256-55-%EB%A7%8C-%EC%9B%90-4dtykyj37ifd/",
       "firstAlertedAt": "2026-12-19T06:51:05.088239Z",
       "lastCandidateAt": "2026-12-19T06:51:05.088239Z"
+    },
+    "g7uqe9uiywsy": {
+      "id": "g7uqe9uiywsy",
+      "title": "LG 그램 화이트 노트북",
+      "price": 350000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM: 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-19T07:19:26.022Z",
+      "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-g7uqe9uiywsy/",
+      "firstAlertedAt": "2026-12-19T07:31:05.261911Z",
+      "lastCandidateAt": "2026-12-19T07:31:05.261911Z"
     }
   }
 }
