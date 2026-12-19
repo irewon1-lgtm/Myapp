@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T16:14:32.549Z",
+  "generatedAt": "2026-12-19T16:31:15.203Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,25 +55,29 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16-m5-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-xfzvwstq1jix/",
-            "dbId": "1308484769",
-            "href": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16-m5-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B8%94%EB%9E%99-xfzvwstq1jix/",
-            "title": "애플 맥북 프로 16 M5 스페이스 블랙",
-            "content": "애플 맥북 프로 16인치 M5 모델입니다.\n스페이스블랙 색상.\n미개봉입니다.\n\n쿠팡에서 구매했고 구매받은 그대로입니다.\n",
-            "price": "3700000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/05b5f456-a856-4c12-87a1-06bc14d21b49.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-g560-15-6%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%99%B8%EA%B4%80-a%EA%B8%89-5jdhkpfq3rt1/",
+            "dbId": "1314629514",
+            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-g560-15-6%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%99%B8%EA%B4%80-a%EA%B8%89-5jdhkpfq3rt1/",
+            "title": "레노버 G560 15.6인치 노트북.외관 A급",
+            "content": "\n레노버 G560 노트북을 저렴하게 판매합니다.\n연식에 비해 관리가 잘되어 외관 상태가 깨끗한 A급 제품입니다. 간단한 문서작업이나 인터넷 검색, 가정용·사무용 보조 노트북으로 추천합니다.\n\n🔹 제품 정보\nㆍ레노버 G560\nㆍ15.6인치 넓은 화면\nㆍ외관 상태 A급\nㆍ간단한 문서작업 및 인터넷용\nㆍ본체 및 전원 어댑터 제공\n\n🔹 참고사항\n배터리 방전 상태로 전원 어댑터 연결 사용\n왼쪽 방향키(←) 키캡 1개 분실\n위 사항을 감안하여 저렴하게 판매합니다.\n\n🔹 사진 안내\n현재 직접 촬영한 사진이 없어 인터넷에 등록된 동일 모델의 새 제품 이미지를 참고용으로 올렸습니다. 실제 판매 제품은 중고이며, 외관 상태는 연식에 비해 매우 깨끗합니다.\n\n구형 중고 제품 특성상 단순 변심에 의한 교환 및 환불은 어렵습니다.\n\n관심 있으신 분은 편하게 채팅 주세요.",
+            "price": "55000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/02b81fac-3600-46fb-aa62-44d5bc074529.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-10T01:13:02.114Z",
-            "boostedAt": "2026-12-19T15:59:42.503Z",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-19T16:16:22.455Z",
+            "boostedAt": "2026-12-19T16:16:22.455Z",
             "region": {
-              "name": "수리동"
+              "name": "송산2동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.3564338,
-                "longitude": 126.9173838
+                "latitude": 37.748049,
+                "longitude": 127.0972514
+              },
+              {
+                "latitude": 37.748049,
+                "longitude": 127.0972514
               }
             ]
           },
@@ -125,14 +129,14 @@
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-10T01:13:02.114Z\",\"boostedAt\":\"2026-12-19T15:59:42.503Z\",\"region\":{\"name\":\"수리동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-19T16:16:22.455Z\",\"boostedAt\":\"2026-12-19T16:16:22.455Z\",\"region\":{\"name\":\"송산2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-19T16:02:46.545Z\",\"boostedAt\":\"2026-12-19T16:02:46.543Z\",\"region\":{\"name\":\"동내면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-10-19T09:35:35.323Z\",\"boostedAt\":\"2026-12-19T15:35:48.371Z\",\"region\":{\"name\":\"음봉면\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-19T16:07:48.417Z\",\"boostedAt\":\"2026-12-19T16:07:48.415Z\",\"region\":{\"name\":\"공도읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-15T03:01:51.085Z\",\"boostedAt\":\"2026-12-19T16:04:10.027Z\",\"region\":{\"name\":\"방이2동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-19T16:25:22.257Z\",\"boostedAt\":\"2026-12-19T16:25:22.257Z\",\"region\":{\"name\":\"신동\"},\"category\":null,\"contentCoord",
+          "createdAt\":\"2026-12-19T15:40:49.687Z\",\"boostedAt\":\"2026-12-19T15:40:49.687Z\",\"region\":{\"name\":\"도마교동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":254,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"애플 맥북 프로 16 M5 스페이스 블랙\",\"descr",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":253,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"레노버 G560 15.6인치 노트북.외관 A급\",\"de",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -140,24 +144,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1322,
-    "globalUniqueListings": 511,
-    "duplicateListingsRemoved": 811,
-    "detailQueueStart": 5,
-    "freshDetailTasks": 5,
+    "searchUniqueListings": 1332,
+    "globalUniqueListings": 527,
+    "duplicateListingsRemoved": 805,
+    "detailQueueStart": 4,
+    "freshDetailTasks": 4,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 5,
-    "detailSucceeded": 5,
+    "detailRequestsExecuted": 4,
+    "detailSucceeded": 4,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 511,
+    "postedAtResolvedFromSearch": 527,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 84385,
+    "scanDurationMs": 85083,
     "cities": [
       {
         "city": "군포시",
@@ -169,8 +173,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 290,
-        "durationMs": 12227
+        "uniqueListings": 289,
+        "durationMs": 12607
       },
       {
         "city": "의왕시",
@@ -185,8 +189,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 401,
-        "durationMs": 25507
+        "uniqueListings": 400,
+        "durationMs": 26297
       },
       {
         "city": "안양시",
@@ -203,8 +207,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 367,
-        "durationMs": 34958
+        "uniqueListings": 379,
+        "durationMs": 35407
       },
       {
         "city": "과천시",
@@ -216,7 +220,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 264,
-        "durationMs": 6310
+        "durationMs": 6609
       }
     ],
     "finalCandidateCount": 0,
@@ -225,7 +229,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 84390
+    "durationMs": 85089
   },
   "candidates": []
 }
