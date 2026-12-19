@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:30:35.855Z",
+  "generatedAt": "2026-12-19T17:50:46.452Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,25 +55,25 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-885scrci7qnq/",
-            "dbId": "1314636670",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-885scrci7qnq/",
-            "title": "삼성 노트북 화이트",
-            "content": "윈도우10으로 포맷해놓은 상태이고 한글, 오피스 등 기본프로그램 설치해놓았습니다.\n제품명: NT450R5E-K83S\n제품 상태는 사진 참고해주세요!\n15.6인치 제품이고, i5 프로세서이고, 램 8기가로 업그레이드 했고 250기가 삼성 SSD로 업그레이드하여 설치했습니다!\n기본적인 웹서핑이나 오피스 작업 등 사용하시면 좋을 것 같습니다\n배터리는 거의 없어서 충전선 꽂아서 사용하셔야 합니다.\n충전어댑터랑 로지텍 무선마우스도 같이 드릴게요!",
-            "price": "50000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17976992733554ccdabd57336c2dfccfc7e47e63f32adf516db0c8550196a730e1c8cf9356be20.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EB%8D%B8-%EC%9D%B8%EC%8A%A4%ED%94%BC%EB%A1%A0-3593-%EB%B8%94%EB%9E%99-%EB%85%B8%ED%8A%B8%EB%B6%81-x1gznce65fzz/",
+            "dbId": "1314641470",
+            "href": "/kr/buy-sell/%EB%8D%B8-%EC%9D%B8%EC%8A%A4%ED%94%BC%EB%A1%A0-3593-%EB%B8%94%EB%9E%99-%EB%85%B8%ED%8A%B8%EB%B6%81-x1gznce65fzz/",
+            "title": "델 인스피론 3593 블랙 노트북",
+            "content": "인텔 i3 프로세서와 8GB RAM이 탑재된 델 인스피론 모델이에요. \n1tb hdd 공간을 갖추고 있습니다.\n아답터 포함이며 아래쪽 나사 2개 분실하였으나 사용에는 전혀 문제없습니다.\n어제 초기화 시켰습니다.",
+            "price": "110000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/8bf65cca-9d6e-4d1d-8c0f-60199f6313ad.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-19T16:59:11.644Z",
-            "boostedAt": "2026-12-19T16:59:11.641Z",
+            "createdAt": "2026-12-19T17:39:30.859Z",
+            "boostedAt": "2026-12-19T17:39:30.857Z",
             "region": {
-              "name": "상2동"
+              "name": "신둔면"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.4959863,
-                "longitude": 126.7475532
+                "latitude": 37.2972727,
+                "longitude": 127.4369823
               }
             ]
           },
@@ -129,14 +129,14 @@
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-19T16:59:11.644Z\",\"boostedAt\":\"2026-12-19T16:59:11.641Z\",\"region\":{\"name\":\"상2동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-19T17:39:30.859Z\",\"boostedAt\":\"2026-12-19T17:39:30.857Z\",\"region\":{\"name\":\"신둔면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-19T16:59:31.623Z\",\"boostedAt\":\"2026-12-19T16:59:31.623Z\",\"region\":{\"name\":\"용현5동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-11-29T09:26:29.533Z\",\"boostedAt\":\"2026-12-19T16:44:59.051Z\",\"region\":{\"name\":\"안양동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-10-19T09:35:35.323Z\",\"boostedAt\":\"2026-12-19T15:35:48.371Z\",\"region\":{\"name\":\"음봉면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-19T16:16:22.455Z\",\"boostedAt\":\"2026-12-19T16:16:22.455Z\",\"region\":{\"name\":\"송산2동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":252,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 화이트\",\"description\":\"윈도우",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":253,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"델 인스피론 3593 블랙 노트북\",\"descripti",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -144,24 +144,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1329,
-    "globalUniqueListings": 517,
-    "duplicateListingsRemoved": 812,
-    "detailQueueStart": 0,
-    "freshDetailTasks": 0,
+    "searchUniqueListings": 1331,
+    "globalUniqueListings": 516,
+    "duplicateListingsRemoved": 815,
+    "detailQueueStart": 7,
+    "freshDetailTasks": 7,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 0,
-    "detailSucceeded": 0,
+    "detailRequestsExecuted": 7,
+    "detailSucceeded": 7,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 517,
+    "postedAtResolvedFromSearch": 516,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 80336,
+    "scanDurationMs": 88405,
     "cities": [
       {
         "city": "군포시",
@@ -173,8 +173,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 293,
-        "durationMs": 12550
+        "uniqueListings": 291,
+        "durationMs": 12590
       },
       {
         "city": "의왕시",
@@ -190,7 +190,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 402,
-        "durationMs": 25951
+        "durationMs": 25808
       },
       {
         "city": "안양시",
@@ -207,8 +207,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 371,
-        "durationMs": 35285
+        "uniqueListings": 375,
+        "durationMs": 35203
       },
       {
         "city": "과천시",
@@ -220,7 +220,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 263,
-        "durationMs": 6362
+        "durationMs": 6628
       }
     ],
     "finalCandidateCount": 0,
@@ -229,7 +229,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 80342
+    "durationMs": 88411
   },
   "candidates": []
 }
