@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T03:51:11.633983Z",
+  "updatedAt": "2026-12-19T04:15:41.384589Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -26826,6 +26826,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-x1-%EC%B9%B4%EB%B3%B8-i5-16gb-512-60-%EB%A7%8C-%EC%9B%90-57bd2yydur63/",
       "firstAlertedAt": "2026-12-19T01:15:22.345587Z",
       "lastCandidateAt": "2026-12-19T01:15:22.345587Z"
+    },
+    "z5uqrzu98qei": {
+      "id": "z5uqrzu98qei",
+      "title": "(미개봉새상품) 애플 맥북 에어 15 m5 실버 16GB 512GB",
+      "price": 2200000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "과천시",
+      "location": "갈현동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-19T04:12:43.343Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%AF%B8%EA%B0%9C%EB%B4%89%EC%83%88%EC%83%81%ED%92%88-%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-15-m5-%EC%8B%A4%EB%B2%84-16gb-512gb-z5uqrzu98qei/",
+      "firstAlertedAt": "2026-12-19T04:15:41.384589Z",
+      "lastCandidateAt": "2026-12-19T04:15:41.384589Z"
+    },
+    "iteeottjb6ci": {
+      "id": "iteeottjb6ci",
+      "title": "DELL 레티튜드 7210 2-in-1 / i5-10세대 / 램 16GB / 터치/테블릿 노트북",
+      "price": 350000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "석수동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-19T04:09:55.411Z",
+      "url": "https://www.daangn.com/kr/buy-sell/dell-%EB%A0%88%ED%8B%B0%ED%8A%9C%EB%93%9C-7210-2-in-1-i5-10%EC%84%B8%EB%8C%80-%EB%9E%A8-16gb-%ED%84%B0%EC%B9%98-%ED%85%8C%EB%B8%94%EB%A6%BF-%EB%85%B8%ED%8A%B8%EB%B6%81-iteeottjb6ci/",
+      "firstAlertedAt": "2026-12-19T04:15:41.384589Z",
+      "lastCandidateAt": "2026-12-19T04:15:41.384589Z"
     }
   }
 }
