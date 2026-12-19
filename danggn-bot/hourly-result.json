@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:11:09.603Z",
+  "generatedAt": "2026-12-19T17:30:35.855Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -59,7 +59,7 @@
             "dbId": "1314636670",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-885scrci7qnq/",
             "title": "삼성 노트북 화이트",
-            "content": "윈도우10으로 포맷해놓은 상태이고 한글, 오피스 등 기본프로그램 설치해놓았습니다.\n제품명: NT450R5E-K83S\n제품 상태는 사진 참고해주세요!\n15.6인치 제품이고, i5 프로세서이고, 램 8기가로 업그레이드 했고 250기가 삼성 SSD로 업그레이드하여 설치했습니다!\n기본적인 웹서핑이나 오피스 작업 등 사용하시면 좋을 것 같습니다\n배터리는 거의 없어서 충전선 꽂아서 사용하셔야 합니다.\n로지텍 무선마우스도 같이 드릴게요!",
+            "content": "윈도우10으로 포맷해놓은 상태이고 한글, 오피스 등 기본프로그램 설치해놓았습니다.\n제품명: NT450R5E-K83S\n제품 상태는 사진 참고해주세요!\n15.6인치 제품이고, i5 프로세서이고, 램 8기가로 업그레이드 했고 250기가 삼성 SSD로 업그레이드하여 설치했습니다!\n기본적인 웹서핑이나 오피스 작업 등 사용하시면 좋을 것 같습니다\n배터리는 거의 없어서 충전선 꽂아서 사용하셔야 합니다.\n충전어댑터랑 로지텍 무선마우스도 같이 드릴게요!",
             "price": "50000",
             "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17976992733554ccdabd57336c2dfccfc7e47e63f32adf516db0c8550196a730e1c8cf9356be20.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
@@ -136,7 +136,7 @@
           "createdAt\":\"2026-12-19T16:16:22.455Z\",\"boostedAt\":\"2026-12-19T16:16:22.455Z\",\"region\":{\"name\":\"송산2동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":254,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 화이트\",\"description\":\"윈도우",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":252,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 화이트\",\"description\":\"윈도우",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -144,24 +144,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1374,
-    "globalUniqueListings": 555,
-    "duplicateListingsRemoved": 819,
-    "detailQueueStart": 4,
-    "freshDetailTasks": 4,
+    "searchUniqueListings": 1329,
+    "globalUniqueListings": 517,
+    "duplicateListingsRemoved": 812,
+    "detailQueueStart": 0,
+    "freshDetailTasks": 0,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 4,
-    "detailSucceeded": 4,
+    "detailRequestsExecuted": 0,
+    "detailSucceeded": 0,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 555,
+    "postedAtResolvedFromSearch": 517,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 85117,
+    "scanDurationMs": 80336,
     "cities": [
       {
         "city": "군포시",
@@ -173,8 +173,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 290,
-        "durationMs": 12499
+        "uniqueListings": 293,
+        "durationMs": 12550
       },
       {
         "city": "의왕시",
@@ -189,8 +189,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 406,
-        "durationMs": 26247
+        "uniqueListings": 402,
+        "durationMs": 25951
       },
       {
         "city": "안양시",
@@ -207,8 +207,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 414,
-        "durationMs": 35338
+        "uniqueListings": 371,
+        "durationMs": 35285
       },
       {
         "city": "과천시",
@@ -219,8 +219,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 264,
-        "durationMs": 6553
+        "uniqueListings": 263,
+        "durationMs": 6362
       }
     ],
     "finalCandidateCount": 0,
@@ -229,7 +229,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 85123
+    "durationMs": 80342
   },
   "candidates": []
 }
