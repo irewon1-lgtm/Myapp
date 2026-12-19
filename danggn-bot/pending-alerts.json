@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:34:47.859664Z",
+  "updatedAt": "2026-12-19T06:51:05.088239Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -24105,9 +24105,9 @@
     "2efy4tbh5u3t": {
       "id": "2efy4tbh5u3t",
       "title": "맥북프로14 M6 24GB 1TB 12코어CPU 12코어GPU 실버",
-      "price": 3280000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 3270000,
+      "previousPrice": 3280000,
+      "changeType": "price_drop",
       "city": "군포시",
       "location": "금정동",
       "cpuHint": null,
@@ -24125,7 +24125,7 @@
       "postedAt": "2026-12-13T05:11:48.126Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C14-m6-24gb-1tb-12%EC%BD%94%EC%96%B4cpu-12%EC%BD%94%EC%96%B4gpu-%EC%8B%A4%EB%B2%84-2efy4tbh5u3t/",
       "firstAlertedAt": "2026-12-13T05:17:57.461995Z",
-      "lastCandidateAt": "2026-12-13T05:17:57.461995Z"
+      "lastCandidateAt": "2026-12-19T06:51:05.088239Z"
     },
     "15jo4j5ujaer": {
       "id": "15jo4j5ujaer",
@@ -26901,6 +26901,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m4-13%EC%9D%B8%EC%B9%98-16gb-256gb-%ED%92%80%EB%B0%95-s%EA%B8%89-o5ao6xk76npq/",
       "firstAlertedAt": "2026-12-19T06:20:12.559625Z",
       "lastCandidateAt": "2026-12-19T06:20:12.559625Z"
+    },
+    "4dtykyj37ifd": {
+      "id": "4dtykyj37ifd",
+      "title": "씽크패드  X1 카본. i5 16GB 256.  55 만 원",
+      "price": 550000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양2동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 램",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-19T06:35:02.472Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%94%BD%ED%81%AC%ED%8C%A8%EB%93%9C-x1-%EC%B9%B4%EB%B3%B8-i5-16gb-256-55-%EB%A7%8C-%EC%9B%90-4dtykyj37ifd/",
+      "firstAlertedAt": "2026-12-19T06:51:05.088239Z",
+      "lastCandidateAt": "2026-12-19T06:51:05.088239Z"
     }
   }
 }
