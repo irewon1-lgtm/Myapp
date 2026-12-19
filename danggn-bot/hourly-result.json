@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T08:31:14.871Z",
+  "generatedAt": "2026-12-19T08:51:08.085Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,48 +55,25 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%A0%88%EB%93%9C-gp88wd8frds6/",
-            "dbId": "1314385697",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%A0%88%EB%93%9C-gp88wd8frds6/",
-            "title": "삼성 노트북 레드",
-            "content": "삼성 노트북 레드 색상이에요. 전용 어댑터와 충전 케이블이 함께 구성되어 있어요. 옛날거라 싸게팝니다.",
-            "price": "15000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/ff354397-09ef-48c0-b34a-ffbaef201d26.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-19T08:28:24.820Z",
-            "boostedAt": "2026-12-19T08:28:24.817Z",
-            "region": {
-              "name": "야탑3동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.4086095,
-                "longitude": 127.141923
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-15%EC%9D%B8%EC%B9%98-m4-16gb-dpt5f3qcvjuy/",
-            "dbId": "1314381757",
-            "href": "/kr/buy-sell/%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-15%EC%9D%B8%EC%B9%98-m4-16gb-dpt5f3qcvjuy/",
-            "title": "맥북 에어 15인치  M4 16GB",
-            "content": "애플 맥북 실버 색상입니다. 2월달 쯤 샀고 대학교 들어가서 샀는데 이제 군대를 가야해서 팔아요 ㅜ 학교 들어가서 놀기만 해서 사용 거의 안했어요 (충전기 한쪽이 살짝 휘었는데 콘센트에 들어가요 충전하는데 하자는 없어요)",
-            "price": "1300000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797668175385be5908750fcb51a146ad4c47ab78c8ba6186a5e7245e78b82ad5adaa2ae26b5c0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-%EB%B8%94%EB%9E%99-z2fj7waoauba/",
+            "dbId": "1314398008",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-%EB%B8%94%EB%9E%99-z2fj7waoauba/",
+            "title": "삼성 노트북 i5 블랙",
+            "content": "Intel Core i5-8265U 프로세서가 탑재된 삼성 노트북이에요. RAM 16기가,  512기가 nvme 와 1테라 ssd장착되어있습니다.",
+            "price": "500000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/8c248e56-ad2f-4981-9fe1-27a29823c57e.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-19T08:22:41.618Z",
-            "boostedAt": "2026-12-19T08:22:41.606Z",
+            "createdAt": "2026-12-19T08:46:29.851Z",
+            "boostedAt": "2026-12-19T08:46:29.850Z",
             "region": {
-              "name": "반월동"
+              "name": "관양1동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.3065507,
-                "longitude": 126.903143
+                "latitude": 37.4032273,
+                "longitude": 126.9723852
               }
             ]
           },
@@ -122,17 +99,40 @@
                 "longitude": 126.7777082
               }
             ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-go-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-9d138hmddcu3/",
+            "dbId": "1314328357",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81-go-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-9d138hmddcu3/",
+            "title": "삼성 갤럭시북 Go 실버 노트북",
+            "content": "삼성 갤럭시북 Go 모델이에요. 스냅드래곤 프로세서와 4GB 램이 탑재되어 있어요.\"새거로\" 보시면 됩니다. 함께 구성된 귀여운 자수 노트북 파우치도 같이 드려요. 충전기는 c핀인지라~따로 없습니다. 배터리 성능 좋구요!! 아주아주 깨~끗합니다. 스크래치도 없구요~ ^^지문 자국은 잘 닦아서 보내드리겠습니다. 가볍게 휴대하며 사용하기 정말 좋아요.",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/3d6a627a-c849-4880-944c-7f16f0681370.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-19T07:09:33.280Z",
+            "boostedAt": "2026-12-19T07:09:33.277Z",
+            "region": {
+              "name": "이서면"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.6680415,
+                "longitude": 128.650235
+              }
+            ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-19T08:28:24.820Z\",\"boostedAt\":\"2026-12-19T08:28:24.817Z\",\"region\":{\"name\":\"야탑3동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-19T08:22:41.618Z\",\"boostedAt\":\"2026-12-19T08:22:41.606Z\",\"region\":{\"name\":\"반월동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-19T08:46:29.851Z\",\"boostedAt\":\"2026-12-19T08:46:29.850Z\",\"region\":{\"name\":\"관양1동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-17T05:10:32.312Z\",\"boostedAt\":\"2026-12-19T08:06:02.960Z\",\"region\":{\"name\":\"심곡본동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-19T07:09:33.280Z\",\"boostedAt\":\"2026-12-19T07:09:33.277Z\",\"region\":{\"name\":\"이서면\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-19T08:22:57.341Z\",\"boostedAt\":\"2026-12-19T08:22:57.339Z\",\"region\":{\"name\":\"소초면\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-19T08:22:41.618Z\",\"boostedAt\":\"2026-12-19T08:22:41.606Z\",\"region\":{\"name\":\"반월동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-19T07:47:23.754Z\",\"boostedAt\":\"2026-12-19T07:47:23.754Z\",\"region\":{\"name\":\"외동읍\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":256,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 레드\",\"description\":\"삼성 노",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":259,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 i5 블랙\",\"description\":\"I",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -140,24 +140,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1302,
-    "globalUniqueListings": 536,
-    "duplicateListingsRemoved": 766,
-    "detailQueueStart": 13,
-    "freshDetailTasks": 13,
+    "searchUniqueListings": 1328,
+    "globalUniqueListings": 518,
+    "duplicateListingsRemoved": 810,
+    "detailQueueStart": 18,
+    "freshDetailTasks": 18,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 13,
-    "detailSucceeded": 13,
+    "detailRequestsExecuted": 18,
+    "detailSucceeded": 18,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 536,
+    "postedAtResolvedFromSearch": 518,
     "postedAtResolvedFromDetail": 0,
-    "candidateCount": 0,
-    "scanDurationMs": 96870,
+    "candidateCount": 3,
+    "scanDurationMs": 100412,
     "cities": [
       {
         "city": "군포시",
@@ -169,8 +169,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 292,
-        "durationMs": 12792
+        "uniqueListings": 290,
+        "durationMs": 12096
       },
       {
         "city": "의왕시",
@@ -185,8 +185,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 414,
-        "durationMs": 25753
+        "uniqueListings": 404,
+        "durationMs": 25567
       },
       {
         "city": "안양시",
@@ -203,8 +203,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 378,
-        "durationMs": 35945
+        "uniqueListings": 372,
+        "durationMs": 35102
       },
       {
         "city": "과천시",
@@ -215,17 +215,123 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 218,
-        "durationMs": 6992
+        "uniqueListings": 262,
+        "durationMs": 6570
       }
     ],
-    "finalCandidateCount": 0,
+    "finalCandidateCount": 3,
     "stateItemCount": 5000,
     "pendingNewnessCount": 0,
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 96878
+    "durationMs": 100417
   },
-  "candidates": []
+  "candidates": [
+    {
+      "id": "z2fj7waoauba",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 500000,
+      "priceDropPercent": null,
+      "city": "안양시",
+      "location": "관양1동",
+      "regionPath": "경기도 안양시 동안구 관양1동",
+      "title": "삼성 노트북 i5 블랙",
+      "modelHint": "삼성 노트북 i5 블랙",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM 16기가",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-19T08:46:29.851Z",
+      "boostedAt": "2026-12-19T08:46:29.850Z",
+      "status": "Ongoing",
+      "description": "Intel Core i5-8265U 프로세서가 탑재된 삼성 노트북이에요. RAM 16기가,  512기가 nvme 와 1테라 ssd장착되어있습니다.",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-%EB%B8%94%EB%9E%99-z2fj7waoauba/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "hhumns1ic8cq",
+      "changeType": "new",
+      "previousPrice": null,
+      "price": 1150000,
+      "priceDropPercent": null,
+      "city": "의왕시",
+      "location": "내손동",
+      "regionPath": "경기도 의왕시 내손동",
+      "title": "갤럭시북5 프로 14인치 16gb 512gb",
+      "modelHint": "갤럭시북5 프로 14인치 16gb 512gb",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16gb",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-19T08:37:37.956Z",
+      "boostedAt": "2026-12-19T08:37:37.953Z",
+      "status": "Ongoing",
+      "description": "25년 2월 구매\n\n226v\n16gb 512gb\n\n시세대비 저렴하게 판매합니다.\n- 사유 : 숫자키2번만 타건시 약간 소리가 다른걸로 느껴져 감안해 판매합니다. \n\n네고는 정중히 사양합니다.",
+      "url": "https://www.daangn.com/kr/buy-sell/%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815-%ED%94%84%EB%A1%9C-14%EC%9D%B8%EC%B9%98-16gb-512gb-hhumns1ic8cq/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    },
+    {
+      "id": "wcanfprzdsy7",
+      "changeType": "price_drop",
+      "previousPrice": 1990000,
+      "price": 1890000,
+      "priceDropPercent": 5,
+      "city": "안양시",
+      "location": "호계동",
+      "regionPath": "경기도 안양시 동안구 호계동",
+      "title": "rtx5070 게이밍노트북 ASUS TUF Gaming A18 미개봉 새거 팔아요",
+      "modelHint": "rtx5070 게이밍노트북 ASUS TUF Gaming A18 미개봉 새거 팔아요",
+      "cpuHint": null,
+      "cpuBaselinePass": null,
+      "gpuHint": "rtx5070",
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "specConfidence": "needs_review",
+      "postedAt": "2026-12-17T14:15:30.238Z",
+      "boostedAt": "2026-12-17T14:15:30.236Z",
+      "status": "Ongoing",
+      "description": "ASUS TUF Gaming A18 RTX 5070 18인치 게이밍 노트북 미개봉 새제품 팔아요\n\n모델명은 FA808UP-S8017 입니다\n모델명으로 인터넷에 검색해보시면 자세히 나올거에요\n\n주요사양은\n- 제품명 : ASUS TUF Gaming A18\n- 모델명 : FA808UP-S8017\n- CPU : AMD Ryzen 7 260 (8코어 16스레드)\n- GPU : NVIDIA GeForce RTX 5070 8GB\n- 그래픽 최대 TGP : 115W\n- RAM : DDR5 16GB\n- SSD : PCIe 4.0 NVMe 512GB\n- 디스플레이 : 18인치 WUXGA (1920×1200)\n- 주사율 : 144Hz\n- 색재현율 : sRGB 100%\n- 배터리 : 90Wh\n- 무선통신 : Wi-Fi 6E / 블루투스\n- 색상 : 예거 그레이\n- 운영체제 : 프리도스 (윈도우 미포함)\n\nRTX 5070과 18인치 대화면을 탑재한 고성능 게이밍 노트북으로 고사양 게임, 영상 편집, 3D 그래픽 작업 및 멀티태스킹에 적합한 제품입니다.\n\n미개봉 새제품이며 직거래 시 박스 및 봉인 상태 확인 가능합니다.\n\n평촌트루엘파크 앞에서 거래하구요\n네고는 죄송합니다\n채팅주세요~",
+      "url": "https://www.daangn.com/kr/buy-sell/rtx5070-%EA%B2%8C%EC%9D%B4%EB%B0%8D%EB%85%B8%ED%8A%B8%EB%B6%81-asus-tuf-gaming-a18-%EB%AF%B8%EA%B0%9C%EB%B4%89-%EC%83%88%EA%B1%B0-%ED%8C%94%EC%95%84%EC%9A%94-wcanfprzdsy7/",
+      "favoriteCount": 0,
+      "chatCount": 0,
+      "sellerName": null,
+      "mannerTemperature": null
+    }
+  ]
 }
