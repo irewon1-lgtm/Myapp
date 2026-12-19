@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T22:12:12.091Z",
+  "generatedAt": "2026-12-19T22:30:28.861Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,29 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-%EC%83%89%EC%83%81-52bikda7g87f/",
+            "dbId": "1310444711",
+            "href": "/kr/buy-sell/lg-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%9E%99-%EC%83%89%EC%83%81-52bikda7g87f/",
+            "title": "LG 노트북 블랙 색상",
+            "content": "LG 브랜드의 깔끔한 블랙 색상 노트북이에요. 전용 노트북 가방과 충전 어댑터가 함께 구성되어 있어요. 가볍게 휴대하며 사용하기 좋은 구성이에요.\n상태 기스하나없이 잘관리됐습니다.",
+            "price": "50000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/4e34d04d-174f-4848-89a9-0561bcef6a0a.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-13T05:12:08.802Z",
+            "boostedAt": "2026-12-19T22:20:04.123Z",
+            "region": {
+              "name": "향촌동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 34.933719,
+                "longitude": 128.0992428
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-1-%EB%B8%94%EB%A3%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%AC%B4%EC%84%A0-%EB%A7%88%EC%9A%B0%EC%8A%A4-6janoy41epsx/",
             "dbId": "1314656909",
             "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-1-%EB%B8%94%EB%A3%A8-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%AC%B4%EC%84%A0-%EB%A7%88%EC%9A%B0%EC%8A%A4-6janoy41epsx/",
@@ -99,44 +122,17 @@
                 "longitude": 127.0985587
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-900x4c-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-t2wq6233tf8u/",
-            "dbId": "1293602213",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-900x4c-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-t2wq6233tf8u/",
-            "title": "삼성 900X4C 노트북 판매합니다.",
-            "content": "삼성 900X4C-A69 모델입니다. \n인텔 코어 i5 프로세서 \n8GB RAM을 탑재\nSSD 삼성128GB \n배터리도 1~2시간이상 사용가능합니다.\n무선인터넷도 5G 지원으로 유튜브나 동영상 시청도 원활 합니다.\n원도우11과 한글, MS오피스가 설치되어있어서 바로 사용가능합니다.\n키보드가 여러개가 눌러지지않아서 블루투스 키보드 함께드립니다. 터치패드는 정상 작동합니다.\n본체와 충전기, 그리고 블루투스 키보드까지 함께 드립니다.",
-            "price": "80000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202611/dc8b4719-4f2b-4393-8a3c-c0d45b6178bb.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-11-16T13:12:12.604Z",
-            "boostedAt": "2026-12-19T21:21:23.111Z",
-            "region": {
-              "name": "고덕제2동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.5781642,
-                "longitude": 127.2221763
-              },
-              {
-                "latitude": 37.5656096,
-                "longitude": 127.1608758
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-13T05:12:08.802Z\",\"boostedAt\":\"2026-12-19T22:20:04.123Z\",\"region\":{\"name\":\"향촌동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-19T22:10:45.005Z\",\"boostedAt\":\"2026-12-19T22:10:44.995Z\",\"region\":{\"name\":\"관양동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-19T20:18:32.036Z\",\"boostedAt\":\"2026-12-19T20:18:32.031Z\",\"region\":{\"name\":\"청산면\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-11-16T13:12:12.604Z\",\"boostedAt\":\"2026-12-19T21:21:23.111Z\",\"region\":{\"name\":\"고덕제2동\"},\"category\":null,\"contentCo",
-          "createdAt\":\"2026-12-09T23:00:16.567Z\",\"boostedAt\":\"2026-12-19T21:37:55.092Z\",\"region\":{\"name\":\"나운2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-17T05:10:32.312Z\",\"boostedAt\":\"2026-12-19T08:06:02.960Z\",\"region\":{\"name\":\"심곡본동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-09T23:00:16.567Z\",\"boostedAt\":\"2026-12-19T21:37:55.092Z\",\"region\":{\"name\":\"나운2동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":253,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"레노버 아이디어패드 1 블루 노트북+ 무선 마우스\",\"",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":255,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 노트북 블랙 색상\",\"description\":\"L",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -144,9 +140,9 @@
         ]
       }
     },
-    "searchUniqueListings": 1376,
-    "globalUniqueListings": 558,
-    "duplicateListingsRemoved": 818,
+    "searchUniqueListings": 1339,
+    "globalUniqueListings": 519,
+    "duplicateListingsRemoved": 820,
     "detailQueueStart": 2,
     "freshDetailTasks": 2,
     "backlogDetailTasks": 0,
@@ -158,10 +154,10 @@
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 558,
+    "postedAtResolvedFromSearch": 519,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 83650,
+    "scanDurationMs": 82885,
     "cities": [
       {
         "city": "군포시",
@@ -173,8 +169,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 289,
-        "durationMs": 12791
+        "uniqueListings": 290,
+        "durationMs": 13209
       },
       {
         "city": "의왕시",
@@ -189,8 +185,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 402,
-        "durationMs": 25885
+        "uniqueListings": 404,
+        "durationMs": 25531
       },
       {
         "city": "안양시",
@@ -207,8 +203,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 420,
-        "durationMs": 35496
+        "uniqueListings": 380,
+        "durationMs": 35593
       },
       {
         "city": "과천시",
@@ -220,7 +216,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 265,
-        "durationMs": 6633
+        "durationMs": 6805
       }
     ],
     "finalCandidateCount": 0,
@@ -229,7 +225,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 83656
+    "durationMs": 82890
   },
   "candidates": []
 }
