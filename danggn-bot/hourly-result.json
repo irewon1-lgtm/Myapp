@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T12:31:05.780Z",
+  "generatedAt": "2026-12-19T12:50:49.208Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,29 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%B6%81-15u50p-%ED%99%94%EC%9D%B4%ED%8A%B8-i7-%EC%A4%91%EA%B3%A0-i6aexc29iygq/",
+            "dbId": "1314543332",
+            "href": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%B6%81-15u50p-%ED%99%94%EC%9D%B4%ED%8A%B8-i7-%EC%A4%91%EA%B3%A0-i6aexc29iygq/",
+            "title": "LG 울트라북 15U50P 화이트 i7 중고",
+            "content": "인텔 11세대 i7 프로세서와 8GB 램을 탑재한 LG 울트라북이에요. 화이트 색상의 깔끔한 디자인에 전용 어댑터와 마우스가 함께 구성되어 있어요. 사무용이나 학습용으로 활용하기 좋은 사양이에요\n\n자세한건 사진참고해주세요",
+            "price": "150000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/882a359e-2879-41a8-9410-4e0827a5571e.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-19T12:48:19.639Z",
+            "boostedAt": "2026-12-19T12:48:19.637Z",
+            "region": {
+              "name": "두정동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 36.8380742,
+                "longitude": 127.1368696
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-i5-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-ryjogiad4vag/",
             "dbId": "1303728605",
             "href": "/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-i5-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%85%B8%ED%8A%B8%EB%B6%81-ryjogiad4vag/",
@@ -103,44 +126,17 @@
                 "longitude": 127.1119222
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%ED%94%8C%EB%A6%BD%EB%B6%81-13%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%99%80-s10-5g-1f888uvrwvqp/",
-            "dbId": "1314529226",
-            "href": "/kr/buy-sell/%ED%94%8C%EB%A6%BD%EB%B6%81-13%EC%9D%B8%EC%B9%98-%EB%85%B8%ED%8A%B8%EB%B6%81-%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%99%80-s10-5g-1f888uvrwvqp/",
-            "title": "플립북 13인치 노트북 그레이와 s10+5g",
-            "content": "깔끔한 디자인의 플립북 13인치 노트북이에요.\n노트북 본체와 충전기, 케이블 등 구성품이 함께 있어요.\n가볍게 휴대하며 사용하기 좋은 모델이에요.\n하자없고 s10 5g 256g 액정 파손제품도 같이드립니다 초기화되어있으니 연결해서 셋팅하시면 됩니다",
-            "price": "120000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/5625c87d-386d-413d-8fd6-0e9e899c9d93.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-19T12:25:25.777Z",
-            "boostedAt": "2026-12-19T12:25:25.777Z",
-            "region": {
-              "name": "별양동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.1934878,
-                "longitude": 126.86652
-              },
-              {
-                "latitude": 37.4267961,
-                "longitude": 126.9963431
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-19T12:48:19.639Z\",\"boostedAt\":\"2026-12-19T12:48:19.637Z\",\"region\":{\"name\":\"두정동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-02T09:30:17.151Z\",\"boostedAt\":\"2026-12-19T12:21:05.516Z\",\"region\":{\"name\":\"청계동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-19T12:22:37.452Z\",\"boostedAt\":\"2026-12-19T12:22:37.452Z\",\"region\":{\"name\":\"내유동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-19T12:25:25.777Z\",\"boostedAt\":\"2026-12-19T12:25:25.777Z\",\"region\":{\"name\":\"별양동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-19T12:01:28.949Z\",\"boostedAt\":\"2026-12-19T12:01:28.948Z\",\"region\":{\"name\":\"문산읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-19T12:02:54.553Z\",\"boostedAt\":\"2026-12-19T12:02:54.550Z\",\"region\":{\"name\":\"신암4동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-11-28T14:24:22.099Z\",\"boostedAt\":\"2026-12-19T12:39:09.936Z\",\"region\":{\"name\":\"목동\"},\"category\":null,\"contentCoord"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":260,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 그램 i5 화이트 노트북\",\"description",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":260,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"LG 울트라북 15U50P 화이트 i7 중고\",\"des",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -148,24 +144,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1297,
-    "globalUniqueListings": 509,
-    "duplicateListingsRemoved": 788,
-    "detailQueueStart": 7,
-    "freshDetailTasks": 7,
+    "searchUniqueListings": 1338,
+    "globalUniqueListings": 524,
+    "duplicateListingsRemoved": 814,
+    "detailQueueStart": 12,
+    "freshDetailTasks": 12,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 7,
-    "detailSucceeded": 7,
+    "detailRequestsExecuted": 12,
+    "detailSucceeded": 12,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 509,
+    "postedAtResolvedFromSearch": 524,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 1,
-    "scanDurationMs": 89060,
+    "scanDurationMs": 95900,
     "cities": [
       {
         "city": "군포시",
@@ -178,7 +174,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 290,
-        "durationMs": 12610
+        "durationMs": 12805
       },
       {
         "city": "의왕시",
@@ -193,8 +189,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 396,
-        "durationMs": 25562
+        "uniqueListings": 405,
+        "durationMs": 25937
       },
       {
         "city": "안양시",
@@ -211,8 +207,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 368,
-        "durationMs": 35650
+        "uniqueListings": 378,
+        "durationMs": 35680
       },
       {
         "city": "과천시",
@@ -223,8 +219,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 243,
-        "durationMs": 7055
+        "uniqueListings": 265,
+        "durationMs": 7202
       }
     ],
     "finalCandidateCount": 1,
@@ -233,39 +229,39 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 89066
+    "durationMs": 95906
   },
   "candidates": [
     {
-      "id": "enhhnnyms5sg",
+      "id": "gqb2nk1yjv84",
       "changeType": "new",
       "previousPrice": null,
-      "price": 2190000,
+      "price": 2200000,
       "priceDropPercent": null,
       "city": "안양시",
-      "location": "호계3동",
-      "regionPath": "경기도 안양시 동안구 호계3동",
-      "title": "맥북 에어 M5 15인치 미개봉",
-      "modelHint": "맥북 에어 M5 15인치 미개봉",
+      "location": "관양동",
+      "regionPath": "경기도 안양시 동안구 관양동",
+      "title": "맥북 에어 13 M5 16GB 1TB 실버 미개봉",
+      "modelHint": "맥북 에어 13 M5 16GB 1TB 실버 미개봉",
       "cpuHint": null,
       "cpuBaselinePass": null,
       "gpuHint": null,
       "vramGB": null,
       "ramGB": 16,
-      "ambiguousMemoryGB": null,
+      "ambiguousMemoryGB": 16,
       "hardwareReviewStatus": "CHECK_MEMORY_GPU",
       "ramEvidence": "16GB 메모리",
       "vramEvidence": null,
-      "ambiguousMemoryEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
       "storageGB": null,
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "specConfidence": "needs_review",
-      "postedAt": "2026-12-19T12:21:23.446Z",
-      "boostedAt": "2026-12-19T12:21:23.441Z",
+      "postedAt": "2026-12-19T12:33:21.601Z",
+      "boostedAt": "2026-12-19T12:33:21.599Z",
       "status": "Ongoing",
-      "description": "최신형 맥북 에어 M5 15인치 미개봉 새 제품입니다. 16GB 메모리에 저장공간은 512GB입니다.",
-      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-m5-15%EC%9D%B8%EC%B9%98-%EB%AF%B8%EA%B0%9C%EB%B4%89-enhhnnyms5sg/",
+      "description": "애플 맥북 에어 13 모델이에요. 미개봉입니다.\nM5 칩 (10c/10gpu) 16GB 메모리, 1TB 사양입니다.",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-13-m5-16gb-1tb-%EC%8B%A4%EB%B2%84-%EB%AF%B8%EA%B0%9C%EB%B4%89-gqb2nk1yjv84/",
       "favoriteCount": 0,
       "chatCount": 0,
       "sellerName": null,
