@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:50:52.629582Z",
+  "updatedAt": "2026-12-19T15:12:08.362648Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20154,10 +20154,10 @@
     },
     "t58i67dw7zth": {
       "id": "t58i67dw7zth",
-      "title": "삼성 아티브북 9 라이트 2대 (액정 파손)",
-      "price": 100000,
-      "previousPrice": null,
-      "changeType": "new",
+      "title": "삼성 아티브북 9 라이트 NT905S3G-K1WD (화이트 모델, 액정 파손)",
+      "price": 21000,
+      "previousPrice": 25000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "평촌동",
       "cpuHint": null,
@@ -20173,9 +20173,9 @@
       "llmCapability": "SPEC_CHECK_REQUIRED",
       "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
       "postedAt": "2026-12-05T07:24:38.774Z",
-      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%95%84%ED%8B%B0%EB%B8%8C%EB%B6%81-9-%EB%9D%BC%EC%9D%B4%ED%8A%B8-2%EB%8C%80-%EC%95%A1%EC%A0%95-%ED%8C%8C%EC%86%90-t58i67dw7zth/",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%95%84%ED%8B%B0%EB%B8%8C%EB%B6%81-9-%EB%9D%BC%EC%9D%B4%ED%8A%B8-nt905s3g-k1wd-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%AA%A8%EB%8D%B8-%EC%95%A1%EC%A0%95-%ED%8C%8C%EC%86%90-t58i67dw7zth/",
       "firstAlertedAt": "2026-12-05T07:29:20.118389Z",
-      "lastCandidateAt": "2026-12-05T07:29:20.118389Z"
+      "lastCandidateAt": "2026-12-19T15:12:08.362648Z"
     },
     "zuxh6jscxumm": {
       "id": "zuxh6jscxumm",
@@ -24955,9 +24955,9 @@
     "j1ukmvy33uno": {
       "id": "j1ukmvy33uno",
       "title": "삼성 아티브북 9 라이트 NT905S3G-KSQB (블랙 모델, 액정 파손)",
-      "price": 36000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 21000,
+      "previousPrice": 36000,
+      "changeType": "price_drop",
       "city": "안양시",
       "location": "평촌동",
       "cpuHint": null,
@@ -24975,7 +24975,7 @@
       "postedAt": "2026-12-14T14:42:22.054Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EC%95%84%ED%8B%B0%EB%B8%8C%EB%B6%81-9-%EB%9D%BC%EC%9D%B4%ED%8A%B8-nt905s3g-ksqb-%EB%B8%94%EB%9E%99-%EB%AA%A8%EB%8D%B8-%EC%95%A1%EC%A0%95-%ED%8C%8C%EC%86%90-j1ukmvy33uno/",
       "firstAlertedAt": "2026-12-14T14:52:47.803043Z",
-      "lastCandidateAt": "2026-12-14T14:52:47.803043Z"
+      "lastCandidateAt": "2026-12-19T15:12:08.362648Z"
     },
     "a24qy33659qq": {
       "id": "a24qy33659qq",
@@ -27251,6 +27251,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/lg-%EA%B7%B8%EB%9E%A8-15%EC%9D%B8%EC%B9%98-15z90r-i5-13%EC%84%B8%EB%8C%80-16gb-512gb-u28onty8q2ej/",
       "firstAlertedAt": "2026-12-19T13:51:03.238917Z",
       "lastCandidateAt": "2026-12-19T13:51:03.238917Z"
+    },
+    "zb5i7ir36dgr": {
+      "id": "zb5i7ir36dgr",
+      "title": "레이저 블레이드 14 게이밍 노트북 RTX 3070 / 라이젠 9 / 풀박스",
+      "price": 1690000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양1동",
+      "cpuHint": "Ryzen 9 5900HX",
+      "gpuHint": "RTX 3070",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM : 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 1024,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-19T14:55:56.569Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A0%88%EC%9D%B4%EC%A0%80-%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C-14-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-rtx-3070-%EB%9D%BC%EC%9D%B4%EC%A0%A0-9-%ED%92%80%EB%B0%95%EC%8A%A4-zb5i7ir36dgr/",
+      "firstAlertedAt": "2026-12-19T15:12:08.362648Z",
+      "lastCandidateAt": "2026-12-19T15:12:08.362648Z"
     }
   }
 }
