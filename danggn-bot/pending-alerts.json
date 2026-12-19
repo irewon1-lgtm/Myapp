@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T12:50:49.276184Z",
+  "updatedAt": "2026-12-19T13:12:49.031126Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -17630,9 +17630,9 @@
     "2pjnapp9e7n4": {
       "id": "2pjnapp9e7n4",
       "title": "2018 맥북프로 13 터치바 i5 16GB 256GB 판매합니다",
-      "price": 500000,
-      "previousPrice": null,
-      "changeType": "new",
+      "price": 350000,
+      "previousPrice": 400000,
+      "changeType": "price_drop",
       "city": "군포시",
       "location": "산본2동",
       "cpuHint": null,
@@ -17650,7 +17650,7 @@
       "postedAt": "2026-11-09T13:27:38.493Z",
       "url": "https://www.daangn.com/kr/buy-sell/2018-%EB%A7%A5%EB%B6%81%ED%94%84%EB%A1%9C-13-%ED%84%B0%EC%B9%98%EB%B0%94-i5-16gb-256gb-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-2pjnapp9e7n4/",
       "firstAlertedAt": "2026-11-09T14:02:37.790266Z",
-      "lastCandidateAt": "2026-11-09T14:02:37.790266Z"
+      "lastCandidateAt": "2026-12-19T13:12:49.031126Z"
     },
     "825fbm65hgze": {
       "id": "825fbm65hgze",
@@ -27176,6 +27176,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-13-m5-16gb-1tb-%EC%8B%A4%EB%B2%84-%EB%AF%B8%EA%B0%9C%EB%B4%89-gqb2nk1yjv84/",
       "firstAlertedAt": "2026-12-19T12:50:49.276184Z",
       "lastCandidateAt": "2026-12-19T12:50:49.276184Z"
+    },
+    "14vqzw2ofhwm": {
+      "id": "14vqzw2ofhwm",
+      "title": "애플 맥북 에어 실버 i5 8GB",
+      "price": 180000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양6동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 128,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "(128GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-19T13:10:10.298Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-%EC%8B%A4%EB%B2%84-i5-8gb-14vqzw2ofhwm/",
+      "firstAlertedAt": "2026-12-19T13:12:49.031126Z",
+      "lastCandidateAt": "2026-12-19T13:12:49.031126Z"
     }
   }
 }
