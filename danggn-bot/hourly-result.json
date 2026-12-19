@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T18:50:43.575Z",
+  "generatedAt": "2026-12-19T19:13:38.625Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -16,7 +16,9 @@
   "health": {
     "status": "ok",
     "stateCommitted": true,
-    "warnings": []
+    "warnings": [
+      "안양시: detail failed easu6y23g627: Error: HTTP 404 Not Found"
+    ]
   },
   "rules": {
     "newnessField": "postedAt",
@@ -55,6 +57,56 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/gram-16-rkbr7a87xe21/",
+            "dbId": "1314647410",
+            "href": "/kr/buy-sell/gram-16-rkbr7a87xe21/",
+            "title": "GRAM 16",
+            "content": "자세한건 두번째 사진참조해주세요",
+            "price": "1000000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17977070656890da3af79b1bc29183b8963c6b640f6b01dc1c08a17320415ea2c742da3136bd50.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-19T19:05:35.047Z",
+            "boostedAt": "2026-12-19T19:05:35.047Z",
+            "region": {
+              "name": "송암동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 34.8046497,
+                "longitude": 126.3785284
+              },
+              {
+                "latitude": 35.1073498,
+                "longitude": 126.874812
+              }
+            ]
+          },
+          {
+            "id": "/kr/buy-sell/%EC%B4%88%EA%B2%BD%EB%9F%89-%EA%B0%80%EC%84%B1%EB%B9%84-%EC%84%9C%EB%B8%8C%EB%85%B8%ED%8A%B8%EB%B6%81-asus-x205ta-c1ce2uqzm8zw/",
+            "dbId": "1314647383",
+            "href": "/kr/buy-sell/%EC%B4%88%EA%B2%BD%EB%9F%89-%EA%B0%80%EC%84%B1%EB%B9%84-%EC%84%9C%EB%B8%8C%EB%85%B8%ED%8A%B8%EB%B6%81-asus-x205ta-c1ce2uqzm8zw/",
+            "title": "초경량 가성비 서브노트북 ASUS X205TA",
+            "content": "초경량 가성비 서브노트북 ASUS EeeBook X205TA-BING-FD027BS 판매합니다.\n\n가볍고 휴대하기 좋은 11.6인치 초경량 노트북입니다. 웹서핑, 영상 시청, 간단한 문서 작성용 서브 노트북으로 적합합니다.\n키보드 하단에 작은 스티커가 몇개 붙어 있습니다. (사진 참고)\n\n​모델명: ASUS EeeBook X205TA-BING-FD027BS\n​제조년월: 2015년 2월\n​색상 / 무게: 골드 / 약 980g (1kg 미만 초경량)\n​사양: 인텔 아톰 / 램 2GB / 저장공간 32GB\n​구성품: 본체, 전용 충전기\n\n​제품 상태: ​액정, 키보드, 터치패드, 와이파이, 스피커 모두 정상 작동합니다. 다만 충전선 꽂은 채로 사용하셔야 합니다.\n약간의 생활감은 있을 수 있지만 깨끗하게 관리된 편으로 눈에 띄는 하자는 없으며 배터리 외의 모든 기능은 완벽하게 정상입니다.\n\n​초기화 완료해서 보내드립니다. 받아서 바로 초기 설정 후 사용하시면 됩니다.\n별도 문의 없으시면 바로 결제해주시면 됩니다.",
+            "price": "70000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/af9f5eea-14c9-4dcb-9463-4e3e7c2b1515.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-19T19:04:59.873Z",
+            "boostedAt": "2026-12-19T19:04:59.869Z",
+            "region": {
+              "name": "목동동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.7334107,
+                "longitude": 126.7361726
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-%EC%9D%B8%ED%85%94-i3-%EB%B0%94%EB%A1%9C%EA%B5%AC%EB%A7%A4%EA%B0%80%EB%8A%A5-73bds73agv85/",
             "dbId": "1314643712",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%ED%99%94%EC%9D%B4%ED%8A%B8-%EC%9D%B8%ED%85%94-i3-%EB%B0%94%EB%A1%9C%EA%B5%AC%EB%A7%A4%EA%B0%80%EB%8A%A5-73bds73agv85/",
@@ -80,67 +132,17 @@
                 "longitude": 127.5018606
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%B4%88%EA%B2%BD%EB%9F%89-nt910s3l-rczrf6hd2xdi/",
-            "dbId": "1202585300",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%B4%88%EA%B2%BD%EB%9F%89-nt910s3l-rczrf6hd2xdi/",
-            "title": "삼성노트북 초경량  NT910S3L",
-            "content": "삼성 노트북 판매해요 마지막할인!\n문서 작업이나 인터넷 서핑 등 가볍게 사용\n그램으로 갈아타면서 몇년간 사용 안했고 \n하자는 사진 찍힘부분 제외 없고 기능 다 정상\n가성비 좋은 노트북 찾으시는 분들께 추천드려요\n\n초기화법을 잘 모르겠어서 잠금 비번 알려드릴게요!",
-            "price": "90000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202607/1783357322152e85a0fab5ae066fab17fb43f76cbffb2a66f7117e53b8f10224f59925c2af52b0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-07-06T17:06:40.148Z",
-            "boostedAt": "2026-12-19T18:28:40.265Z",
-            "region": {
-              "name": "영통동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.2635336,
-                "longitude": 127.0807379
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%A3%A8-%EC%83%89%EC%83%81-sc1b84x1rwxr/",
-            "dbId": "1314642159",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EB%B8%94%EB%A3%A8-%EC%83%89%EC%83%81-sc1b84x1rwxr/",
-            "title": "삼성 노트북 블루 색상",
-            "content": "삼성 브랜드의 블루 색상 노트북이에요. 기본적인 사무용이나 영상 시청용으로 활용하기 좋아요. 구성품은 본체 단품이에요. 가볍게 사용하기 좋은 모델이에요.",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/486ea2b7-60ca-4409-958b-21c0dafae725.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-19T17:46:40.071Z",
-            "boostedAt": "2026-12-19T17:46:40.071Z",
-            "region": {
-              "name": "송천2동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 35.8661569,
-                "longitude": 127.1272402
-              },
-              {
-                "latitude": 35.8340661,
-                "longitude": 127.1155939
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-19T19:05:35.047Z\",\"boostedAt\":\"2026-12-19T19:05:35.047Z\",\"region\":{\"name\":\"송암동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-19T19:04:59.873Z\",\"boostedAt\":\"2026-12-19T19:04:59.869Z\",\"region\":{\"name\":\"목동동\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-19T18:06:57.824Z\",\"boostedAt\":\"2026-12-19T18:06:57.822Z\",\"region\":{\"name\":\"용암동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-07-06T17:06:40.148Z\",\"boostedAt\":\"2026-12-19T18:28:40.265Z\",\"region\":{\"name\":\"영통동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-19T17:46:40.071Z\",\"boostedAt\":\"2026-12-19T17:46:40.071Z\",\"region\":{\"name\":\"송천2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-19T12:02:54.553Z\",\"boostedAt\":\"2026-12-19T12:02:54.550Z\",\"region\":{\"name\":\"신암4동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-19T16:59:31.623Z\",\"boostedAt\":\"2026-12-19T16:59:31.623Z\",\"region\":{\"name\":\"용현5동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-07-06T17:06:40.148Z\",\"boostedAt\":\"2026-12-19T18:28:40.265Z\",\"region\":{\"name\":\"영통동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":253,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 화이트 인텔 i3 바로구매가능\",\"desc",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":255,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"GRAM 16\",\"description\":\"자세한건 두",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -148,24 +150,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1318,
-    "globalUniqueListings": 518,
-    "duplicateListingsRemoved": 800,
-    "detailQueueStart": 1,
-    "freshDetailTasks": 1,
+    "searchUniqueListings": 1332,
+    "globalUniqueListings": 519,
+    "duplicateListingsRemoved": 813,
+    "detailQueueStart": 3,
+    "freshDetailTasks": 3,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 1,
-    "detailSucceeded": 1,
-    "detailFailed": 0,
-    "detail404": 0,
+    "detailRequestsExecuted": 3,
+    "detailSucceeded": 2,
+    "detailFailed": 1,
+    "detail404": 1,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 518,
+    "postedAtResolvedFromSearch": 519,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 81037,
+    "scanDurationMs": 81509,
     "cities": [
       {
         "city": "군포시",
@@ -177,8 +179,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 293,
-        "durationMs": 12460
+        "uniqueListings": 291,
+        "durationMs": 12000
       },
       {
         "city": "의왕시",
@@ -193,8 +195,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 400,
-        "durationMs": 25797
+        "uniqueListings": 394,
+        "durationMs": 25420
       },
       {
         "city": "안양시",
@@ -211,8 +213,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 381,
-        "durationMs": 35483
+        "uniqueListings": 382,
+        "durationMs": 34817
       },
       {
         "city": "과천시",
@@ -223,8 +225,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 244,
-        "durationMs": 6489
+        "uniqueListings": 265,
+        "durationMs": 6398
       }
     ],
     "finalCandidateCount": 0,
@@ -233,7 +235,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 81042
+    "durationMs": 81516
   },
   "candidates": []
 }
