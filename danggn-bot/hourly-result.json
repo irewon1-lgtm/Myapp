@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T02:51:05.920Z",
+  "generatedAt": "2026-12-19T03:16:10.825Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,84 +55,92 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
-            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-330-%ED%99%94%EC%9D%B4%ED%8A%B8-i5-%EB%85%B8%ED%8A%B8%EB%B6%81-t1hotntmihw5/",
-            "dbId": "1314125577",
-            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-330-%ED%99%94%EC%9D%B4%ED%8A%B8-i5-%EB%85%B8%ED%8A%B8%EB%B6%81-t1hotntmihw5/",
-            "title": "레노버 아이디어패드 330 화이트 i5 노트북",
-            "content": "레노버 아이디어패드 330 모델이에요. 인텔 i5-8250U 프로세서와 20GB RAM이 탑재되어 있어요. SSD 466GB와 HDD 466GB로 저장 공간도 넉넉해요. 전용 충전 어댑터도 함께 드려요. 사무용이나 학습용으로 활용하기 좋아요.\n\n\n전자제품 깨끗히 써서 연식대비 엄청 깨끗함\n필요정보는 사진에 다 올렸음\n배터리 충전기 포함",
-            "price": "200000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797646165084a513c7162380d543256598e76146bca9ba7c29173ebac01657d9f826f2ce3b780.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%9D%BC%EC%9D%B4%EC%A0%A05-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-jbevjdgc973g/",
+            "dbId": "1314158636",
+            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EB%9D%BC%EC%9D%B4%EC%A0%A05-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%A4%EB%B2%84-jbevjdgc973g/",
+            "title": "레노버 라이젠5 노트북 실버",
+            "content": "집에서 동영상 강의용으로 사용했는데 잘 안써서 판매 합니다 \n\n전체적으로 생활사용감 정도 말고는 깨지거나 작동안되고나 하는 하자는 없습니다\n\n설명: AMD Ryzen 5 5625U 프로세서와 8GB RAM을 탑재한 레노버 노트북이에요. 깔끔한 실버 색상에 라데온 그래픽이 포함되어 있어요. 가벼운 작업이나 학습용으로 활용하기 좋아요.",
+            "price": "340000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/1797649683897cf7afca8d2923d6b8da9ac48e16de6a43108cddc3a9d2d07d7345dec7f5413610.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-19T02:18:19.674Z",
-            "boostedAt": "2026-12-19T02:18:19.672Z",
+            "isInstantBuyAvailable": false,
+            "createdAt": "2026-12-19T03:08:56.244Z",
+            "boostedAt": "2026-12-19T03:08:56.244Z",
             "region": {
-              "name": "정자동"
+              "name": "포일동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 37.2920264,
-                "longitude": 126.9947146
+                "latitude": 37.39665,
+                "longitude": 126.990974
+              },
+              {
+                "latitude": 37.6013492,
+                "longitude": 127.1588814
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-i5-%EB%85%B8%ED%8A%B8%EB%B6%81-h2wxddi97pj2/",
-            "dbId": "1312442990",
-            "href": "/kr/buy-sell/%EB%A0%88%EB%85%B8%EB%B2%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%ED%8C%A8%EB%93%9C-i5-%EB%85%B8%ED%8A%B8%EB%B6%81-h2wxddi97pj2/",
-            "title": "레노버 아이디어패드(i5) 노트북",
-            "content": "작동/상태 양호합니다.\n인터넷 검색,유튜브 시청 등 간단하게 사용하기 적합\n배터리 수율이 정상적이지 전원 연결 사용 권장\n\n-레노버 아이디어패드 120S-14IAP)/슬림형\n-윈도우10/35.56cm(14인치)/1.44kg\n-레노버 정품 전원잭/-마우스",
-            "price": "88000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/0888cea4-2387-475b-97b8-f427b533142b.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BCpc-15n365-%EC%8B%A4%EB%B2%84-t6to1vcyd4ox/",
+            "dbId": "1314150739",
+            "href": "/kr/buy-sell/lg-%EC%9A%B8%ED%8A%B8%EB%9D%BCpc-15n365-%EC%8B%A4%EB%B2%84-t6to1vcyd4ox/",
+            "title": "LG 울트라PC 15N365 실버",
+            "content": "사용감 있으나 상태 깨끗하고 좋아요 \n15,6인치 입니다 \n가벼워서 휴대하기 좋아요 \n속도 잘 돌아갑니다 \n한게임 유튜브 시청 원활 합니다 \n전기능. 정상작동 합니다 \n밧데리 상태 좋아요 약2시간 이상사용 가능합니다 \nwindows 11pro 64bit 정품 인증 완료 하였습니다 \nIntel Core i5 프로세서\n 8GB RAM을 탑재한 LG 노트북이에요. \n삼성 ssd 120gb 저장 공간\n. 깔끔한 실버 색상으로 사무용이나 학습용으로 활용하기 좋아요.\n노트북 본체와 전원 아답타 가방 유선 마우스 드리겠습니다 ",
+            "price": "120000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/79c98b37-dc95-46cb-990d-f079b53d5f7b.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-16T05:58:27.735Z",
-            "boostedAt": "2026-12-19T02:38:34.965Z",
+            "createdAt": "2026-12-19T02:56:42.645Z",
+            "boostedAt": "2026-12-19T02:56:42.644Z",
             "region": {
-              "name": "북삼읍"
+              "name": "화곡제1동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 36.0680916,
-                "longitude": 128.3381421
+                "latitude": 37.5556126,
+                "longitude": 126.8523567
+              },
+              {
+                "latitude": 37.5487584,
+                "longitude": 126.849135
               }
             ]
           },
           {
-            "id": "/kr/buy-sell/lg-i5-3210m-%EB%B8%94%EB%9E%99-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%82%AC%EB%AC%B4-%ED%95%99%EC%8A%B5-%EC%9C%A0%ED%8A%9C%EB%B8%8C%EB%8F%99%EC%98%81%EC%83%81-%EC%8B%9C%EC%B2%AD-sq5akszp1zz4/",
-            "dbId": "1312928012",
-            "href": "/kr/buy-sell/lg-i5-3210m-%EB%B8%94%EB%9E%99-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%82%AC%EB%AC%B4-%ED%95%99%EC%8A%B5-%EC%9C%A0%ED%8A%9C%EB%B8%8C%EB%8F%99%EC%98%81%EC%83%81-%EC%8B%9C%EC%B2%AD-sq5akszp1zz4/",
-            "title": "LG  i5 3210m 블랙 노트북 사무 학습 유튜브동영상 시청",
-            "content": "Intel Core i5-3210M CPU와 8.0GB DDR3 램을 탑재한 LG XNOTE 노트북이에요. 120GB SSD가 장착되어 있어 기본적인 작업에 활용하기 좋아요. 깔끔한 블랙 색상으로 사무용이나 학습 유튜브시청용으로 적합해요.\ni5 라 부팅속도 빠르고 버버김 없이 속도 빨라요\n윈도우10 한글 엑셀 파워포인트 설치완료\n내장 스피커 장착 소리 잘나와요\n무선랜카드 장착 무선 와이파이 잘됩니다\n내부 액정 깨끗하고 화질좋아요\n베터리 상태좋고 아답터 드립니다\n바로 사용 가능 직거래 택배 다 가능해요",
-            "price": "100000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/89733999-d876-4ca3-8454-c63c2167a67b.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt900s5a-%EB%A1%9C%EC%A6%88%EA%B3%A8%EB%93%9C-sg2h6ptinind/",
+            "dbId": "1312267228",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt900s5a-%EB%A1%9C%EC%A6%88%EA%B3%A8%EB%93%9C-sg2h6ptinind/",
+            "title": "삼성 노트북 NT900S5A 로즈골드",
+            "content": "삼성 노트북 NT900S5A 모델이에요. Intel Core i5 프로세서와 128GB SSD를 탑재하고 있어요. 충전 어댑터가 함께 구성되어 있어요. 가볍게 휴대하며 사용하기 좋아요.\n컴맹이라 al가작성한대로 올렸구요 틀린점도 있을수 있으니 잘검토하시고 구매하세요  가방도 드립니다",
+            "price": "135000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/b5df19b4-2e2a-4cd9-979c-ed1147406b82.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
             "status": "Ongoing",
             "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-17T02:19:22.442Z",
-            "boostedAt": "2026-12-19T02:34:48.909Z",
+            "createdAt": "2026-12-16T01:12:46.113Z",
+            "boostedAt": "2026-12-19T03:10:32.612Z",
             "region": {
-              "name": "동변동"
+              "name": "일산1동"
             },
             "category": null,
             "contentCoordinates": [
               {
-                "latitude": 35.9233943,
-                "longitude": 128.6010374
+                "latitude": 37.6863086,
+                "longitude": 126.7681087
               }
             ]
           }
         ],
         "dateFieldSnippets": [
-          "createdAt\":\"2026-12-19T02:18:19.674Z\",\"boostedAt\":\"2026-12-19T02:18:19.672Z\",\"region\":{\"name\":\"정자동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-16T05:58:27.735Z\",\"boostedAt\":\"2026-12-19T02:38:34.965Z\",\"region\":{\"name\":\"북삼읍\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-17T02:19:22.442Z\",\"boostedAt\":\"2026-12-19T02:34:48.909Z\",\"region\":{\"name\":\"동변동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-19T02:35:49.308Z\",\"boostedAt\":\"2026-12-19T02:35:49.306Z\",\"region\":{\"name\":\"사수동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-17T02:06:30.631Z\",\"boostedAt\":\"2026-12-19T02:21:52.986Z\",\"region\":{\"name\":\"망정동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-19T03:08:56.244Z\",\"boostedAt\":\"2026-12-19T03:08:56.244Z\",\"region\":{\"name\":\"포일동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-19T02:56:42.645Z\",\"boostedAt\":\"2026-12-19T02:56:42.644Z\",\"region\":{\"name\":\"화곡제1동\"},\"category\":null,\"contentCo",
+          "createdAt\":\"2026-12-16T01:12:46.113Z\",\"boostedAt\":\"2026-12-19T03:10:32.612Z\",\"region\":{\"name\":\"일산1동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-09-13T08:17:09.727Z\",\"boostedAt\":\"2026-12-19T02:52:16.642Z\",\"region\":{\"name\":\"안성2동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-19T02:51:26.513Z\",\"boostedAt\":\"2026-12-19T02:51:26.513Z\",\"region\":{\"name\":\"화곡제1동\"},\"category\":null,\"contentCo"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":52,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"레노버 아이디어패드 330 화이트 i5 노트북\",\"des",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"레노버 라이젠5 노트북 실버\",\"description\"",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -140,24 +148,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1233,
-    "globalUniqueListings": 516,
-    "duplicateListingsRemoved": 717,
-    "detailQueueStart": 7,
-    "freshDetailTasks": 7,
+    "searchUniqueListings": 1291,
+    "globalUniqueListings": 502,
+    "duplicateListingsRemoved": 789,
+    "detailQueueStart": 16,
+    "freshDetailTasks": 16,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 7,
-    "detailSucceeded": 7,
+    "detailRequestsExecuted": 16,
+    "detailSucceeded": 16,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 516,
+    "postedAtResolvedFromSearch": 502,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 88793,
+    "scanDurationMs": 98335,
     "cities": [
       {
         "city": "군포시",
@@ -169,8 +177,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 256,
-        "durationMs": 12740
+        "uniqueListings": 290,
+        "durationMs": 12069
       },
       {
         "city": "의왕시",
@@ -185,8 +193,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 398,
-        "durationMs": 25796
+        "uniqueListings": 399,
+        "durationMs": 25959
       },
       {
         "city": "안양시",
@@ -203,8 +211,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 364,
-        "durationMs": 35611
+        "uniqueListings": 361,
+        "durationMs": 35072
       },
       {
         "city": "과천시",
@@ -215,8 +223,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 215,
-        "durationMs": 6785
+        "uniqueListings": 241,
+        "durationMs": 6407
       }
     ],
     "finalCandidateCount": 0,
@@ -225,7 +233,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 88797
+    "durationMs": 98342
   },
   "candidates": []
 }
