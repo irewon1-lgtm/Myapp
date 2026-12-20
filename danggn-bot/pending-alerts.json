@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:50:48.454240Z",
+  "updatedAt": "2026-12-20T13:14:34.851387Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -27551,6 +27551,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-15%EC%9D%B8%EC%B9%98-%EC%8A%A4%EC%B9%B4%EC%9D%B4-%EB%B8%94%EB%A3%A8-m5-16gb-512gb-%EB%AF%B8%EC%82%AC%EC%9A%A9-%EC%83%88%EC%83%81%ED%92%88-43gmxqk31oa4/",
       "firstAlertedAt": "2026-12-20T12:17:55.461850Z",
       "lastCandidateAt": "2026-12-20T12:17:55.461850Z"
+    },
+    "gg9ncf1m9qog": {
+      "id": "gg9ncf1m9qog",
+      "title": "에이수스 TUF Gaming A14 그레이",
+      "price": 1800000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "군포2동",
+      "cpuHint": null,
+      "gpuHint": "rtx5060",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 32,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 램",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "32gb",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-20T12:53:04.536Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%97%90%EC%9D%B4%EC%88%98%EC%8A%A4-tuf-gaming-a14-%EA%B7%B8%EB%A0%88%EC%9D%B4-gg9ncf1m9qog/",
+      "firstAlertedAt": "2026-12-20T13:14:34.851387Z",
+      "lastCandidateAt": "2026-12-20T13:14:34.851387Z"
     }
   }
 }
