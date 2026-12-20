@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T11:51:01.421510Z",
+  "updatedAt": "2026-12-20T12:17:55.461850Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -27526,6 +27526,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%AF%B8%EC%82%AC%EC%9A%A9-%EB%8D%B8-precision-7780-%EA%B3%A0%EC%84%B1%EB%8A%A5-%EB%85%B8%ED%8A%B8%EB%B6%81-9nxvjbrqbb1t/",
       "firstAlertedAt": "2026-12-20T11:12:22.245034Z",
       "lastCandidateAt": "2026-12-20T11:12:22.245034Z"
+    },
+    "43gmxqk31oa4": {
+      "id": "43gmxqk31oa4",
+      "title": "애플 맥북 에어 15인치 스카이 블루 M5 16GB 512GB (미사용 새상품)",
+      "price": 1850000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "안양동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": 512,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-20T11:52:54.430Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%EC%97%90%EC%96%B4-15%EC%9D%B8%EC%B9%98-%EC%8A%A4%EC%B9%B4%EC%9D%B4-%EB%B8%94%EB%A3%A8-m5-16gb-512gb-%EB%AF%B8%EC%82%AC%EC%9A%A9-%EC%83%88%EC%83%81%ED%92%88-43gmxqk31oa4/",
+      "firstAlertedAt": "2026-12-20T12:17:55.461850Z",
+      "lastCandidateAt": "2026-12-20T12:17:55.461850Z"
     }
   }
 }
