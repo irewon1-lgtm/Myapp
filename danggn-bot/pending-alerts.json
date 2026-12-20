@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T07:30:52.871423Z",
+  "updatedAt": "2026-12-20T07:51:05.173734Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -26955,8 +26955,8 @@
     "hbvw8wxbgutp": {
       "id": "hbvw8wxbgutp",
       "title": "삼성 갤럭시북5 Pro 360 그라파이트",
-      "price": 1600000,
-      "previousPrice": 1650000,
+      "price": 1500000,
+      "previousPrice": 1600000,
       "changeType": "price_drop",
       "city": "과천시",
       "location": "문원동",
@@ -26975,7 +26975,7 @@
       "postedAt": "2026-12-19T07:39:40.362Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%815-pro-360-%EA%B7%B8%EB%9D%BC%ED%8C%8C%EC%9D%B4%ED%8A%B8-hbvw8wxbgutp/",
       "firstAlertedAt": "2026-12-19T07:51:03.621589Z",
-      "lastCandidateAt": "2026-12-20T03:16:52.648238Z"
+      "lastCandidateAt": "2026-12-20T07:51:05.173734Z"
     },
     "vrcxmkwknn34": {
       "id": "vrcxmkwknn34",
@@ -27451,6 +27451,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/msi-stealth-17-studio-a13vh-4080-32gb-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-cunfqk1obd3z/",
       "firstAlertedAt": "2026-12-20T07:15:44.398829Z",
       "lastCandidateAt": "2026-12-20T07:15:44.398829Z"
+    },
+    "fwd35h13jnpa": {
+      "id": "fwd35h13jnpa",
+      "title": "삼성 갤럭시북프로5 16인치 교환희망합니다.",
+      "price": 1200000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "군포시",
+      "location": "산본1동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "RAM 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 256,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-20T07:48:35.563Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81%ED%94%84%EB%A1%9C5-16%EC%9D%B8%EC%B9%98-%EA%B5%90%ED%99%98%ED%9D%AC%EB%A7%9D%ED%95%A9%EB%8B%88%EB%8B%A4-fwd35h13jnpa/",
+      "firstAlertedAt": "2026-12-20T07:51:05.173734Z",
+      "lastCandidateAt": "2026-12-20T07:51:05.173734Z"
     }
   }
 }
