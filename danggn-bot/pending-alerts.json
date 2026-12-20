@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T10:50:40.413637Z",
+  "updatedAt": "2026-12-20T11:12:22.245034Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -27501,6 +27501,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/asus-rog-ga401qm-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-p3cejfe95x9y/",
       "firstAlertedAt": "2026-12-20T08:16:55.919205Z",
       "lastCandidateAt": "2026-12-20T08:16:55.919205Z"
+    },
+    "9nxvjbrqbb1t": {
+      "id": "9nxvjbrqbb1t",
+      "title": "(미사용)델 Precision 7780 고성능 노트북",
+      "price": 3600000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "평안동",
+      "cpuHint": null,
+      "gpuHint": "RTX 3500 Ada",
+      "vramGB": null,
+      "ramGB": 32,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "PASS_RAM",
+      "ramEvidence": "32GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": 512,
+      "llmCapability": "WORK_DEV_RAM32",
+      "llmReason": "RAM 32GB 이상 확정 후보",
+      "postedAt": "2026-12-20T11:01:50.059Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%AF%B8%EC%82%AC%EC%9A%A9-%EB%8D%B8-precision-7780-%EA%B3%A0%EC%84%B1%EB%8A%A5-%EB%85%B8%ED%8A%B8%EB%B6%81-9nxvjbrqbb1t/",
+      "firstAlertedAt": "2026-12-20T11:12:22.245034Z",
+      "lastCandidateAt": "2026-12-20T11:12:22.245034Z"
     }
   }
 }
