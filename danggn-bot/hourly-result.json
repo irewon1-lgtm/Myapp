@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T19:12:13.659Z",
+  "generatedAt": "2026-12-20T19:32:08.268Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -78,6 +78,29 @@
             ]
           },
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt305e5a-%EB%B8%94%EB%9E%99-1waxtohfytfh/",
+            "dbId": "1311574592",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-nt305e5a-%EB%B8%94%EB%9E%99-1waxtohfytfh/",
+            "title": "삼성 노트북 NT305E5A 블랙",
+            "content": "삼성 NT305E5A 모델이에요. 노트북 본체와 전원 어댑터, 유선 마우스가 함께 구성되어 있어요. 가벼운 웹 서핑이나 문서 작업용으로 활용하기 좋아요.\n가방 같이 드려봅니다 ",
+            "price": "30000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/c8608ac9-4f9d-4f00-ac29-ee174e7146f8.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-14T22:45:36.185Z",
+            "boostedAt": "2026-12-20T19:27:56.988Z",
+            "region": {
+              "name": "거창읍"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 35.6873454,
+                "longitude": 127.9148446
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%95%84%ED%8B%B0%EB%B8%8C-6-i7-%EB%B8%94%EB%9E%99-95qnq443pq9n/",
             "dbId": "1315330281",
             "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%95%84%ED%8B%B0%EB%B8%8C-6-i7-%EB%B8%94%EB%9E%99-95qnq443pq9n/",
@@ -103,41 +126,14 @@
                 "longitude": 128.5329079
               }
             ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-6200u-8gb-ram-%EB%B8%94%EB%9E%99-5c9zzoy6vzzw/",
-            "dbId": "1312735478",
-            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-6200u-8gb-ram-%EB%B8%94%EB%9E%99-5c9zzoy6vzzw/",
-            "title": "삼성 노트북 i5-6200U 8GB RAM 블랙",
-            "content": "삼성 노트북 i5-6200U 프로세서와 8GB RAM을 탑재하고 있어요. 깔끔한 블랙 색상으로 어디서든 사용하기 좋아요. 가벼운 사무용이나 영상 시청용으로 활용하기 적합해요.",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/5b549586-82c5-4e1c-8604-b91caa6a4000.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": true,
-            "createdAt": "2026-12-16T13:29:55.077Z",
-            "boostedAt": "2026-12-20T18:45:59.113Z",
-            "region": {
-              "name": "신정7동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.5072663,
-                "longitude": 126.8670993
-              },
-              {
-                "latitude": 37.5073203,
-                "longitude": 127.0558239
-              }
-            ]
           }
         ],
         "dateFieldSnippets": [
           "createdAt\":\"2026-12-20T19:03:49.271Z\",\"boostedAt\":\"2026-12-20T19:03:49.269Z\",\"region\":{\"name\":\"호계3동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-14T22:45:36.185Z\",\"boostedAt\":\"2026-12-20T19:27:56.988Z\",\"region\":{\"name\":\"거창읍\"},\"category\":null,\"contentCoor",
           "createdAt\":\"2026-12-20T18:28:31.311Z\",\"boostedAt\":\"2026-12-20T18:28:31.311Z\",\"region\":{\"name\":\"침산동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-16T13:29:55.077Z\",\"boostedAt\":\"2026-12-20T18:45:59.113Z\",\"region\":{\"name\":\"신정7동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-08T15:45:32.757Z\",\"boostedAt\":\"2026-12-20T18:43:58.039Z\",\"region\":{\"name\":\"우아2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-12-20T15:19:59.989Z\",\"boostedAt\":\"2026-12-20T15:19:59.986Z\",\"region\":{\"name\":\"풍납2동\"},\"category\":null,\"contentCoo"
+          "createdAt\":\"2026-12-20T15:19:59.989Z\",\"boostedAt\":\"2026-12-20T15:19:59.986Z\",\"region\":{\"name\":\"풍납2동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-16T13:29:55.077Z\",\"boostedAt\":\"2026-12-20T18:45:59.113Z\",\"region\":{\"name\":\"신정7동\"},\"category\":null,\"contentCoo"
         ],
         "scriptHeads": [
           "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":261,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 블랙\",\"description\":\"삼성 노",
@@ -151,11 +147,11 @@
     "searchUniqueListings": 1394,
     "globalUniqueListings": 571,
     "duplicateListingsRemoved": 823,
-    "detailQueueStart": 2,
-    "freshDetailTasks": 2,
+    "detailQueueStart": 1,
+    "freshDetailTasks": 1,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 2,
-    "detailSucceeded": 2,
+    "detailRequestsExecuted": 1,
+    "detailSucceeded": 1,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
@@ -165,7 +161,7 @@
     "postedAtResolvedFromSearch": 571,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 80638,
+    "scanDurationMs": 81349,
     "cities": [
       {
         "city": "군포시",
@@ -177,8 +173,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 297,
-        "durationMs": 11994
+        "uniqueListings": 294,
+        "durationMs": 12486
       },
       {
         "city": "의왕시",
@@ -193,8 +189,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 413,
-        "durationMs": 25607
+        "uniqueListings": 414,
+        "durationMs": 25768
       },
       {
         "city": "안양시",
@@ -211,8 +207,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 419,
-        "durationMs": 34871
+        "uniqueListings": 421,
+        "durationMs": 35651
       },
       {
         "city": "과천시",
@@ -224,7 +220,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 265,
-        "durationMs": 6172
+        "durationMs": 6480
       }
     ],
     "finalCandidateCount": 0,
@@ -233,7 +229,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 80645
+    "durationMs": 81358
   },
   "candidates": []
 }
