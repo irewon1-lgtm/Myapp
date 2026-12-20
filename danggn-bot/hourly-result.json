@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T20:17:47.159Z",
+  "generatedAt": "2026-12-20T20:32:21.898Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -128,7 +128,7 @@
           "createdAt\":\"2026-12-20T20:02:35.070Z\",\"boostedAt\":\"2026-12-20T20:02:35.068Z\",\"region\":{\"name\":\"역삼2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-20T19:03:49.271Z\",\"boostedAt\":\"2026-12-20T19:03:49.269Z\",\"region\":{\"name\":\"호계3동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-20T19:43:38.786Z\",\"boostedAt\":\"2026-12-20T19:43:38.785Z\",\"region\":{\"name\":\"역삼2동\"},\"category\":null,\"contentCoo",
-          "createdAt\":\"2026-11-14T18:41:32.152Z\",\"boostedAt\":\"2026-12-20T19:53:41.905Z\",\"region\":{\"name\":\"두암3동\"},\"category\":null,\"contentCoo",
+          "createdAt\":\"2026-12-20T15:19:59.989Z\",\"boostedAt\":\"2026-12-20T15:19:59.986Z\",\"region\":{\"name\":\"풍납2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-20T18:28:31.311Z\",\"boostedAt\":\"2026-12-20T18:28:31.311Z\",\"region\":{\"name\":\"침산동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
@@ -140,24 +140,24 @@
         ]
       }
     },
-    "searchUniqueListings": 1356,
-    "globalUniqueListings": 529,
-    "duplicateListingsRemoved": 827,
-    "detailQueueStart": 1,
-    "freshDetailTasks": 1,
+    "searchUniqueListings": 1350,
+    "globalUniqueListings": 525,
+    "duplicateListingsRemoved": 825,
+    "detailQueueStart": 0,
+    "freshDetailTasks": 0,
     "backlogDetailTasks": 0,
-    "detailRequestsExecuted": 1,
-    "detailSucceeded": 1,
+    "detailRequestsExecuted": 0,
+    "detailSucceeded": 0,
     "detailFailed": 0,
     "detail404": 0,
     "detail429": 0,
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 529,
+    "postedAtResolvedFromSearch": 525,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 81356,
+    "scanDurationMs": 79774,
     "cities": [
       {
         "city": "군포시",
@@ -169,8 +169,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 294,
-        "durationMs": 12667
+        "uniqueListings": 295,
+        "durationMs": 12338
       },
       {
         "city": "의왕시",
@@ -185,8 +185,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 414,
-        "durationMs": 25966
+        "uniqueListings": 411,
+        "durationMs": 25814
       },
       {
         "city": "안양시",
@@ -203,8 +203,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 381,
-        "durationMs": 35366
+        "uniqueListings": 377,
+        "durationMs": 35269
       },
       {
         "city": "과천시",
@@ -216,7 +216,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 267,
-        "durationMs": 6612
+        "durationMs": 6192
       }
     ],
     "finalCandidateCount": 0,
@@ -225,7 +225,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 81362
+    "durationMs": 79778
   },
   "candidates": []
 }
