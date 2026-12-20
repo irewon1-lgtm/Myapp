@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T02:30:55.493495Z",
+  "updatedAt": "2026-12-20T02:51:14.795838Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -20430,8 +20430,8 @@
     "xq9u5i8wge1y": {
       "id": "xq9u5i8wge1y",
       "title": "삼성 고사양 게이밍 노트북 싸게 급쳐합니다.",
-      "price": 460000,
-      "previousPrice": 470000,
+      "price": 440000,
+      "previousPrice": 460000,
       "changeType": "price_drop",
       "city": "군포시",
       "location": "군포1동",
@@ -20450,7 +20450,7 @@
       "postedAt": "2026-12-06T00:50:18.954Z",
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B3%A0%EC%82%AC%EC%96%91-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%85%B8%ED%8A%B8%EB%B6%81-%EC%8B%B8%EA%B2%8C-%EA%B8%89%EC%B3%90%ED%95%A9%EB%8B%88%EB%8B%A4-xq9u5i8wge1y/",
       "firstAlertedAt": "2026-12-06T00:52:43.029530Z",
-      "lastCandidateAt": "2026-12-16T13:51:02.162532Z"
+      "lastCandidateAt": "2026-12-20T02:51:14.795838Z"
     },
     "u6ho7kanutj9": {
       "id": "u6ho7kanutj9",
@@ -27326,6 +27326,56 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-m1-pro-16gb-512gb-%EB%A7%A4%EC%A7%81%EB%A7%88%EC%9A%B0%EC%8A%A4-got3cyfco154/",
       "firstAlertedAt": "2026-12-19T23:50:44.129661Z",
       "lastCandidateAt": "2026-12-19T23:50:44.129661Z"
+    },
+    "k3zgvj67nqga": {
+      "id": "k3zgvj67nqga",
+      "title": "맥북 프로 16인치 m1 pro 16gb 512gb 스페이스 그레이",
+      "price": 1200000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "석수동",
+      "cpuHint": "m1 pro",
+      "gpuHint": "m1 pro",
+      "vramGB": null,
+      "ramGB": null,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": null,
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16gb",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-20T02:40:18.794Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-16%EC%9D%B8%EC%B9%98-m1-pro-16gb-512gb-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-k3zgvj67nqga/",
+      "firstAlertedAt": "2026-12-20T02:51:14.795838Z",
+      "lastCandidateAt": "2026-12-20T02:51:14.795838Z"
+    },
+    "19kq92n6e784": {
+      "id": "19kq92n6e784",
+      "title": "애플 맥북에어 13인치 M5 16GB 512GB 실버",
+      "price": 1500000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "안양시",
+      "location": "석수동",
+      "cpuHint": null,
+      "gpuHint": null,
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "16GB 메모리",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16GB",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-20T02:43:03.700Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-13%EC%9D%B8%EC%B9%98-m5-16gb-512gb-%EC%8B%A4%EB%B2%84-19kq92n6e784/",
+      "firstAlertedAt": "2026-12-20T02:51:14.795838Z",
+      "lastCandidateAt": "2026-12-20T02:51:14.795838Z"
     }
   }
 }
