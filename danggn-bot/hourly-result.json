@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T15:13:53.410Z",
+  "generatedAt": "2026-12-20T15:31:26.989Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -55,6 +55,29 @@
         "embeddedArticles": false,
         "remixArticleSamples": [
           {
+            "id": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-%EB%B8%94%EB%9E%99-qff5rhme9d76/",
+            "dbId": "1315299986",
+            "href": "/kr/buy-sell/%EC%82%BC%EC%84%B1-%EB%85%B8%ED%8A%B8%EB%B6%81-i5-%EB%B8%94%EB%9E%99-qff5rhme9d76/",
+            "title": "삼성 노트북 i5 블랙",
+            "content": "인텔 코어 i5 프로세서와 엔비디아 그래픽 카드가 탑재된 삼성 노트북이에요. 깔끔한 블랙 색상이며 충전 어댑터가 함께 구성되어 있어요. 사무용이나 영상 시청용으로 활용하기 좋아요.",
+            "price": "100000",
+            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17977799563518545185db910d04371e05097874f462537eac9908e1379bae526d1bf1e5674b30.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
+            "status": "Ongoing",
+            "isInstantBuyAvailable": true,
+            "createdAt": "2026-12-20T15:19:59.989Z",
+            "boostedAt": "2026-12-20T15:19:59.986Z",
+            "region": {
+              "name": "풍납2동"
+            },
+            "category": null,
+            "contentCoordinates": [
+              {
+                "latitude": 37.5304401,
+                "longitude": 127.1203407
+              }
+            ]
+          },
+          {
             "id": "/kr/buy-sell/asus-expertbook-ultra-64gb-2tb-%ED%8C%90%EB%A7%A4-n57kv8gyn5yh/",
             "dbId": "1315291738",
             "href": "/kr/buy-sell/asus-expertbook-ultra-64gb-2tb-%ED%8C%90%EB%A7%A4-n57kv8gyn5yh/",
@@ -94,53 +117,30 @@
             "createdAt": "2026-12-20T14:50:08.707Z",
             "boostedAt": "2026-12-20T14:50:08.703Z",
             "region": {
-              "name": "죽도동"
+              "name": "울진읍"
             },
             "category": null,
             "contentCoordinates": [
               {
                 "latitude": 36.021608,
                 "longitude": 129.3543845
-              }
-            ]
-          },
-          {
-            "id": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-2019-16%EC%9D%B8%EC%B9%98-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-bg4sv376b8dy/",
-            "dbId": "1315294881",
-            "href": "/kr/buy-sell/%EC%95%A0%ED%94%8C-%EB%A7%A5%EB%B6%81-%ED%94%84%EB%A1%9C-2019-16%EC%9D%B8%EC%B9%98-%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B7%B8%EB%A0%88%EC%9D%B4-bg4sv376b8dy/",
-            "title": "애플 맥북 프로 2019 16인치 스페이스 그레이",
-            "content": "애플의 맥북 프로 16인치 모델이에요. 스페이스 그레이 색상으로 깔끔한 디자인이 특징이에요. 노트북 본체 구성품으로 확인돼요. \n\n인텔 칩이고 화면 깨졌습니다. 근데 그냥 깨진 채로 3년정도 더 쓰다가 기기 바꿔서 팔아요. 성능에는 이상 없어서 영상편집 음악 등 싸게 입문하실 분들한테 추천합니다.\n\ni7, ram 16, ssd 512 gb 입니다. 초고성능의 새제품 원하시는 분들은 구매하지 말아주세요. \n\n매우 무거우니 집에 두고 쓰실 분들한테 추천드립니다.",
-            "price": "150000",
-            "thumbnail": "https://img.kr.gcp-karroter.net/origin/article/202612/17977789216664a1d014b7f0b17b8d2e9d95f0026f5d444b52eef8fa46f85487df8c94340d38c0.webp?q=95&s=1440x1440&t=inside&service=web-mixer",
-            "status": "Ongoing",
-            "isInstantBuyAvailable": false,
-            "createdAt": "2026-12-20T15:06:55.216Z",
-            "boostedAt": "2026-12-20T15:06:55.216Z",
-            "region": {
-              "name": "천천동"
-            },
-            "category": null,
-            "contentCoordinates": [
-              {
-                "latitude": 37.295914,
-                "longitude": 126.9759419
               },
               {
-                "latitude": 37.6227417,
-                "longitude": 127.0242251
+                "latitude": 36.984111,
+                "longitude": 129.3991652
               }
             ]
           }
         ],
         "dateFieldSnippets": [
+          "createdAt\":\"2026-12-20T15:19:59.989Z\",\"boostedAt\":\"2026-12-20T15:19:59.986Z\",\"region\":{\"name\":\"풍납2동\"},\"category\":null,\"contentCoo",
           "createdAt\":\"2026-12-20T14:59:02.482Z\",\"boostedAt\":\"2026-12-20T14:59:02.482Z\",\"region\":{\"name\":\"당정동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-20T14:50:08.707Z\",\"boostedAt\":\"2026-12-20T14:50:08.703Z\",\"region\":{\"name\":\"죽도동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-20T15:06:55.216Z\",\"boostedAt\":\"2026-12-20T15:06:55.216Z\",\"region\":{\"name\":\"천천동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-12-20T14:48:27.726Z\",\"boostedAt\":\"2026-12-20T14:48:27.723Z\",\"region\":{\"name\":\"구미동\"},\"category\":null,\"contentCoor",
-          "createdAt\":\"2026-11-29T14:34:52.795Z\",\"boostedAt\":\"2026-12-20T14:42:46.172Z\",\"region\":{\"name\":\"율천동\"},\"category\":null,\"contentCoor"
+          "createdAt\":\"2026-12-20T14:50:08.707Z\",\"boostedAt\":\"2026-12-20T14:50:08.703Z\",\"region\":{\"name\":\"울진읍\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-20T15:18:45.507Z\",\"boostedAt\":\"2026-12-20T15:18:45.506Z\",\"region\":{\"name\":\"마산동\"},\"category\":null,\"contentCoor",
+          "createdAt\":\"2026-12-20T15:06:55.216Z\",\"boostedAt\":\"2026-12-20T15:06:55.216Z\",\"region\":{\"name\":\"천천동\"},\"category\":null,\"contentCoor"
         ],
         "scriptHeads": [
-          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":265,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"Asus expertbook ultra 64gb 2tb",
+          "{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"numberOfItems\":265,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"item\":{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"삼성 노트북 i5 블랙\",\"description\":\"인",
           "(function(){document.querySelectorAll('[data-search-service-tabs]').forEach(function(a){var b=a.querySelector('[aria-current=\"page\"], [aria-pressed=\"true\"]');if(!b){return}var f=80,l=a.scrollLeft,r=a.getBoundingClientRec",
           "((STORAGE_KEY, restoreKey) => {\n    if (!window.history.state || !window.history.state.key) {\n      let key = Math.random().toString(32).slice(2);\n      window.history.replaceState({\n        key\n      }, \"\");\n    }\n    t",
           "window.__remixContext = {\"basename\":\"/\",\"future\":{\"v3_fetcherPersist\":true,\"v3_relativeSplatPath\":true,\"v3_throwAbortReason\":true,\"v3_routeConfig\":true,\"v3_singleFetch\":false,\"v3_lazyRouteDiscovery\":false,\"unstable_optim",
@@ -148,9 +148,9 @@
         ]
       }
     },
-    "searchUniqueListings": 1297,
-    "globalUniqueListings": 512,
-    "duplicateListingsRemoved": 785,
+    "searchUniqueListings": 1343,
+    "globalUniqueListings": 539,
+    "duplicateListingsRemoved": 804,
     "detailQueueStart": 7,
     "freshDetailTasks": 7,
     "backlogDetailTasks": 0,
@@ -162,10 +162,10 @@
     "detailDeferred": 0,
     "backlogStart": 0,
     "backlogEnd": 0,
-    "postedAtResolvedFromSearch": 512,
+    "postedAtResolvedFromSearch": 539,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 88133,
+    "scanDurationMs": 88272,
     "cities": [
       {
         "city": "군포시",
@@ -177,8 +177,8 @@
         "succeeded": 8,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 290,
-        "durationMs": 12474
+        "uniqueListings": 287,
+        "durationMs": 12676
       },
       {
         "city": "의왕시",
@@ -193,8 +193,8 @@
         "succeeded": 20,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 393,
-        "durationMs": 25801
+        "uniqueListings": 406,
+        "durationMs": 25770
       },
       {
         "city": "안양시",
@@ -211,8 +211,8 @@
         "succeeded": 28,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 371,
-        "durationMs": 35107
+        "uniqueListings": 387,
+        "durationMs": 35535
       },
       {
         "city": "과천시",
@@ -223,8 +223,8 @@
         "succeeded": 4,
         "errors": 0,
         "errorSamples": [],
-        "uniqueListings": 243,
-        "durationMs": 6529
+        "uniqueListings": 263,
+        "durationMs": 6447
       }
     ],
     "finalCandidateCount": 0,
@@ -233,7 +233,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 88141
+    "durationMs": 88278
   },
   "candidates": []
 }
