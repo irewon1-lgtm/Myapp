@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T07:51:05.173734Z",
+  "updatedAt": "2026-12-20T08:16:55.919205Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -27476,6 +27476,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C%EB%B6%81%ED%94%84%EB%A1%9C5-16%EC%9D%B8%EC%B9%98-%EA%B5%90%ED%99%98%ED%9D%AC%EB%A7%9D%ED%95%A9%EB%8B%88%EB%8B%A4-fwd35h13jnpa/",
       "firstAlertedAt": "2026-12-20T07:51:05.173734Z",
       "lastCandidateAt": "2026-12-20T07:51:05.173734Z"
+    },
+    "p3cejfe95x9y": {
+      "id": "p3cejfe95x9y",
+      "title": "ASUS ROG GA401QM 실버 노트북",
+      "price": 400000,
+      "previousPrice": null,
+      "changeType": "new",
+      "city": "과천시",
+      "location": "갈현동",
+      "cpuHint": null,
+      "gpuHint": "RTX3060",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": null,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "메모리 16GB",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": null,
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-12-20T08:11:15.407Z",
+      "url": "https://www.daangn.com/kr/buy-sell/asus-rog-ga401qm-%EC%8B%A4%EB%B2%84-%EB%85%B8%ED%8A%B8%EB%B6%81-p3cejfe95x9y/",
+      "firstAlertedAt": "2026-12-20T08:16:55.919205Z",
+      "lastCandidateAt": "2026-12-20T08:16:55.919205Z"
     }
   }
 }
