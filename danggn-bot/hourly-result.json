@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:32:29.906Z",
+  "generatedAt": "2026-12-21T05:51:02.866Z",
   "expectedScheduleMinutes": [
     7,
     27,
@@ -78,7 +78,7 @@
     "postedAtResolvedFromSearch": 0,
     "postedAtResolvedFromDetail": 0,
     "candidateCount": 0,
-    "scanDurationMs": 76981,
+    "scanDurationMs": 76975,
     "cities": [
       {
         "city": "군포시",
@@ -91,7 +91,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 0,
-        "durationMs": 10811
+        "durationMs": 10813
       },
       {
         "city": "의왕시",
@@ -107,7 +107,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 0,
-        "durationMs": 25199
+        "durationMs": 25197
       },
       {
         "city": "안양시",
@@ -137,7 +137,7 @@
         "errors": 0,
         "errorSamples": [],
         "uniqueListings": 0,
-        "durationMs": 5998
+        "durationMs": 5999
       }
     ],
     "finalCandidateCount": 0,
@@ -146,7 +146,7 @@
     "pendingUnattemptedCount": 0,
     "pendingAttemptedCount": 0,
     "skippedUnknownProbeCount": 0,
-    "durationMs": 76985
+    "durationMs": 76980
   },
   "candidates": []
 }
