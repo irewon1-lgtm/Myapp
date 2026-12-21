@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T01:54:28.977414Z",
+  "updatedAt": "2026-12-21T02:20:17.591832Z",
   "items": {
     "u8eppnonopiu": {
       "id": "u8eppnonopiu",
@@ -27626,6 +27626,31 @@
       "url": "https://www.daangn.com/kr/buy-sell/%EB%A7%A5%EB%B6%81%EC%97%90%EC%96%B4-m4-15%EC%9D%B8%EC%B9%98-16%EB%A9%94%EB%AA%A8%EB%A6%AC256gb-s%EA%B8%89-%EB%B0%B0%ED%84%B0%EB%A6%AC100-etidzsb8uv1x/",
       "firstAlertedAt": "2026-12-21T01:32:57.412657Z",
       "lastCandidateAt": "2026-12-21T01:32:57.412657Z"
+    },
+    "gtodmof67jte": {
+      "id": "gtodmof67jte",
+      "title": "(상태 좋음)그램16 RTX2050 16기가 256기가",
+      "price": 950000,
+      "previousPrice": 1000000,
+      "changeType": "price_drop",
+      "city": "의왕시",
+      "location": "내손동",
+      "cpuHint": null,
+      "gpuHint": "RTX2050",
+      "vramGB": null,
+      "ramGB": 16,
+      "ambiguousMemoryGB": 16,
+      "hardwareReviewStatus": "CHECK_MEMORY_GPU",
+      "ramEvidence": "램16 ",
+      "vramEvidence": null,
+      "ambiguousMemoryEvidence": "16기가",
+      "storageGB": null,
+      "llmCapability": "SPEC_CHECK_REQUIRED",
+      "llmReason": "16GB 이상 메모리 표현은 확인됐지만 RAM/VRAM 구분 또는 GPU 세부사양이 불충분해 후보로 유지",
+      "postedAt": "2026-11-29T02:39:13.734Z",
+      "url": "https://www.daangn.com/kr/buy-sell/%EC%83%81%ED%83%9C-%EC%A2%8B%EC%9D%8C-%EA%B7%B8%EB%9E%A816-rtx2050-16%EA%B8%B0%EA%B0%80-256%EA%B8%B0%EA%B0%80-gtodmof67jte/",
+      "firstAlertedAt": "2026-12-21T02:20:17.591832Z",
+      "lastCandidateAt": "2026-12-21T02:20:17.591832Z"
     }
   }
 }
